@@ -1,12 +1,12 @@
 {
-  "ts": "2026-11-28T02-49-28Z",
+  "ts": "2026-11-30T10-50-34Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3668.5,
-      "change": 3.75,
-      "high": 3712.8,
-      "low": 3578.8
+      "price": 3685.8,
+      "change": 0.0,
+      "high": 3731.3,
+      "low": 3673.7
     },
     "sp500": {
       "price": 7297.49,
@@ -15,28 +15,28 @@
       "low": 7211.46
     },
     "dxy": {
-      "price": 104.01,
-      "change": 0.33,
-      "high": 104.06,
-      "low": 103.64
+      "price": 104.32,
+      "change": 0.0,
+      "high": 104.35,
+      "low": 103.99
     },
     "vix": {
-      "price": 23.81,
-      "change": -11.16,
-      "high": 27.52,
-      "low": 23.81
+      "price": 23.47,
+      "change": -1.43,
+      "high": 23.68,
+      "low": 23.21
     },
     "btc": {
-      "price": 59862.61,
-      "change": 0.0,
-      "high": 60164.19,
-      "low": 59838.65
+      "price": 59566.75,
+      "change": -0.65,
+      "high": 60465.05,
+      "low": 59199.99
     },
     "eth": {
-      "price": 1662.1,
-      "change": 0.0,
-      "high": 1669.16,
-      "low": 1660.08
+      "price": 1660.95,
+      "change": 0.38,
+      "high": 1685.62,
+      "low": 1642.27
     },
     "mag7": {
       "AAPL": {
@@ -139,7 +139,16 @@
     "rating": "N/A"
   },
   "calendar": {
-    "today": [],
+    "today": [
+      {
+        "title": "GDP m/m",
+        "country": "CAD",
+        "date": "2026-11-30T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.0%"
+      }
+    ],
     "upcoming": []
   },
   "pnl": {
@@ -238,7 +247,7 @@
     },
     "__total__": 860.3374696210001
   },
-  "news": "[BBC Business]\nหัวข้อ: Faisal Islam: Why Trump's new tariffs are less of a threat\nเนื้อหา: Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.\n\n[BBC Business]\nหัวข้อ: From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale\nเนื้อหา: Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.\n\n[BBC Business]\nหัวข้อ: UK to pay 'participation' fee to deliver EU deals\nเนื้อหา: Details of the contribution towards EU running costs have been revealed in new legal documents.\n\n[BBC Business]\nหัวข้อ: Asia made a big AI bet on Nvidia. What happens now?\nเนื้อหา: Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.\n\n[BBC Business]\nหัวข้อ: My self-care ritual is a meal at a fancy restaurant - on my own\nเนื้อหา: Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.\n\n[CNBC]\nหัวข้อ: Inflation has shoppers hunting for value. That bodes well for Black Friday\nเนื้อหา: Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.\n\n[CNBC]\nหัวข้อ: Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher\nเนื้อหา: President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"\n\n[CNBC]\nหัวข้อ: The S&P 500 is in a correction. Bear markets and recessions don't always follow\nเนื้อหา: The November sell-off has so far pushed the S&amp;P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.\n\n[CNBC]\nหัวข้อ: Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding\nเนื้อหา: Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.\n\n[CNBC]\nหัวข้อ: Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support\nเนื้อหา: Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.\n\n[MarketWatch]\nหัวข้อ: I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?\nเนื้อหา: “Given my age, I never make a major new purchase without thinking about the future.”\n\n[MarketWatch]\nหัวข้อ: I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?\nเนื้อหา: Doing nothing and maintaining an even temperament is often the work of gods.\n\n[MarketWatch]\nหัวข้อ: Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nเนื้อหา: Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.\n\n[MarketWatch]\nหัวข้อ: These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia\nเนื้อหา: Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.\n\n[MarketWatch]\nหัวข้อ: Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest\nเนื้อหา: Medicare Advantage is starting to lose its all-in-one benefit.\n\n[Investing.com Gold]\nหัวข้อ: Volatile stock market confronts jobs data, rate view as next tests\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: S&P lifts South Africa ratings on improving fiscal position\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Brazil central bank to offer $2 billion in dollar auctions Monday\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: S&P revises France outlook to ’negative’ on mounting budget pressures, weak growth\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Brazilian markets rally after Lula taps Bradesco chairman for finance chief\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Chancellor to advise households to consider fixing energy prices ahead of January increase\nเนื้อหา: John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.\n\n[BBC Business]\nหัวข้อ: Should I fix my energy bill? Four things to consider as prices soar\nเนื้อหา: Household energy bills are about to increase but there are ways to keep a lid on your expenditure.\n\n[BBC Business]\nหัวข้อ: Did Nvidia's boss threaten national security? Questions Jensen Huang must answer\nเนื้อหา: The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.\n\n[BBC Business]\nหัวข้อ: Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says\nเนื้อหา: Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.\n\n[BBC Business]\nหัวข้อ: Are you paying too much tax? Here's how to check\nเนื้อหา: Millions of people will receive their tax code digitally rather than through the post from February.\n\n[CNBC]\nหัวข้อ: Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting\nเนื้อหา: Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.\n\n[CNBC]\nหัวข้อ: Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing\nเนื้อหา: Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.\n\n[CNBC]\nหัวข้อ: Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride\nเนื้อหา: Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.\n\n[CNBC]\nหัวข้อ: Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump\nเนื้อหา: Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.\n\n[CNBC]\nหัวข้อ: The U.S. shut a chip loophole. Could China’s AI momentum stall?\nเนื้อหา: The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.\n\n[MarketWatch]\nหัวข้อ: My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?\nเนื้อหา: “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch]\nหัวข้อ: Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental\nเนื้อหา: After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.\n\n[MarketWatch]\nหัวข้อ: Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price\nเนื้อหา: Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.\n\n[MarketWatch]\nหัวข้อ: Most Americans believe their finances will get better next year. Here’s how to make that happen.\nเนื้อหา: Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.\n\n[MarketWatch]\nหัวข้อ: Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nเนื้อหา: Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.\n\n[Investing.com Gold]\nหัวข้อ: Stocks bounce in risk-heavy week, Nvidia back in spotlight\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Spain’s conservatives win election as far-right surge reverberates across Europe\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Five things to watch in markets in the week ahead\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK government and Bridgepoint launch £500 mln defence investment plan\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Inflation dips in key German states in November, pointing to national fall\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "• Forex News - the fastest breaking news, useful Forex analysis, and Forex industry news, submitted from quality Forex news sources around the world.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"

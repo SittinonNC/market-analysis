@@ -1,0 +1,254 @@
+{
+  "ts": "2026-11-30T10-50-34Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3685.8,
+      "change": 0.0,
+      "high": 3731.3,
+      "low": 3673.7
+    },
+    "sp500": {
+      "price": 7297.49,
+      "change": 1.6,
+      "high": 7304.1,
+      "low": 7211.46
+    },
+    "dxy": {
+      "price": 104.32,
+      "change": 0.0,
+      "high": 104.35,
+      "low": 103.99
+    },
+    "vix": {
+      "price": 23.47,
+      "change": -1.43,
+      "high": 23.68,
+      "low": 23.21
+    },
+    "btc": {
+      "price": 59566.75,
+      "change": -0.65,
+      "high": 60465.05,
+      "low": 59199.99
+    },
+    "eth": {
+      "price": 1660.95,
+      "change": 0.38,
+      "high": 1685.62,
+      "low": 1642.27
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 358.54,
+        "change": 0.83,
+        "high": 359.5,
+        "low": 355.64
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 492.85,
+        "change": 0.6,
+        "high": 500.47,
+        "low": 488.83
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 150.49,
+        "change": 0.8,
+        "high": 151.98,
+        "low": 145.39
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 254.12,
+        "change": 3.96,
+        "high": 255.28,
+        "low": 248.45
+      },
+      "META": {
+        "name": "Meta",
+        "price": 628.96,
+        "change": 3.13,
+        "high": 636.62,
+        "low": 620.8
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 274.96,
+        "change": 0.68,
+        "high": 279.58,
+        "low": 270.03
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 400.0,
+        "change": 5.22,
+        "high": 401.18,
+        "low": 384.66
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 26.85,
+        "change": 3.19,
+        "high": 26.89,
+        "low": 24.65
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 351.41,
+        "change": 1.51,
+        "high": 353.56,
+        "low": 349.0
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.38,
+        "change": 8.66,
+        "high": 1.4,
+        "low": 1.29
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 50.88,
+        "change": 8.21,
+        "high": 50.95,
+        "low": 47.47
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 20.85,
+        "change": 7.09,
+        "high": 20.91,
+        "low": 19.52
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.1,
+        "change": 5.13,
+        "high": 4.17,
+        "low": 3.98
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "GDP m/m",
+        "country": "CAD",
+        "date": "2026-11-30T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.0%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 492.85,
+      "value": 518.9432039750001,
+      "cost": 495.50994638250006,
+      "gain": 23.433257592500013,
+      "gain_pct": 4.729119518906918
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 150.49,
+      "value": 133.580702816,
+      "cost": 161.5399809584,
+      "gain": -27.959278142399995,
+      "gain_pct": -17.307961766814934
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.85,
+      "value": 78.65425038,
+      "cost": 214.47007443188,
+      "gain": -135.81582405187999,
+      "gain_pct": -63.32623533220148
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.85,
+      "value": 103.99211886000002,
+      "cost": 452.6500120422,
+      "gain": -348.6578931822,
+      "gain_pct": -77.02593259838355
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.1,
+      "value": 25.167193589999997,
+      "cost": 69.8849997615,
+      "gain": -44.7178061715,
+      "gain_pct": -63.98770311813791
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 860.3374696210001,
+      "cost": 1394.05501357648,
+      "gain": -533.7175439554799,
+      "gain_pct": -38.285256948806875
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 652.5239067910001,
+      "current_pct": 75.8,
+      "target_pct": 20,
+      "diff": 55.8,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 207.81356283000002,
+      "current_pct": 24.2,
+      "target_pct": 50,
+      "diff": -25.8,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 860.3374696210001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Chancellor to advise households to consider fixing energy prices ahead of January increase\nเนื้อหา: John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.\n\n[BBC Business]\nหัวข้อ: Should I fix my energy bill? Four things to consider as prices soar\nเนื้อหา: Household energy bills are about to increase but there are ways to keep a lid on your expenditure.\n\n[BBC Business]\nหัวข้อ: Did Nvidia's boss threaten national security? Questions Jensen Huang must answer\nเนื้อหา: The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.\n\n[BBC Business]\nหัวข้อ: Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says\nเนื้อหา: Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.\n\n[BBC Business]\nหัวข้อ: Are you paying too much tax? Here's how to check\nเนื้อหา: Millions of people will receive their tax code digitally rather than through the post from February.\n\n[CNBC]\nหัวข้อ: Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting\nเนื้อหา: Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.\n\n[CNBC]\nหัวข้อ: Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing\nเนื้อหา: Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.\n\n[CNBC]\nหัวข้อ: Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride\nเนื้อหา: Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.\n\n[CNBC]\nหัวข้อ: Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump\nเนื้อหา: Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.\n\n[CNBC]\nหัวข้อ: The U.S. shut a chip loophole. Could China’s AI momentum stall?\nเนื้อหา: The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.\n\n[MarketWatch]\nหัวข้อ: My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?\nเนื้อหา: “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch]\nหัวข้อ: Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental\nเนื้อหา: After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.\n\n[MarketWatch]\nหัวข้อ: Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price\nเนื้อหา: Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.\n\n[MarketWatch]\nหัวข้อ: Most Americans believe their finances will get better next year. Here’s how to make that happen.\nเนื้อหา: Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.\n\n[MarketWatch]\nหัวข้อ: Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nเนื้อหา: Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.\n\n[Investing.com Gold]\nหัวข้อ: Stocks bounce in risk-heavy week, Nvidia back in spotlight\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Spain’s conservatives win election as far-right surge reverberates across Europe\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Five things to watch in markets in the week ahead\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK government and Bridgepoint launch £500 mln defence investment plan\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Inflation dips in key German states in November, pointing to national fall\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "• Forex News - the fastest breaking news, useful Forex analysis, and Forex industry news, submitted from quality Forex news sources around the world.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
