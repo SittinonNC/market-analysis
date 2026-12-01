@@ -1,0 +1,287 @@
+{
+  "ts": "2026-12-01T09-26-23Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3680.9,
+      "change": 0.41,
+      "high": 3682.6,
+      "low": 3613.1
+    },
+    "sp500": {
+      "price": 7344.73,
+      "change": 0.65,
+      "high": 7372.7,
+      "low": 7304.94
+    },
+    "dxy": {
+      "price": 104.21,
+      "change": -0.17,
+      "high": 104.43,
+      "low": 104.18
+    },
+    "vix": {
+      "price": 21.21,
+      "change": -3.42,
+      "high": 21.41,
+      "low": 21.21
+    },
+    "btc": {
+      "price": 60765.59,
+      "change": 2.07,
+      "high": 60979.15,
+      "low": 59228.43
+    },
+    "eth": {
+      "price": 1700.01,
+      "change": 2.22,
+      "high": 1706.08,
+      "low": 1653.06
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 354.0,
+        "change": -1.27,
+        "high": 359.44,
+        "low": 352.11
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 487.2,
+        "change": -1.15,
+        "high": 495.9,
+        "low": 485.79
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 152.55,
+        "change": 1.37,
+        "high": 153.47,
+        "low": 146.88
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 258.74,
+        "change": 1.82,
+        "high": 261.19,
+        "low": 255.63
+      },
+      "META": {
+        "name": "Meta",
+        "price": 633.47,
+        "change": 0.72,
+        "high": 641.85,
+        "low": 621.8
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 295.16,
+        "change": 7.35,
+        "high": 296.0,
+        "low": 278.3
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 413.73,
+        "change": 3.43,
+        "high": 417.0,
+        "low": 404.11
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 28.59,
+        "change": 6.48,
+        "high": 29.99,
+        "low": 26.55
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 355.13,
+        "change": 1.06,
+        "high": 355.23,
+        "low": 350.25
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.57,
+        "change": 13.77,
+        "high": 1.58,
+        "low": 1.34
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 54.27,
+        "change": 6.66,
+        "high": 55.07,
+        "low": 51.0
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 21.64,
+        "change": 3.79,
+        "high": 22.15,
+        "low": 20.74
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.08,
+        "change": -0.49,
+        "high": 4.2,
+        "low": 4.02
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "RBA Gov Bullock Speaks",
+        "country": "AUD",
+        "date": "2026-12-01T03:15:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "GDP q/q",
+        "country": "AUD",
+        "date": "2026-12-01T19:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.5%",
+        "previous": "0.4%"
+      }
+    ],
+    "upcoming": [
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "94K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 487.2,
+      "value": 512.9940732,
+      "cost": 495.50994638250006,
+      "gain": 17.48412681749994,
+      "gain_pct": 3.528511777643184
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 152.55,
+      "value": 135.40923792,
+      "cost": 161.5399809584,
+      "gain": -26.1307430384,
+      "gain_pct": -16.17602211128725
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 28.59,
+      "value": 83.751397332,
+      "cost": 214.47007443188,
+      "gain": -130.71867709987998,
+      "gain_pct": -60.94961147663464
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.64,
+      "value": 107.932347824,
+      "cost": 452.6500120422,
+      "gain": -344.71766421819996,
+      "gain_pct": -76.15545234671558
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.08,
+      "value": 25.044426792,
+      "cost": 69.8849997615,
+      "gain": -44.8405729695,
+      "gain_pct": -64.16337285902503
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 865.131483068,
+      "cost": 1394.05501357648,
+      "gain": -528.92353050848,
+      "gain_pct": -37.94136711660428
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 648.40331112,
+      "current_pct": 74.9,
+      "target_pct": 20,
+      "diff": 54.9,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 216.72817194799998,
+      "current_pct": 25.1,
+      "target_pct": 50,
+      "diff": -24.9,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 865.131483068
+  },
+  "news": "[BBC Business]\nหัวข้อ: Nvidia's Huang faces national security questions from Congress over alleged China spy\nเนื้อหา: The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.\n\n[BBC Business]\nหัวข้อ: Nvidia's extraordinary rise from start-up to multi-trillion-dollar company\nเนื้อหา: In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.\n\n[BBC Business]\nหัวข้อ: Thames Water's lenders submit last ditch rescue plan\nเนื้อหา: The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.\n\n[BBC Business]\nหัวข้อ: Anthropic says it has found theoretical weaknesses in encryption technology\nเนื้อหา: It says the results do not have consequences for today’s security systems but raise questions about the future of online security.\n\n[BBC Business]\nหัวข้อ: Post Office Horizon scandal investigation focused on 15 suspects, police say\nเนื้อหา: More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.\n\n[CNBC]\nหัวข้อ: Democrats slam House intelligence panel leadership's exclusion from Huang interview\nเนื้อหา: Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.\n\n[CNBC]\nหัวข้อ: Anthropic says cryptography standards are vulnerable, but it poses no immediate threat\nเนื้อหา: Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.\n\n[CNBC]\nหัวข้อ: South Korea exports more than double in November as chip shipments surge 265%\nเนื้อหา: South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.\n\n[CNBC]\nหัวข้อ: Treasury yields inch higher as investors await jobs data\nเนื้อหา: Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.\n\n[CNBC]\nหัวข้อ: Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates\nเนื้อหา: The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.\n\n[MarketWatch]\nหัวข้อ: My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?\nเนื้อหา: “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch]\nหัวข้อ: Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.\nเนื้อหา: December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.\n\n[MarketWatch]\nหัวข้อ: This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda\nเนื้อหา: Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.\n\n[MarketWatch]\nหัวข้อ: My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?\nเนื้อหา: “He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”\n\n[MarketWatch]\nหัวข้อ: These were the worst-performing stocks during a November marked by market mood swings\nเนื้อหา: The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.\n\n[Investing.com Gold]\nหัวข้อ: ECB’s Lagarde set to lead WEF after rule change at Friday meeting, Bloomberg News reports\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Huang to meet with U.S. lawmakers; Marvell to report - what’s moving markets\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Spain’s conservative leader Feijoo to speak in first party meeting after election victory\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Exclusive-Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK house prices stagnate in 12 months to November, Nationwide says\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "• Forex News - the fastest breaking news, useful Forex analysis, and Forex industry news, submitted from quality Forex news sources around the world.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}

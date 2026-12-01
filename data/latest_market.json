@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-01T04-49-41Z",
+  "ts": "2026-12-01T09-26-23Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3664.5,
-      "change": 0.0,
-      "high": 3669.0,
+      "price": 3680.9,
+      "change": 0.41,
+      "high": 3682.6,
       "low": 3613.1
     },
     "sp500": {
@@ -15,27 +15,27 @@
       "low": 7304.94
     },
     "dxy": {
-      "price": 104.38,
-      "change": 0.0,
+      "price": 104.21,
+      "change": -0.17,
       "high": 104.43,
-      "low": 104.32
+      "low": 104.18
     },
     "vix": {
-      "price": 21.96,
-      "change": -7.77,
-      "high": 24.08,
-      "low": 21.49
+      "price": 21.21,
+      "change": -3.42,
+      "high": 21.41,
+      "low": 21.21
     },
     "btc": {
-      "price": 60374.93,
-      "change": 0.0,
-      "high": 60528.29,
+      "price": 60765.59,
+      "change": 2.07,
+      "high": 60979.15,
       "low": 59228.43
     },
     "eth": {
-      "price": 1696.65,
-      "change": 0.0,
-      "high": 1704.03,
+      "price": 1700.01,
+      "change": 2.22,
+      "high": 1706.08,
       "low": 1653.06
     },
     "mag7": {
@@ -280,7 +280,7 @@
     },
     "__total__": 865.131483068
   },
-  "news": "[BBC Business]\nหัวข้อ: How gaming chip maker Nvidia became an AI giant worth trillions – in charts\nเนื้อหา: In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.\n\n[BBC Business]\nหัวข้อ: Should I fix my energy bill? Four things to consider as prices soar\nเนื้อหา: Household energy bills are about to increase but there are ways to keep a lid on your expenditure.\n\n[BBC Business]\nหัวข้อ: US issues rare warning over risks of doing business in China\nเนื้อหา: The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.\n\n[BBC Business]\nหัวข้อ: Three questions facing Nvidia's Jensen Huang as he appears before Congress\nเนื้อหา: The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.\n\n[BBC Business]\nหัวข้อ: Chancellor to advise households to consider fixing energy prices ahead of January increase\nเนื้อหา: John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.\n\n[CNBC]\nหัวข้อ: Democrats slam House intelligence panel leadership's exclusion from Huang interview\nเนื้อหา: Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.\n\n[CNBC]\nหัวข้อ: Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates\nเนื้อหา: The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.\n\n[CNBC]\nหัวข้อ: China restricts exports of humanoid robots — and underlying tech\nเนื้อหา: The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.\n\n[CNBC]\nหัวข้อ: Nvidia names new compliance chief role reporting to Jensen Huang\nเนื้อหา: Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.\n\n[CNBC]\nหัวข้อ: China tightens grip on outbound investment as firms grow more cautious of going abroad\nเนื้อหา: China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.\n\n[MarketWatch]\nหัวข้อ: My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?\nเนื้อหา: “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch]\nหัวข้อ: Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.\nเนื้อหา: December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.\n\n[MarketWatch]\nหัวข้อ: This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda\nเนื้อหา: Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.\n\n[MarketWatch]\nหัวข้อ: My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?\nเนื้อหา: “He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”\n\n[MarketWatch]\nหัวข้อ: These were the worst-performing stocks during a November marked by market mood swings\nเนื้อหา: The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.\n\n[Investing.com Gold]\nหัวข้อ: Canada detects AI-enabled cyber intrusion, may take public websites offline\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Australian housing market suffers its worst downturn in four decades\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asia stocks pause, dollar supported as AI, Fed risks in focus\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: China factory activity expands at slowest pace in 3 months, private PMI shows\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: South Korea November exports double to record on chip boom\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Nvidia's Huang faces national security questions from Congress over alleged China spy\nเนื้อหา: The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.\n\n[BBC Business]\nหัวข้อ: Nvidia's extraordinary rise from start-up to multi-trillion-dollar company\nเนื้อหา: In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.\n\n[BBC Business]\nหัวข้อ: Thames Water's lenders submit last ditch rescue plan\nเนื้อหา: The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.\n\n[BBC Business]\nหัวข้อ: Anthropic says it has found theoretical weaknesses in encryption technology\nเนื้อหา: It says the results do not have consequences for today’s security systems but raise questions about the future of online security.\n\n[BBC Business]\nหัวข้อ: Post Office Horizon scandal investigation focused on 15 suspects, police say\nเนื้อหา: More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.\n\n[CNBC]\nหัวข้อ: Democrats slam House intelligence panel leadership's exclusion from Huang interview\nเนื้อหา: Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.\n\n[CNBC]\nหัวข้อ: Anthropic says cryptography standards are vulnerable, but it poses no immediate threat\nเนื้อหา: Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.\n\n[CNBC]\nหัวข้อ: South Korea exports more than double in November as chip shipments surge 265%\nเนื้อหา: South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.\n\n[CNBC]\nหัวข้อ: Treasury yields inch higher as investors await jobs data\nเนื้อหา: Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.\n\n[CNBC]\nหัวข้อ: Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates\nเนื้อหา: The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.\n\n[MarketWatch]\nหัวข้อ: My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?\nเนื้อหา: “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch]\nหัวข้อ: Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.\nเนื้อหา: December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.\n\n[MarketWatch]\nหัวข้อ: This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda\nเนื้อหา: Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.\n\n[MarketWatch]\nหัวข้อ: My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?\nเนื้อหา: “He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”\n\n[MarketWatch]\nหัวข้อ: These were the worst-performing stocks during a November marked by market mood swings\nเนื้อหา: The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.\n\n[Investing.com Gold]\nหัวข้อ: ECB’s Lagarde set to lead WEF after rule change at Friday meeting, Bloomberg News reports\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Huang to meet with U.S. lawmakers; Marvell to report - what’s moving markets\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Spain’s conservative leader Feijoo to speak in first party meeting after election victory\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Exclusive-Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK house prices stagnate in 12 months to November, Nationwide says\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "• Forex News - the fastest breaking news, useful Forex analysis, and Forex industry news, submitted from quality Forex news sources around the world.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
