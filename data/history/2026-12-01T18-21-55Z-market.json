@@ -1,0 +1,270 @@
+{
+  "ts": "2026-12-01T18-21-55Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3626.8,
+      "change": -1.06,
+      "high": 3704.2,
+      "low": 3613.1
+    },
+    "sp500": {
+      "price": 7397.18,
+      "change": 0.71,
+      "high": 7411.48,
+      "low": 7350.23
+    },
+    "dxy": {
+      "price": 104.67,
+      "change": 0.27,
+      "high": 104.72,
+      "low": 103.94
+    },
+    "vix": {
+      "price": 19.57,
+      "change": -10.88,
+      "high": 21.41,
+      "low": 19.45
+    },
+    "btc": {
+      "price": 60378.21,
+      "change": 1.42,
+      "high": 61414.05,
+      "low": 59228.43
+    },
+    "eth": {
+      "price": 1677.2,
+      "change": 0.85,
+      "high": 1718.0,
+      "low": 1653.06
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 349.68,
+        "change": -1.22,
+        "high": 351.72,
+        "low": 348.45
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 475.44,
+        "change": -2.41,
+        "high": 484.8,
+        "low": 471.96
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 156.53,
+        "change": 2.61,
+        "high": 159.98,
+        "low": 155.83
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 258.01,
+        "change": -0.28,
+        "high": 261.99,
+        "low": 251.15
+      },
+      "META": {
+        "name": "Meta",
+        "price": 650.61,
+        "change": 2.71,
+        "high": 652.46,
+        "low": 631.79
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 300.23,
+        "change": 1.72,
+        "high": 301.68,
+        "low": 294.55
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 422.32,
+        "change": 2.08,
+        "high": 425.66,
+        "low": 413.13
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 30.0,
+        "change": 4.93,
+        "high": 30.39,
+        "low": 28.46
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 350.77,
+        "change": -1.23,
+        "high": 356.64,
+        "low": 348.31
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.87,
+        "change": 19.11,
+        "high": 1.88,
+        "low": 1.59
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 57.81,
+        "change": 6.52,
+        "high": 58.39,
+        "low": 54.78
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 23.18,
+        "change": 7.12,
+        "high": 23.48,
+        "low": 21.82
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.32,
+        "change": 5.88,
+        "high": 4.34,
+        "low": 4.09
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "94K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 475.44,
+      "value": 500.61145764,
+      "cost": 495.50994638250006,
+      "gain": 5.101511257499965,
+      "gain_pct": 1.0295477002518016
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 156.53,
+      "value": 138.942038752,
+      "cost": 161.5399809584,
+      "gain": -22.597942206400006,
+      "gain_pct": -13.989070737986195
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.0,
+      "value": 87.881844,
+      "cost": 214.47007443188,
+      "gain": -126.58823043187999,
+      "gain_pct": -59.023726628158066
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 23.18,
+      "value": 115.61330048800001,
+      "cost": 452.6500120422,
+      "gain": -337.0367115542,
+      "gain_pct": -74.45856679283122
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.32,
+      "value": 26.517628368,
+      "cost": 69.8849997615,
+      "gain": -43.367371393499994,
+      "gain_pct": -62.055335968379445
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 869.5662692480001,
+      "cost": 1394.05501357648,
+      "gain": -524.4887443284798,
+      "gain_pct": -37.62324579880761
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 639.553496392,
+      "current_pct": 73.5,
+      "target_pct": 20,
+      "diff": 53.5,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 230.012772856,
+      "current_pct": 26.5,
+      "target_pct": 50,
+      "diff": -23.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 869.5662692480001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy\nเนื้อหา: The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.\n\n[BBC Business]\nหัวข้อ: Ford to end car production in Germany after more than 100 years\nเนื้อหา: The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.\n\n[BBC Business]\nหัวข้อ: Discount retailer Poundstretcher up for sale, boss tells staff\nเนื้อหา: The discount chain has been put on the market just days after the collapse of rival Poundland.\n\n[BBC Business]\nหัวข้อ: How Nvidia became a money-making machine worth trillions\nเนื้อหา: In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.\n\n[BBC Business]\nหัวข้อ: Thames Water's lenders submit last ditch rescue plan\nเนื้อหา: The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.\n\n[CNBC]\nหัวข้อ: Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy\nเนื้อหา: Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.\n\n[CNBC]\nหัวข้อ: Meta is testing whether AI agents can sell hardware\nเนื้อหา: Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.\n\n[CNBC]\nหัวข้อ: Chuck Schumer elected Senate majority leader over Chris Van Hollen\nเนื้อหา: Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.\n\n[CNBC]\nหัวข้อ: Amazon releases open-weight AI model as potential China crackdown looms\nเนื้อหา: The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.\n\n[CNBC]\nหัวข้อ: Job openings rose in October to highest level in more than two years\nเนื้อหา: Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.\n\n[MarketWatch]\nหัวข้อ: Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’\nเนื้อหา: There is increasing optimism on Wall Street about the prospects of the AI lab.\n\n[MarketWatch]\nหัวข้อ: ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.\nเนื้อหา: “She had unmonitored access to their entire estate but denied taking anything.”\n\n[MarketWatch]\nหัวข้อ: These small-cap stocks are relatively cheap and expected to soar, analysts say\nเนื้อหา: These 15 stocks trade at less than half the S&amp;P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.\n\n[MarketWatch]\nหัวข้อ: Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000\nเนื้อหา: IRMAA sneaks up on a lot of people when notices come around the holidays.\n\n[MarketWatch]\nหัวข้อ: Most Americans believe their finances will get better next year. Here’s how to make that happen.\nเนื้อหา: Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.\n\n[Investing.com Gold]\nหัวข้อ: Brazil’s incoming finance minister vows fiscal discipline to support lower rates\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US job openings near 2-1/2-year high in October; layoffs drop further\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Supreme Court split over Alaska’s seizure of man’s plane for smuggled beers\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bowman: Fed set to finalize ’Basel’ bank capital rules by end of year\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar climbs after data as oil prices jump\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "• Forex News - the fastest breaking news, useful Forex analysis, and Forex industry news, submitted from quality Forex news sources around the world.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
