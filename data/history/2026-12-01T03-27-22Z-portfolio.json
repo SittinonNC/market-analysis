@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-01T03-27-22Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 487.2,
+      "value": 512.9940732,
+      "cost": 495.50994638250006,
+      "gain": 17.48412681749994,
+      "gain_pct": 3.528511777643184,
+      "today_change": -1.15
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 152.55,
+      "value": 135.40923792,
+      "cost": 161.5399809584,
+      "gain": -26.1307430384,
+      "gain_pct": -16.17602211128725,
+      "today_change": 1.37
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 28.59,
+      "value": 83.751397332,
+      "cost": 214.47007443188,
+      "gain": -130.71867709987998,
+      "gain_pct": -60.94961147663464,
+      "today_change": 6.48
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.64,
+      "value": 107.932347824,
+      "cost": 452.6500120422,
+      "gain": -344.71766421819996,
+      "gain_pct": -76.15545234671558,
+      "today_change": 3.79
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.08,
+      "value": 25.044426792,
+      "cost": 69.8849997615,
+      "gain": -44.8405729695,
+      "gain_pct": -64.16337285902503,
+      "today_change": -0.49
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 16.34,
+      "value": 68.18617620399999,
+      "cost": 61.19646719899999,
+      "gain": 6.989709005000002,
+      "gain_pct": 11.421752471871809,
+      "today_change": 18.66
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 11.22,
+      "value": 121.33522750800002,
+      "cost": 61.09909999086,
+      "gain": 60.23612751714002,
+      "gain_pct": 98.58758562098447,
+      "today_change": 3.7
+    },
+    "__total__": {
+      "value": 1054.65288678,
+      "cost": 1516.3505807663398,
+      "gain": -461.6976939863398,
+      "gain_pct": -30.447951802346722
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 648.40331112,
+      "current_pct": 61.5,
+      "target_pct": 20,
+      "diff": 41.5,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 216.72817194799998,
+      "current_pct": 20.5,
+      "target_pct": 50,
+      "diff": -29.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1054.65288678
+  },
+  "news": "[BBC Business] How gaming chip maker Nvidia became an AI giant worth trillions – in charts\nIn just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.\n\n[BBC Business] Should I fix my energy bill? Four things to consider as prices soar\nHousehold energy bills are about to increase but there are ways to keep a lid on your expenditure.\n\n[BBC Business] US issues rare warning over risks of doing business in China\nThe move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.\n\n[BBC Business] Three questions facing Nvidia's Jensen Huang as he appears before Congress\nThe reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.\n\n[CNBC] Democrats slam House intelligence panel leadership's exclusion from Huang interview\nNvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.\n\n[CNBC] China tightens grip on outbound investment as firms grow more cautious of going abroad\nChina has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.\n\n[CNBC] Nvidia names new compliance chief role reporting to Jensen Huang\nNvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.\n\n[CNBC] U.S. warns new Chinese rules pose 'heightened risks' for businesses\nThe warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.\n\n[MarketWatch] My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?\n“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”\n\n[MarketWatch] Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.\nDecember is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.\n\n[MarketWatch] This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda\nSummit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.\n\n[MarketWatch] My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?\n“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
