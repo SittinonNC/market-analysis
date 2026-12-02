@@ -1,0 +1,270 @@
+{
+  "ts": "2026-12-02T16-15-56Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3675.1,
+      "change": 1.31,
+      "high": 3705.5,
+      "low": 3594.8
+    },
+    "sp500": {
+      "price": 7412.42,
+      "change": 0.11,
+      "high": 7427.36,
+      "low": 7381.75
+    },
+    "dxy": {
+      "price": 104.78,
+      "change": 0.06,
+      "high": 104.88,
+      "low": 104.6
+    },
+    "vix": {
+      "price": 18.92,
+      "change": -1.77,
+      "high": 19.93,
+      "low": 18.82
+    },
+    "btc": {
+      "price": 59660.54,
+      "change": 0.07,
+      "high": 60433.88,
+      "low": 59248.05
+    },
+    "eth": {
+      "price": 1667.75,
+      "change": 0.37,
+      "high": 1688.86,
+      "low": 1656.13
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 351.85,
+        "change": 0.19,
+        "high": 352.3,
+        "low": 349.46
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 472.46,
+        "change": -0.63,
+        "high": 476.18,
+        "low": 468.07
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 152.32,
+        "change": -2.78,
+        "high": 153.27,
+        "low": 149.22
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 263.1,
+        "change": 0.24,
+        "high": 267.0,
+        "low": 261.72
+      },
+      "META": {
+        "name": "Meta",
+        "price": 642.92,
+        "change": -0.78,
+        "high": 655.75,
+        "low": 637.71
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 293.74,
+        "change": -2.08,
+        "high": 299.93,
+        "low": 290.8
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 423.22,
+        "change": -0.29,
+        "high": 424.59,
+        "low": 415.48
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 30.02,
+        "change": 1.59,
+        "high": 30.49,
+        "low": 28.49
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 357.34,
+        "change": 1.92,
+        "high": 358.18,
+        "low": 351.19
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.75,
+        "change": -2.23,
+        "high": 1.82,
+        "low": 1.69
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 58.73,
+        "change": 0.93,
+        "high": 59.64,
+        "low": 56.87
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 22.8,
+        "change": -1.13,
+        "high": 23.3,
+        "low": 22.39
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.41,
+        "change": 2.32,
+        "high": 4.44,
+        "low": 4.19
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "92K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 472.46,
+      "value": 497.47368601,
+      "cost": 495.50994638250006,
+      "gain": 1.9637396274999332,
+      "gain_pct": 0.3963068030896921
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 152.32,
+      "value": 135.20508108800001,
+      "cost": 161.5399809584,
+      "gain": -26.334899870399994,
+      "gain_pct": -16.302403723312185
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.02,
+      "value": 87.94043189599999,
+      "cost": 214.47007443188,
+      "gain": -126.52964253588,
+      "gain_pct": -58.996409112576856
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 22.8,
+      "value": 113.71800048000001,
+      "cost": 452.6500120422,
+      "gain": -338.9320115622,
+      "gain_pct": -74.87727881262086
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.41,
+      "value": 27.070078959,
+      "cost": 69.8849997615,
+      "gain": -42.8149208025,
+      "gain_pct": -61.26482213438735
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 861.4072784329999,
+      "cost": 1394.05501357648,
+      "gain": -532.6477351434801,
+      "gain_pct": -38.20851616013059
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 632.678767098,
+      "current_pct": 73.4,
+      "target_pct": 20,
+      "diff": 53.4,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 228.728511335,
+      "current_pct": 26.6,
+      "target_pct": 50,
+      "diff": -23.4,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 861.4072784329999
+  },
+  "news": "[BBC Business]\nหัวข้อ: Decision on Rosebank oil field likely to be pushed into next year, MPs believe\nเนื้อหา: The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.\n\n[BBC Business]\nหัวข้อ: Open second bank account in case of cyber shutdown, Britons told\nเนื้อหา: The AI minister tells the BBC people should consider having two bank accounts as a precaution.\n\n[BBC Business]\nหัวข้อ: Where will Warren Buffett's billions go?\nเนื้อหา: Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.\n\n[BBC Business]\nหัวข้อ: Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96\nเนื้อหา: Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.\n\n[BBC Business]\nหัวข้อ: Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away\nเนื้อหา: The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.\n\n[CNBC]\nหัวข้อ: Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’\nเนื้อหา: Huang had been absent from the conference's first day as he testified on Capitol Hill.\n\n[CNBC]\nหัวข้อ: Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal\nเนื้อหา: Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.\n\n[CNBC]\nหัวข้อ: Private companies added 76,000 jobs in November, close to expectations\nเนื้อหา: The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.\n\n[CNBC]\nหัวข้อ: BlackRock unveils hybrid ETFs to expand access to private markets\nเนื้อหา: The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.\n\n[CNBC]\nหัวข้อ: Here's why apartment rents heated up during the slowest month of the year\nเนื้อหา: November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.\n\n[MarketWatch]\nหัวข้อ: ‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?\nเนื้อหา: “He said I’m treating a conversation we had 10 years ago as a contract.”\n\n[MarketWatch]\nหัวข้อ: High mortgage rates are hurting sales of engagement rings, major jeweler says\nเนื้อหา: “Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.\n\n[MarketWatch]\nหัวข้อ: Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.\nเนื้อหา: In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.\n\n[MarketWatch]\nหัวข้อ: Is it rude to ask people to give me cash — and only cash — this Christmas?\nเนื้อหา: ‘No one knows what I want more than me, and what I want depends on so many variables.’\n\n[MarketWatch]\nหัวข้อ: Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing\nเนื้อหา: Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.\n\n[Investing.com Gold]\nหัวข้อ: Citi now sees Fed hiking rates in January after December move\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan’s Katayama to hold online talks with US Treasury’s Bessent, TV Asahi says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: S&P 500 stalls as AI rebound loses steam, Fed in focus\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Brazil economy contracts for first time since 2021 as high rates bite\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Canadian dollar seen rebounding as fiscal spending boosts growth outlook: Reuters poll\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
