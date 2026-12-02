@@ -1,0 +1,270 @@
+{
+  "ts": "2026-12-02T23-37-38Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3679.3,
+      "change": 1.42,
+      "high": 3688.5,
+      "low": 3678.4
+    },
+    "sp500": {
+      "price": 7401.26,
+      "change": -0.04,
+      "high": 7427.36,
+      "low": 7381.75
+    },
+    "dxy": {
+      "price": 104.84,
+      "change": 0.11,
+      "high": 104.9,
+      "low": 104.6
+    },
+    "vix": {
+      "price": 18.38,
+      "change": -4.57,
+      "high": 19.93,
+      "low": 18.19
+    },
+    "btc": {
+      "price": 58840.8,
+      "change": -1.31,
+      "high": 60433.88,
+      "low": 58845.34
+    },
+    "eth": {
+      "price": 1643.04,
+      "change": -1.12,
+      "high": 1688.86,
+      "low": 1642.82
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 350.95,
+        "change": -0.07,
+        "high": 352.3,
+        "low": 349.46
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 476.54,
+        "change": 0.23,
+        "high": 478.22,
+        "low": 468.07
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 151.72,
+        "change": -3.16,
+        "high": 153.43,
+        "low": 149.22
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 262.47,
+        "change": -0.0,
+        "high": 267.0,
+        "low": 260.89
+      },
+      "META": {
+        "name": "Meta",
+        "price": 646.3,
+        "change": -0.26,
+        "high": 655.75,
+        "low": 637.71
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 291.63,
+        "change": -2.78,
+        "high": 299.93,
+        "low": 290.8
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 424.59,
+        "change": 0.03,
+        "high": 427.86,
+        "low": 415.48
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 30.13,
+        "change": 1.96,
+        "high": 30.49,
+        "low": 28.49
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 359.25,
+        "change": 2.47,
+        "high": 360.7,
+        "low": 351.19
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.75,
+        "change": -2.23,
+        "high": 1.82,
+        "low": 1.69
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 58.56,
+        "change": 0.64,
+        "high": 59.64,
+        "low": 56.87
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 22.68,
+        "change": -1.65,
+        "high": 23.3,
+        "low": 22.39
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.36,
+        "change": 1.16,
+        "high": 4.44,
+        "low": 4.19
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "92K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 476.54,
+      "value": 501.76969549000006,
+      "cost": 495.50994638250006,
+      "gain": 6.259749107499999,
+      "gain_pct": 1.26329434014386
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 151.72,
+      "value": 134.672498048,
+      "cost": 161.5399809584,
+      "gain": -26.867482910400014,
+      "gain_pct": -16.632094885116373
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.13,
+      "value": 88.262665324,
+      "cost": 214.47007443188,
+      "gain": -126.20740910788,
+      "gain_pct": -58.84616277688009
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 22.68,
+      "value": 113.119484688,
+      "cost": 452.6500120422,
+      "gain": -339.5305273542,
+      "gain_pct": -75.00950366097548
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.36,
+      "value": 26.763161964000002,
+      "cost": 69.8849997615,
+      "gain": -43.12183779749999,
+      "gain_pct": -61.70399648660517
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 864.5875055140001,
+      "cost": 1394.05501357648,
+      "gain": -529.4675080624799,
+      "gain_pct": -37.98038835670616
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 636.4421935380001,
+      "current_pct": 73.6,
+      "target_pct": 20,
+      "diff": 53.6,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 228.14531197600002,
+      "current_pct": 26.4,
+      "target_pct": 50,
+      "diff": -23.6,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 864.5875055140001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Decision on Rosebank oil field likely to be pushed into next year\nเนื้อหา: The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.\n\n[BBC Business]\nหัวข้อ: What we've learned and what we still don't know as Jensen Huang appears for public hearing\nเนื้อหา: The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.\n\n[BBC Business]\nหัวข้อ: Open second bank account in case of cyber shutdown, Britons told\nเนื้อหา: The AI minister tells the BBC people should consider having two bank accounts as a precaution.\n\n[BBC Business]\nหัวข้อ: Government confirm 'historic' £1.7bn rail fleet deal\nเนื้อหา: Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.\n\n[BBC Business]\nหัวข้อ: Ford recalls more than 700,000 cars due to potential carbon monoxide leaks\nเนื้อหา: Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.\n\n[CNBC]\nหัวข้อ: Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’\nเนื้อหา: Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.\n\n[CNBC]\nหัวข้อ: Trump administration proposes first definition for ultraprocessed foods, new school lunch rules\nเนื้อหา: HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.\n\n[CNBC]\nหัวข้อ: Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales\nเนื้อหา: Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.\n\n[CNBC]\nหัวข้อ: Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’\nเนื้อหา: Huang had been absent from the conference's first day as he testified on Capitol Hill.\n\n[CNBC]\nหัวข้อ: Salesforce stock sinks 10% on weak earnings and revenue forecast\nเนื้อหา: Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.\n\n[MarketWatch]\nหัวข้อ: Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died\nเนื้อหา: Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.\n\n[MarketWatch]\nหัวข้อ: Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’\nเนื้อหา: Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.\n\n[MarketWatch]\nหัวข้อ: ‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?\nเนื้อหา: “He said I’m treating a conversation we had 10 years ago as a contract.”\n\n[MarketWatch]\nหัวข้อ: Snowflake’s stock pops as blowout sales forecast outweighs earnings miss\nเนื้อหา: Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.\n\n[MarketWatch]\nหัวข้อ: Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth\nเนื้อหา: Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.\n\n[Investing.com Gold]\nหัวข้อ: Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Tech stocks lag as traders weigh AI trade, Fed path\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trading Day: AI nerves, dollar’s verve\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dan Sundheim’s hedge fund D1 defies AI selloff, up 26.3% on the year\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street ends mixed; Nvidia weighs on Nasdaq\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
