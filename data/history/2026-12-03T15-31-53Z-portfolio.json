@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-03T15-31-53Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 467.37,
+      "value": 492.114203595,
+      "cost": 495.50994638250006,
+      "gain": -3.395742787500069,
+      "gain_pct": -0.6853026487744377,
+      "today_change": -1.92
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 149.27,
+      "value": 132.49778396800002,
+      "cost": 161.5399809584,
+      "gain": -29.042196990399987,
+      "gain_pct": -17.97833379581676,
+      "today_change": -1.61
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.46,
+      "value": 89.229365608,
+      "cost": 214.47007443188,
+      "gain": -125.24070882388,
+      "gain_pct": -58.395423769789836,
+      "today_change": 1.1
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 22.99,
+      "value": 114.665650484,
+      "cost": 452.6500120422,
+      "gain": -337.9843615582,
+      "gain_pct": -74.66792280272604,
+      "today_change": 1.37
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.54,
+      "value": 27.868063146,
+      "cost": 69.8849997615,
+      "gain": -42.0169366155,
+      "gain_pct": -60.12296881862099,
+      "today_change": 4.13
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 25.91,
+      "value": 108.12140914599999,
+      "cost": 61.19646719899999,
+      "gain": 46.924941947,
+      "gain_pct": 76.67916808728266,
+      "today_change": 38.33
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 12.05,
+      "value": 130.31100637,
+      "cost": 61.09909999086,
+      "gain": 69.21190637914,
+      "gain_pct": 113.27811111701094,
+      "today_change": -1.39
+    },
+    "__total__": {
+      "value": 1094.807482317,
+      "cost": 1516.3505807663398,
+      "gain": -421.5430984493398,
+      "gain_pct": -27.799844165080778
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 624.611987563,
+      "current_pct": 57.1,
+      "target_pct": 20,
+      "diff": 37.1,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 231.763079238,
+      "current_pct": 21.2,
+      "target_pct": 50,
+      "diff": -28.8,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1094.807482317
+  },
+  "news": "[BBC Business] Electricity grid operator boss resigns as government backs fresh leadership\nThe government says it supports the decision by Neso's board that fresh leadership was needed\n\n[BBC Business] Petrol prices fall 16p in November in biggest monthly drop on record\nDespite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.\n\n[BBC Business] Tech companies issue urgent call for advanced security over AI threat\nMajor tech firms are calling for encryption upgrades after a warning from US security agency the NSA.\n\n[BBC Business] Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker\nThe revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.\n\n[CNBC] Bitcoin plunges 13% as quantum security worries grow\nCryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.\n\n[CNBC] Tech companies give markets a scare about encryption. What investors need to know\nA leak from Anthropic is posing theoretical threats to next-gen cryptographic standards\n\n[CNBC] 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning\nTech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.\n\n[CNBC] Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.\nNvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.\n\n[MarketWatch] Is it rude to ask people to give me cash — and only cash — this Christmas?\n‘No one knows what I want more than me, and what I want depends on so many variables.’\n\n[MarketWatch] Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’\nBuffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.\n\n[MarketWatch] Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?\nWe were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?\n\n[MarketWatch] I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?\n“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}

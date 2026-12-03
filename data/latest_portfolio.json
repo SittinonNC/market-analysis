@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-02T11-30-47Z",
+  "ts": "2026-12-03T15-31-53Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 475.46,
-      "value": 500.63251651,
+      "current_price": 467.37,
+      "value": 492.114203595,
       "cost": 495.50994638250006,
-      "gain": 5.122570127499955,
-      "gain_pct": 1.0337976391589279,
-      "today_change": -2.41
+      "gain": -3.395742787500069,
+      "gain_pct": -0.6853026487744377,
+      "today_change": -1.92
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 156.67,
-      "value": 139.066308128,
+      "current_price": 149.27,
+      "value": 132.49778396800002,
       "cost": 161.5399809584,
-      "gain": -22.473672830400005,
-      "gain_pct": -13.912142800231885,
-      "today_change": 2.7
+      "gain": -29.042196990399987,
+      "gain_pct": -17.97833379581676,
+      "today_change": -1.61
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 29.55,
-      "value": 86.56361634,
+      "current_price": 30.46,
+      "value": 89.229365608,
       "cost": 214.47007443188,
-      "gain": -127.90645809188,
-      "gain_pct": -59.6383707287357,
-      "today_change": 3.36
+      "gain": -125.24070882388,
+      "gain_pct": -58.395423769789836,
+      "today_change": 1.1
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 23.06,
-      "value": 115.014784696,
+      "current_price": 22.99,
+      "value": 114.665650484,
       "cost": 452.6500120422,
-      "gain": -337.6352273462,
-      "gain_pct": -74.59079164118585,
-      "today_change": 6.56
+      "gain": -337.9843615582,
+      "gain_pct": -74.66792280272604,
+      "today_change": 1.37
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.31,
-      "value": 26.456244968999997,
+      "current_price": 4.54,
+      "value": 27.868063146,
       "cost": 69.8849997615,
-      "gain": -43.4287547925,
-      "gain_pct": -62.14317083882301,
-      "today_change": 5.64
+      "gain": -42.0169366155,
+      "gain_pct": -60.12296881862099,
+      "today_change": 4.13
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 15.6,
-      "value": 65.09818535999999,
+      "current_price": 25.91,
+      "value": 108.12140914599999,
       "cost": 61.19646719899999,
-      "gain": 3.901718160999998,
-      "gain_pct": 6.375724514149334,
-      "today_change": -4.53
+      "gain": 46.924941947,
+      "gain_pct": 76.67916808728266,
+      "today_change": 38.33
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 11.67,
-      "value": 126.201613638,
+      "current_price": 12.05,
+      "value": 130.31100637,
       "cost": 61.09909999086,
-      "gain": 65.10251364714,
-      "gain_pct": 106.55232835979398,
-      "today_change": 4.01
+      "gain": 69.21190637914,
+      "gain_pct": 113.27811111701094,
+      "today_change": -1.39
     },
     "__total__": {
-      "value": 1059.0332696409998,
+      "value": 1094.807482317,
       "cost": 1516.3505807663398,
-      "gain": -457.31731112534,
-      "gain_pct": -30.15907514568425
+      "gain": -421.5430984493398,
+      "gain_pct": -27.799844165080778
     }
   },
   "allocation": {
     "mag7": {
-      "value": 639.698824638,
-      "current_pct": 60.4,
+      "value": 624.611987563,
+      "current_pct": 57.1,
       "target_pct": 20,
-      "diff": 40.4,
+      "diff": 37.1,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 228.034646005,
-      "current_pct": 21.5,
+      "value": 231.763079238,
+      "current_pct": 21.2,
       "target_pct": 50,
-      "diff": -28.5,
+      "diff": -28.8,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1059.0332696409998
+    "__total__": 1094.807482317
   },
-  "news": "[BBC Business] Open second bank account in case of cyber shutdown, Britons told\nThe AI minister tells the BBC people should consider having two bank accounts as a precaution.\n\n[BBC Business] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96\nBuffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.\n\n[BBC Business] Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away\nThe US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.\n\n[BBC Business] From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich\nBuffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.\n\n[CNBC] Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say\nIn remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"\n\n[CNBC] Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders\nRubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.\n\n[CNBC] Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade\nSenate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.\n\n[CNBC] MLB begins player lockout after failing to reach new labor deal\nMajor League Baseball began a lockout of its players from 12:01 a.m. ET Wednesday after failing to reach a new labor deal with the MLBPA.\n\n[MarketWatch] I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?\n“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”\n\n[MarketWatch] Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027\nOne research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.\n\n[MarketWatch] I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?\n“I’ve read that this strategy is not always as successful as it sounds.”\n\n[MarketWatch] Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife\nThe investment world is remembering the late, great Warren Buffett.",
+  "news": "[BBC Business] Electricity grid operator boss resigns as government backs fresh leadership\nThe government says it supports the decision by Neso's board that fresh leadership was needed\n\n[BBC Business] Petrol prices fall 16p in November in biggest monthly drop on record\nDespite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.\n\n[BBC Business] Tech companies issue urgent call for advanced security over AI threat\nMajor tech firms are calling for encryption upgrades after a warning from US security agency the NSA.\n\n[BBC Business] Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker\nThe revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.\n\n[CNBC] Bitcoin plunges 13% as quantum security worries grow\nCryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.\n\n[CNBC] Tech companies give markets a scare about encryption. What investors need to know\nA leak from Anthropic is posing theoretical threats to next-gen cryptographic standards\n\n[CNBC] 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning\nTech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.\n\n[CNBC] Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.\nNvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.\n\n[MarketWatch] Is it rude to ask people to give me cash — and only cash — this Christmas?\n‘No one knows what I want more than me, and what I want depends on so many variables.’\n\n[MarketWatch] Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’\nBuffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.\n\n[MarketWatch] Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?\nWe were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?\n\n[MarketWatch] I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?\n“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
