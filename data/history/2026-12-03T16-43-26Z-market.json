@@ -1,0 +1,270 @@
+{
+  "ts": "2026-12-03T16-43-26Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3772.7,
+      "change": 2.53,
+      "high": 3803.4,
+      "low": 3662.9
+    },
+    "sp500": {
+      "price": 7406.56,
+      "change": 0.07,
+      "high": 7409.8,
+      "low": 7345.47
+    },
+    "dxy": {
+      "price": 105.07,
+      "change": 0.22,
+      "high": 105.1,
+      "low": 104.82
+    },
+    "vix": {
+      "price": 18.75,
+      "change": 2.01,
+      "high": 21.87,
+      "low": 18.56
+    },
+    "btc": {
+      "price": 54447.53,
+      "change": -7.51,
+      "high": 59537.61,
+      "low": 50902.66
+    },
+    "eth": {
+      "price": 1619.92,
+      "change": -1.53,
+      "high": 1667.47,
+      "low": 1487.39
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 345.55,
+        "change": -1.54,
+        "high": 349.45,
+        "low": 343.72
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 467.35,
+        "change": -1.93,
+        "high": 470.21,
+        "low": 465.51
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 150.74,
+        "change": -0.65,
+        "high": 152.16,
+        "low": 146.1
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 259.14,
+        "change": -1.27,
+        "high": 260.22,
+        "low": 255.18
+      },
+      "META": {
+        "name": "Meta",
+        "price": 634.53,
+        "change": -1.82,
+        "high": 636.97,
+        "low": 625.0
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 291.18,
+        "change": -0.15,
+        "high": 292.15,
+        "low": 288.77
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 425.53,
+        "change": 0.22,
+        "high": 427.11,
+        "low": 418.08
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 30.61,
+        "change": 1.59,
+        "high": 31.08,
+        "low": 29.74
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 364.09,
+        "change": 1.35,
+        "high": 367.14,
+        "low": 359.79
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.85,
+        "change": 5.71,
+        "high": 1.87,
+        "low": 1.65
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 60.56,
+        "change": 3.42,
+        "high": 60.98,
+        "low": 58.44
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 23.1,
+        "change": 1.85,
+        "high": 23.61,
+        "low": 22.26
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.54,
+        "change": 4.13,
+        "high": 4.64,
+        "low": 4.3
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "92K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 467.35,
+      "value": 492.09314472500006,
+      "cost": 495.50994638250006,
+      "gain": -3.4168016575000024,
+      "gain_pct": -0.6895525876815525
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 150.74,
+      "value": 133.80261241600002,
+      "cost": 161.5399809584,
+      "gain": -27.73736854239999,
+      "gain_pct": -17.17059044939652
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.61,
+      "value": 89.668774828,
+      "cost": 214.47007443188,
+      "gain": -124.80129960388,
+      "gain_pct": -58.190542402930625
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 23.1,
+      "value": 115.21428996000002,
+      "cost": 452.6500120422,
+      "gain": -337.43572208219996,
+      "gain_pct": -74.54671669173429
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.54,
+      "value": 27.868063146,
+      "cost": 69.8849997615,
+      "gain": -42.0169366155,
+      "gain_pct": -60.12296881862099
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 858.6468850750001,
+      "cost": 1394.05501357648,
+      "gain": -535.4081285014798,
+      "gain_pct": -38.40652795529769
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 625.8957571410001,
+      "current_pct": 72.9,
+      "target_pct": 20,
+      "diff": 52.9,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 232.751127934,
+      "current_pct": 27.1,
+      "target_pct": 50,
+      "diff": -22.9,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 858.6468850750001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Electricity grid operator boss resigns as government backs fresh leadership\nเนื้อหา: The government says it supports the decision by Neso's board that fresh leadership was needed\n\n[BBC Business]\nหัวข้อ: Petrol prices fall 16p in November in biggest monthly drop on record\nเนื้อหา: Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.\n\n[BBC Business]\nหัวข้อ: Tech companies issue urgent call for advanced security over AI threat\nเนื้อหา: Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.\n\n[BBC Business]\nหัวข้อ: Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker\nเนื้อหา: The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.\n\n[BBC Business]\nหัวข้อ: 'It used to be against my morals': The young defence entrepreneurs\nเนื้อหา: The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.\n\n[CNBC]\nหัวข้อ: Bitcoin drops 8% as quantum security worries grow\nเนื้อหา: Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.\n\n[CNBC]\nหัวข้อ: Tech companies give markets a scare about encryption. What investors need to know\nเนื้อหา: A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards\n\n[CNBC]\nหัวข้อ: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC\nเนื้อหา: Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.\n\n[CNBC]\nหัวข้อ: 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning\nเนื้อหา: Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.\n\n[CNBC]\nหัวข้อ: Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.\nเนื้อหา: Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.\n\n[MarketWatch]\nหัวข้อ: Why Big Tech’s encryption warning sent bitcoin down over 10%\nเนื้อหา: The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.\n\n[MarketWatch]\nหัวข้อ: Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers\nเนื้อหา: Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.\n\n[MarketWatch]\nหัวข้อ: ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.\nเนื้อหา: “She had unmonitored access to their entire estate but denied taking anything.”\n\n[MarketWatch]\nหัวข้อ: Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.\nเนื้อหา: The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.\n\n[MarketWatch]\nหัวข้อ: ‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?\nเนื้อหา: “The paucity of her personal details makes it impossible to stand in judgment.”\n\n[Investing.com Gold]\nหัวข้อ: US senators grill Nvidia CEO Jensen Huang over China\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar rallies on Fed rate hike expectations, safe-haven appeal\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan, US finance chiefs reaffirm FX cooperation as yen slumps\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall St falls as investors focus on Nvidia CEO Huang’s Senate hearing\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: China’s DeepSeek sets limits on open-source models as global AI safety fears mount\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
