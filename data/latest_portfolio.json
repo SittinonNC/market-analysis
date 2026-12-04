@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-03T15-31-53Z",
+  "ts": "2026-12-04T21-18-27Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 467.37,
-      "value": 492.114203595,
+      "current_price": 450.0,
+      "value": 473.82457500000004,
       "cost": 495.50994638250006,
-      "gain": -3.395742787500069,
-      "gain_pct": -0.6853026487744377,
-      "today_change": -1.92
+      "gain": -21.685371382500023,
+      "gain_pct": -4.376374589615279,
+      "today_change": -3.66
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 149.27,
-      "value": 132.49778396800002,
+      "current_price": 138.81,
+      "value": 123.21308630400002,
       "cost": 161.5399809584,
-      "gain": -29.042196990399987,
-      "gain_pct": -17.97833379581676,
-      "today_change": -1.61
+      "gain": -38.32689465439999,
+      "gain_pct": -23.72594971660297,
+      "today_change": -7.81
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 30.46,
-      "value": 89.229365608,
+      "current_price": 27.94,
+      "value": 81.847290712,
       "cost": 214.47007443188,
-      "gain": -125.24070882388,
-      "gain_pct": -58.395423769789836,
-      "today_change": 1.1
+      "gain": -132.62278371987998,
+      "gain_pct": -61.83743073302455,
+      "today_change": -8.06
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 22.99,
-      "value": 114.665650484,
+      "current_price": 19.76,
+      "value": 98.55560041600002,
       "cost": 452.6500120422,
-      "gain": -337.9843615582,
-      "gain_pct": -74.66792280272604,
-      "today_change": 1.37
+      "gain": -354.0944116262,
+      "gain_pct": -78.22697497093807,
+      "today_change": -13.03
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.54,
-      "value": 27.868063146,
+      "current_price": 4.34,
+      "value": 26.640395166,
       "cost": 69.8849997615,
-      "gain": -42.0169366155,
-      "gain_pct": -60.12296881862099,
-      "today_change": 4.13
+      "gain": -43.24460459549999,
+      "gain_pct": -61.8796662274923,
+      "today_change": -2.47
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 25.91,
-      "value": 108.12140914599999,
+      "current_price": 23.92,
+      "value": 99.817217552,
       "cost": 61.19646719899999,
-      "gain": 46.924941947,
-      "gain_pct": 76.67916808728266,
-      "today_change": 38.33
+      "gain": 38.62075035300001,
+      "gain_pct": 63.10944425502901,
+      "today_change": -8.18
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 12.05,
-      "value": 130.31100637,
+      "current_price": 12.47,
+      "value": 134.852966758,
       "cost": 61.09909999086,
-      "gain": 69.21190637914,
-      "gain_pct": 113.27811111701094,
-      "today_change": -1.39
+      "gain": 73.75386676714001,
+      "gain_pct": 120.71187100656651,
+      "today_change": 2.8
     },
     "__total__": {
-      "value": 1094.807482317,
+      "value": 1038.7511319080002,
       "cost": 1516.3505807663398,
-      "gain": -421.5430984493398,
-      "gain_pct": -27.799844165080778
+      "gain": -477.59944885833966,
+      "gain_pct": -31.496637711377296
     }
   },
   "allocation": {
     "mag7": {
-      "value": 624.611987563,
-      "current_pct": 57.1,
+      "value": 597.037661304,
+      "current_pct": 57.5,
       "target_pct": 20,
-      "diff": 37.1,
+      "diff": 37.5,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 231.763079238,
-      "current_pct": 21.2,
+      "value": 207.043286294,
+      "current_pct": 19.9,
       "target_pct": 50,
-      "diff": -28.8,
+      "diff": -30.1,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1094.807482317
+    "__total__": 1038.7511319080002
   },
-  "news": "[BBC Business] Electricity grid operator boss resigns as government backs fresh leadership\nThe government says it supports the decision by Neso's board that fresh leadership was needed\n\n[BBC Business] Petrol prices fall 16p in November in biggest monthly drop on record\nDespite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.\n\n[BBC Business] Tech companies issue urgent call for advanced security over AI threat\nMajor tech firms are calling for encryption upgrades after a warning from US security agency the NSA.\n\n[BBC Business] Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker\nThe revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.\n\n[CNBC] Bitcoin plunges 13% as quantum security worries grow\nCryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.\n\n[CNBC] Tech companies give markets a scare about encryption. What investors need to know\nA leak from Anthropic is posing theoretical threats to next-gen cryptographic standards\n\n[CNBC] 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning\nTech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.\n\n[CNBC] Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.\nNvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.\n\n[MarketWatch] Is it rude to ask people to give me cash — and only cash — this Christmas?\n‘No one knows what I want more than me, and what I want depends on so many variables.’\n\n[MarketWatch] Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’\nBuffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.\n\n[MarketWatch] Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?\nWe were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?\n\n[MarketWatch] I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?\n“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+  "news": "[BBC Business] Nvidia shares tumble and US markets slide on ongoing AI concerns\nSeveral key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\n[BBC Business] OECD upgrades UK growth outlook but  says inflation risks remain\nThe research organisation says higher energy costs and weather volatility could undermine growth next year.\n\n[BBC Business] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision\nEconomists had expected the economy to add 90,000 in the month.\n\n[BBC Business] Wall Street to launch all-night share trading\nRound the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.\n\n[CNBC] Bitcoin faces a race against time to prepare for quantum threat\nThe challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.\n\n[CNBC] 10-year Treasury yield slides after unexpected November decline in jobs\nTreasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.\n\n[CNBC] OpenAI tells employees it must ‘lean into the pressures’ of being public company\nBrockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.\n\n[CNBC] John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info\nProsecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.\n\n[MarketWatch] Treasury yields are falling Friday, but don’t blame the ugly jobs report\nThe recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”\n\n[MarketWatch] AI isn’t coming for your job. It’s creating new ones instead.\nMaybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.\n\n[MarketWatch] Oracle shares sink toward their worst year since 2001 as debt fears mount\nFresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.\n\n[MarketWatch] Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes\nUnexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
