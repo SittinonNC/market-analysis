@@ -1,136 +1,136 @@
 {
-  "ts": "2026-12-04T02-43-13Z",
+  "ts": "2026-12-04T22-05-08Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3740.3,
-      "change": 1.65,
-      "high": 3778.7,
-      "low": 3739.5
+      "price": 3820.4,
+      "change": 1.31,
+      "high": 3820.9,
+      "low": 3653.6
     },
     "sp500": {
-      "price": 7405.98,
-      "change": 0.06,
-      "high": 7421.78,
-      "low": 7345.47
+      "price": 7297.07,
+      "change": -1.47,
+      "high": 7372.14,
+      "low": 7269.2
     },
     "dxy": {
-      "price": 105.07,
-      "change": 0.22,
-      "high": 105.16,
-      "low": 105.06
+      "price": 104.94,
+      "change": -0.1,
+      "high": 105.31,
+      "low": 104.65
     },
     "vix": {
-      "price": 18.46,
-      "change": 0.44,
-      "high": 21.87,
-      "low": 18.06
+      "price": 21.67,
+      "change": 17.39,
+      "high": 22.42,
+      "low": 18.98
     },
     "btc": {
-      "price": 51774.28,
-      "change": 0.0,
+      "price": 48361.47,
+      "change": -8.34,
       "high": 53490.88,
-      "low": 51796.36
+      "low": 47721.9
     },
     "eth": {
-      "price": 1587.2,
-      "change": 0.0,
+      "price": 1507.45,
+      "change": -6.42,
       "high": 1621.75,
-      "low": 1588.1
+      "low": 1493.67
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
-        "price": 346.85,
-        "change": -1.17,
-        "high": 349.49,
-        "low": 343.72
+        "price": 345.87,
+        "change": -0.28,
+        "high": 350.92,
+        "low": 344.27
       },
       "MSFT": {
         "name": "Microsoft",
-        "price": 467.11,
-        "change": -1.98,
-        "high": 470.31,
-        "low": 465.51
+        "price": 450.0,
+        "change": -3.66,
+        "high": 459.16,
+        "low": 446.2
       },
       "NVDA": {
         "name": "Nvidia",
-        "price": 150.57,
-        "change": -0.76,
-        "high": 152.33,
-        "low": 146.1
+        "price": 138.81,
+        "change": -7.81,
+        "high": 141.18,
+        "low": 136.51
       },
       "AMZN": {
         "name": "Amazon",
-        "price": 258.78,
-        "change": -1.41,
-        "high": 260.96,
-        "low": 255.18
+        "price": 254.52,
+        "change": -1.65,
+        "high": 259.42,
+        "low": 252.33
       },
       "META": {
         "name": "Meta",
-        "price": 627.51,
-        "change": -2.91,
-        "high": 636.97,
-        "low": 625.0
+        "price": 625.7,
+        "change": -0.29,
+        "high": 651.28,
+        "low": 622.45
       },
       "GOOGL": {
         "name": "Alphabet",
-        "price": 291.71,
-        "change": 0.03,
-        "high": 292.15,
-        "low": 288.77
+        "price": 285.39,
+        "change": -2.17,
+        "high": 294.42,
+        "low": 283.34
       },
       "TSLA": {
         "name": "Tesla",
-        "price": 424.76,
-        "change": 0.04,
-        "high": 430.5,
-        "low": 418.08
+        "price": 410.65,
+        "change": -3.32,
+        "high": 424.57,
+        "low": 408.36
       }
     },
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
-        "price": 30.39,
-        "change": 0.86,
-        "high": 31.35,
-        "low": 29.73
+        "price": 27.94,
+        "change": -8.06,
+        "high": 29.99,
+        "low": 27.18
       },
       "UNH": {
         "name": "UnitedHealth",
-        "price": 362.97,
-        "change": 1.04,
-        "high": 367.14,
-        "low": 359.79
+        "price": 362.16,
+        "change": -0.22,
+        "high": 370.83,
+        "low": 361.4
       },
       "EOSE": {
         "name": "Eos Energy",
-        "price": 1.83,
-        "change": 4.57,
-        "high": 1.97,
-        "low": 1.65
+        "price": 1.69,
+        "change": -7.65,
+        "high": 1.84,
+        "low": 1.68
       },
       "RKLB": {
         "name": "Rocket Lab",
-        "price": 60.13,
-        "change": 2.68,
-        "high": 61.44,
-        "low": 58.44
+        "price": 55.93,
+        "change": -6.98,
+        "high": 60.09,
+        "low": 55.83
       },
       "OKLO": {
         "name": "Oklo",
-        "price": 22.72,
-        "change": 0.18,
-        "high": 23.61,
-        "low": 22.26
+        "price": 19.76,
+        "change": -13.03,
+        "high": 22.35,
+        "low": 19.65
       },
       "ONDS": {
         "name": "Ondas Holdings",
-        "price": 4.45,
-        "change": 2.06,
-        "high": 4.64,
-        "low": 4.3
+        "price": 4.34,
+        "change": -2.47,
+        "high": 4.49,
+        "low": 4.2
       }
     }
   },
@@ -139,95 +139,54 @@
     "rating": "N/A"
   },
   "calendar": {
-    "today": [
-      {
-        "title": "Employment Change",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "19.2K",
-        "previous": "-4.7K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "6.7%",
-        "previous": "6.7%"
-      },
-      {
-        "title": "Average Hourly Earnings m/m",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.3%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "Non-Farm Employment Change",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "4.1%",
-        "previous": "4.1%"
-      }
-    ],
+    "today": [],
     "upcoming": []
   },
   "pnl": {
     "MSFT": {
       "shares": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 467.11,
-      "value": 491.840438285,
+      "current_price": 450.0,
+      "value": 473.82457500000004,
       "cost": 495.50994638250006,
-      "gain": -3.6695080975000565,
-      "gain_pct": -0.7405518545671018
+      "gain": -21.685371382500023,
+      "gain_pct": -4.376374589615279
     },
     "NVDA": {
       "shares": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 150.57,
-      "value": 133.651713888,
+      "current_price": 138.81,
+      "value": 123.21308630400002,
       "cost": 161.5399809584,
-      "gain": -27.88826707040002,
-      "gain_pct": -17.264002945241057
+      "gain": -38.32689465439999,
+      "gain_pct": -23.72594971660297
     },
     "ASTS": {
       "shares": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 30.39,
-      "value": 89.024307972,
+      "current_price": 27.94,
+      "value": 81.847290712,
       "cost": 214.47007443188,
-      "gain": -125.44576645987999,
-      "gain_pct": -58.491035074324124
+      "gain": -132.62278371987998,
+      "gain_pct": -61.83743073302455
     },
     "OKLO": {
       "shares": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 22.72,
-      "value": 113.318989952,
+      "current_price": 19.76,
+      "value": 98.55560041600002,
       "cost": 452.6500120422,
-      "gain": -339.3310220902,
-      "gain_pct": -74.96542871152396
+      "gain": -354.0944116262,
+      "gain_pct": -78.22697497093807
     },
     "ONDS": {
       "shares": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.45,
-      "value": 27.315612555,
+      "current_price": 4.34,
+      "value": 26.640395166,
       "cost": 69.8849997615,
-      "gain": -42.5693872065,
-      "gain_pct": -60.913482652613084
+      "gain": -43.24460459549999,
+      "gain_pct": -61.8796662274923
     },
     "ARQQ": {
       "value": "N/A",
@@ -242,25 +201,25 @@
       "gain_pct": "N/A"
     },
     "__total__": {
-      "value": 855.1510626520001,
+      "value": 804.0809475980001,
       "cost": 1394.05501357648,
-      "gain": -538.9039509244799,
-      "gain_pct": -38.65729441637382
+      "gain": -589.9740659784799,
+      "gain_pct": -42.32071620078234
     }
   },
   "allocation": {
     "mag7": {
-      "value": 625.492152173,
-      "current_pct": 73.1,
+      "value": 597.037661304,
+      "current_pct": 74.3,
       "target_pct": 20,
-      "diff": 53.1,
+      "diff": 54.3,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 229.658910479,
-      "current_pct": 26.9,
+      "value": 207.043286294,
+      "current_pct": 25.7,
       "target_pct": 50,
-      "diff": -23.1,
+      "diff": -24.3,
       "status": "Underweight"
     },
     "crypto": {
@@ -277,9 +236,9 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 855.1510626520001
+    "__total__": 804.0809475980001
   },
-  "news": "[BBC Business]\nหัวข้อ: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\nเนื้อหา: The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.\n\n[BBC Business]\nหัวข้อ: The biggest revelations of Jensen Huang's week in Washington\nเนื้อหา: The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.\n\n[BBC Business]\nหัวข้อ: Number of billionaires hits record high, banking giant says\nเนื้อหา: The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.\n\n[BBC Business]\nหัวข้อ: Three pairs of scissors? How to win at Secret Santa gifting\nเนื้อหา: Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.\n\n[BBC Business]\nหัวข้อ: Electricity grid operator boss resigns as government backs fresh leadership\nเนื้อหา: The government says it supports the decision by Neso's board that fresh leadership was needed\n\n[CNBC]\nหัวข้อ: ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing\nเนื้อหา: Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.\n\n[CNBC]\nหัวข้อ: Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies\nเนื้อหา: Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.\n\n[CNBC]\nหัวข้อ: Trump says he received phone call from Warsh ahead of Fed meeting\nเนื้อหา: Trump said the pair discussed the economy and the labor market.\n\n[CNBC]\nหัวข้อ: Jensen Huang testimony shows national security commitment, Nvidia says\nเนื้อหา: Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.\n\n[CNBC]\nหัวข้อ: AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'\nเนื้อหา: Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration\n\n[MarketWatch]\nหัวข้อ: Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut\nเนื้อหา: Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.\n\n[MarketWatch]\nหัวข้อ: ‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?\nเนื้อหา: “The paucity of her personal details makes it impossible to stand in judgment.”\n\n[MarketWatch]\nหัวข้อ: Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.\nเนื้อหา: The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.\nเนื้อหา: Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate\n\n[MarketWatch]\nหัวข้อ: Tesla’s annual meeting covers everything under the sun — except what investors care about most\nเนื้อหา: Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.\n\n[Investing.com Gold]\nหัวข้อ: Dollar heads for sixth weekly gain as bets on Fed tightening grow\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Chinese cybersecurity stocks surge amid growing fears about data security\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Nvidia CEO faces ridicule and rebuke from both parties over affair scandal\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: China’s central bank to assess AI impact, keep policy supportive\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Indonesia central bank remains in the market to stabilise rupiah after new record low\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Nvidia shares tumble and US markets slide on ongoing AI concerns\nเนื้อหา: Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\n[BBC Business]\nหัวข้อ: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress\nเนื้อหา: The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.\n\n[BBC Business]\nหัวข้อ: Surprise 6,000 fall in US jobs in November ahead of Fed rate decision\nเนื้อหา: Economists had expected the economy to add 90,000 in the month.\n\n[BBC Business]\nหัวข้อ: Wall Street to launch all-night share trading\nเนื้อหา: Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.\n\n[BBC Business]\nหัวข้อ: OECD upgrades UK growth outlook but  says inflation risks remain\nเนื้อหา: The research organisation says higher energy costs and weather volatility could undermine growth next year.\n\n[CNBC]\nหัวข้อ: Nvidia says quarterly earnings filing will be delayed\nเนื้อหา: Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.\n\n[CNBC]\nหัวข้อ: Bitcoin faces a race against time to prepare for quantum threat\nเนื้อหา: The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.\n\n[CNBC]\nหัวข้อ: OpenAI tells employees it must ‘lean into the pressures’ of being public company\nเนื้อหา: Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.\n\n[CNBC]\nหัวข้อ: 10-year Treasury yield slides after unexpected November decline in jobs\nเนื้อหา: Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.\n\n[CNBC]\nหัวข้อ: John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info\nเนื้อหา: Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.\n\n[MarketWatch]\nหัวข้อ: ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?\nเนื้อหา: “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”\n\n[MarketWatch]\nหัวข้อ: These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says\nเนื้อหา: Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline\nเนื้อหา: The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.\n\n[MarketWatch]\nหัวข้อ: Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.\nเนื้อหา: Freedom Holding Corp.’s stock falls 25% as SEC alleges fraud against the company and its CEO.\n\n[MarketWatch]\nหัวข้อ: Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances\nเนื้อหา: A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.\n\n[Investing.com Gold]\nหัวข้อ: Trump says he does not think Putin will attend G20 summit\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks slip on Nvidia filing delay\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Hedge funds boost bullish Brent oil bets at fastest pace since August\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street records sharp drop as Nvidia sparks fresh AI worries\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump backs Nvidia’s Jensen Huang despite bipartisan grilling\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
