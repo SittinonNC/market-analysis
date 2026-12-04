@@ -1,0 +1,286 @@
+{
+  "ts": "2026-12-04T02-43-13Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3740.3,
+      "change": 1.65,
+      "high": 3778.7,
+      "low": 3739.5
+    },
+    "sp500": {
+      "price": 7405.98,
+      "change": 0.06,
+      "high": 7421.78,
+      "low": 7345.47
+    },
+    "dxy": {
+      "price": 105.07,
+      "change": 0.22,
+      "high": 105.16,
+      "low": 105.06
+    },
+    "vix": {
+      "price": 18.46,
+      "change": 0.44,
+      "high": 21.87,
+      "low": 18.06
+    },
+    "btc": {
+      "price": 51774.28,
+      "change": 0.0,
+      "high": 53490.88,
+      "low": 51796.36
+    },
+    "eth": {
+      "price": 1587.2,
+      "change": 0.0,
+      "high": 1621.75,
+      "low": 1588.1
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 346.85,
+        "change": -1.17,
+        "high": 349.49,
+        "low": 343.72
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 467.11,
+        "change": -1.98,
+        "high": 470.31,
+        "low": 465.51
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 150.57,
+        "change": -0.76,
+        "high": 152.33,
+        "low": 146.1
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 258.78,
+        "change": -1.41,
+        "high": 260.96,
+        "low": 255.18
+      },
+      "META": {
+        "name": "Meta",
+        "price": 627.51,
+        "change": -2.91,
+        "high": 636.97,
+        "low": 625.0
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 291.71,
+        "change": 0.03,
+        "high": 292.15,
+        "low": 288.77
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 424.76,
+        "change": 0.04,
+        "high": 430.5,
+        "low": 418.08
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 30.39,
+        "change": 0.86,
+        "high": 31.35,
+        "low": 29.73
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 362.97,
+        "change": 1.04,
+        "high": 367.14,
+        "low": 359.79
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.83,
+        "change": 4.57,
+        "high": 1.97,
+        "low": 1.65
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 60.13,
+        "change": 2.68,
+        "high": 61.44,
+        "low": 58.44
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 22.72,
+        "change": 0.18,
+        "high": 23.61,
+        "low": 22.26
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.45,
+        "change": 2.06,
+        "high": 4.64,
+        "low": 4.3
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "Employment Change",
+        "country": "CAD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "19.2K",
+        "previous": "-4.7K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "CAD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "6.7%",
+        "previous": "6.7%"
+      },
+      {
+        "title": "Average Hourly Earnings m/m",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "92K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "USD",
+        "date": "2026-12-04T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 467.11,
+      "value": 491.840438285,
+      "cost": 495.50994638250006,
+      "gain": -3.6695080975000565,
+      "gain_pct": -0.7405518545671018
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 150.57,
+      "value": 133.651713888,
+      "cost": 161.5399809584,
+      "gain": -27.88826707040002,
+      "gain_pct": -17.264002945241057
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.39,
+      "value": 89.024307972,
+      "cost": 214.47007443188,
+      "gain": -125.44576645987999,
+      "gain_pct": -58.491035074324124
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 22.72,
+      "value": 113.318989952,
+      "cost": 452.6500120422,
+      "gain": -339.3310220902,
+      "gain_pct": -74.96542871152396
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.45,
+      "value": 27.315612555,
+      "cost": 69.8849997615,
+      "gain": -42.5693872065,
+      "gain_pct": -60.913482652613084
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 855.1510626520001,
+      "cost": 1394.05501357648,
+      "gain": -538.9039509244799,
+      "gain_pct": -38.65729441637382
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 625.492152173,
+      "current_pct": 73.1,
+      "target_pct": 20,
+      "diff": 53.1,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 229.658910479,
+      "current_pct": 26.9,
+      "target_pct": 50,
+      "diff": -23.1,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 855.1510626520001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\nเนื้อหา: The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.\n\n[BBC Business]\nหัวข้อ: The biggest revelations of Jensen Huang's week in Washington\nเนื้อหา: The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.\n\n[BBC Business]\nหัวข้อ: Number of billionaires hits record high, banking giant says\nเนื้อหา: The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.\n\n[BBC Business]\nหัวข้อ: Three pairs of scissors? How to win at Secret Santa gifting\nเนื้อหา: Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.\n\n[BBC Business]\nหัวข้อ: Electricity grid operator boss resigns as government backs fresh leadership\nเนื้อหา: The government says it supports the decision by Neso's board that fresh leadership was needed\n\n[CNBC]\nหัวข้อ: ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing\nเนื้อหา: Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.\n\n[CNBC]\nหัวข้อ: Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies\nเนื้อหา: Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.\n\n[CNBC]\nหัวข้อ: Trump says he received phone call from Warsh ahead of Fed meeting\nเนื้อหา: Trump said the pair discussed the economy and the labor market.\n\n[CNBC]\nหัวข้อ: Jensen Huang testimony shows national security commitment, Nvidia says\nเนื้อหา: Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.\n\n[CNBC]\nหัวข้อ: AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'\nเนื้อหา: Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration\n\n[MarketWatch]\nหัวข้อ: Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut\nเนื้อหา: Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.\n\n[MarketWatch]\nหัวข้อ: ‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?\nเนื้อหา: “The paucity of her personal details makes it impossible to stand in judgment.”\n\n[MarketWatch]\nหัวข้อ: Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.\nเนื้อหา: The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.\nเนื้อหา: Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate\n\n[MarketWatch]\nหัวข้อ: Tesla’s annual meeting covers everything under the sun — except what investors care about most\nเนื้อหา: Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.\n\n[Investing.com Gold]\nหัวข้อ: Dollar heads for sixth weekly gain as bets on Fed tightening grow\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Chinese cybersecurity stocks surge amid growing fears about data security\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Nvidia CEO faces ridicule and rebuke from both parties over affair scandal\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: China’s central bank to assess AI impact, keep policy supportive\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Indonesia central bank remains in the market to stabilise rupiah after new record low\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
