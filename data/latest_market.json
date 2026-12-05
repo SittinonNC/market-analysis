@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-04T22-05-08Z",
+  "ts": "2026-12-05T02-32-19Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3820.4,
-      "change": 1.31,
-      "high": 3820.9,
+      "price": 3820.1,
+      "change": 1.3,
+      "high": 3821.8,
       "low": 3653.6
     },
     "sp500": {
@@ -27,16 +27,16 @@
       "low": 18.98
     },
     "btc": {
-      "price": 48361.47,
-      "change": -8.34,
-      "high": 53490.88,
-      "low": 47721.9
+      "price": 43879.19,
+      "change": 0.0,
+      "high": 45419.41,
+      "low": 43277.99
     },
     "eth": {
-      "price": 1507.45,
-      "change": -6.42,
-      "high": 1621.75,
-      "low": 1493.67
+      "price": 1387.91,
+      "change": 0.0,
+      "high": 1422.07,
+      "low": 1360.82
     },
     "mag7": {
       "AAPL": {
@@ -51,7 +51,7 @@
         "price": 450.0,
         "change": -3.66,
         "high": 459.16,
-        "low": 446.2
+        "low": 446.13
       },
       "NVDA": {
         "name": "Nvidia",
@@ -64,14 +64,14 @@
         "name": "Amazon",
         "price": 254.52,
         "change": -1.65,
-        "high": 259.42,
+        "high": 259.43,
         "low": 252.33
       },
       "META": {
         "name": "Meta",
         "price": 625.7,
         "change": -0.29,
-        "high": 651.28,
+        "high": 651.29,
         "low": 622.45
       },
       "GOOGL": {
@@ -86,7 +86,7 @@
         "price": 410.65,
         "change": -3.32,
         "high": 424.57,
-        "low": 408.36
+        "low": 408.35
       }
     },
     "watchlist": {
@@ -95,14 +95,14 @@
         "price": 27.94,
         "change": -8.06,
         "high": 29.99,
-        "low": 27.18
+        "low": 27.17
       },
       "UNH": {
         "name": "UnitedHealth",
         "price": 362.16,
         "change": -0.22,
         "high": 370.83,
-        "low": 361.4
+        "low": 361.37
       },
       "EOSE": {
         "name": "Eos Energy",
@@ -122,7 +122,7 @@
         "name": "Oklo",
         "price": 19.76,
         "change": -13.03,
-        "high": 22.35,
+        "high": 22.39,
         "low": 19.65
       },
       "ONDS": {
@@ -238,7 +238,7 @@
     },
     "__total__": 804.0809475980001
   },
-  "news": "[BBC Business]\nหัวข้อ: Nvidia shares tumble and US markets slide on ongoing AI concerns\nเนื้อหา: Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\n[BBC Business]\nหัวข้อ: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress\nเนื้อหา: The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.\n\n[BBC Business]\nหัวข้อ: Surprise 6,000 fall in US jobs in November ahead of Fed rate decision\nเนื้อหา: Economists had expected the economy to add 90,000 in the month.\n\n[BBC Business]\nหัวข้อ: Wall Street to launch all-night share trading\nเนื้อหา: Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.\n\n[BBC Business]\nหัวข้อ: OECD upgrades UK growth outlook but  says inflation risks remain\nเนื้อหา: The research organisation says higher energy costs and weather volatility could undermine growth next year.\n\n[CNBC]\nหัวข้อ: Nvidia says quarterly earnings filing will be delayed\nเนื้อหา: Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.\n\n[CNBC]\nหัวข้อ: Bitcoin faces a race against time to prepare for quantum threat\nเนื้อหา: The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.\n\n[CNBC]\nหัวข้อ: OpenAI tells employees it must ‘lean into the pressures’ of being public company\nเนื้อหา: Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.\n\n[CNBC]\nหัวข้อ: 10-year Treasury yield slides after unexpected November decline in jobs\nเนื้อหา: Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.\n\n[CNBC]\nหัวข้อ: John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info\nเนื้อหา: Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.\n\n[MarketWatch]\nหัวข้อ: ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?\nเนื้อหา: “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”\n\n[MarketWatch]\nหัวข้อ: These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says\nเนื้อหา: Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline\nเนื้อหา: The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.\n\n[MarketWatch]\nหัวข้อ: Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.\nเนื้อหา: Freedom Holding Corp.’s stock falls 25% as SEC alleges fraud against the company and its CEO.\n\n[MarketWatch]\nหัวข้อ: Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances\nเนื้อหา: A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.\n\n[Investing.com Gold]\nหัวข้อ: Trump says he does not think Putin will attend G20 summit\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks slip on Nvidia filing delay\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Hedge funds boost bullish Brent oil bets at fastest pace since August\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street records sharp drop as Nvidia sparks fresh AI worries\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump backs Nvidia’s Jensen Huang despite bipartisan grilling\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Nvidia shares tumble and US markets slide on ongoing AI concerns\nเนื้อหา: Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\n[BBC Business]\nหัวข้อ: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress\nเนื้อหา: The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.\n\n[BBC Business]\nหัวข้อ: Surprise 6,000 fall in US jobs in November ahead of Fed rate decision\nเนื้อหา: Economists had expected the economy to add 90,000 in the month.\n\n[BBC Business]\nหัวข้อ: Wall Street to launch all-night share trading\nเนื้อหา: Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.\n\n[BBC Business]\nหัวข้อ: OECD upgrades UK growth outlook but  says inflation risks remain\nเนื้อหา: The research organisation says higher energy costs and weather volatility could undermine growth next year.\n\n[CNBC]\nหัวข้อ: Bitcoin faces a race against time to prepare for quantum threat\nเนื้อหา: The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.\n\n[CNBC]\nหัวข้อ: Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says\nเนื้อหา: Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.\n\n[CNBC]\nหัวข้อ: OpenAI tells employees it must ‘lean into the pressures’ of being public company\nเนื้อหา: Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.\n\n[CNBC]\nหัวข้อ: 10-year Treasury yield slides after unexpected November decline in jobs\nเนื้อหา: Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.\n\n[CNBC]\nหัวข้อ: John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info\nเนื้อหา: Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.\n\n[MarketWatch]\nหัวข้อ: You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.\nเนื้อหา: Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.\n\n[MarketWatch]\nหัวข้อ: I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?\nเนื้อหา: “I’ve read that this strategy is not always as successful as it sounds.”\n\n[MarketWatch]\nหัวข้อ: Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways\nเนื้อหา: Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.\n\n[MarketWatch]\nหัวข้อ: The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors\nเนื้อหา: Cheniere Energy and Roivant Sciences will join the S&amp;P 500 on Dec. 21.\n\n[MarketWatch]\nหัวข้อ: ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.\nเนื้อหา: “She had unmonitored access to their entire estate but denied taking anything.”\n\n[Investing.com Gold]\nหัวข้อ: Trump backs Nvidia’s Jensen Huang despite bipartisan grilling\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Is the global power gridlock easing?\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed interest rate outlook set to test US stocks’ fragile rebound\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: U.S. fighter jet crashes near Strait of Hormuz, pilot rescued - WSJ\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US suffers surprise job losses in November, but labor market not unraveling\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
