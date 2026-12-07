@@ -1,0 +1,343 @@
+{
+  "ts": "2026-12-07T10-48-35Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3794.5,
+      "change": 0.0,
+      "high": 3847.8,
+      "low": 3778.0
+    },
+    "sp500": {
+      "price": 7297.07,
+      "change": -1.47,
+      "high": 7372.14,
+      "low": 7269.2
+    },
+    "dxy": {
+      "price": 104.68,
+      "change": 0.0,
+      "high": 105.06,
+      "low": 104.67
+    },
+    "vix": {
+      "price": 22.07,
+      "change": 1.85,
+      "high": 22.27,
+      "low": 21.33
+    },
+    "btc": {
+      "price": 47653.82,
+      "change": 2.68,
+      "high": 48650.57,
+      "low": 45856.26
+    },
+    "eth": {
+      "price": 1486.12,
+      "change": 3.83,
+      "high": 1511.95,
+      "low": 1416.4
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 345.87,
+        "change": -0.28,
+        "high": 350.92,
+        "low": 344.27
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 450.0,
+        "change": -3.66,
+        "high": 459.16,
+        "low": 446.13
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 138.81,
+        "change": -7.81,
+        "high": 141.18,
+        "low": 136.51
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 254.52,
+        "change": -1.65,
+        "high": 259.43,
+        "low": 252.33
+      },
+      "META": {
+        "name": "Meta",
+        "price": 625.7,
+        "change": -0.29,
+        "high": 651.29,
+        "low": 622.45
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 285.39,
+        "change": -2.17,
+        "high": 294.42,
+        "low": 283.34
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 410.65,
+        "change": -3.32,
+        "high": 424.57,
+        "low": 408.35
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 27.94,
+        "change": -8.06,
+        "high": 29.99,
+        "low": 27.17
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 362.16,
+        "change": -0.22,
+        "high": 370.83,
+        "low": 361.37
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.69,
+        "change": -7.65,
+        "high": 1.84,
+        "low": 1.68
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 55.93,
+        "change": -6.98,
+        "high": 60.09,
+        "low": 55.83
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 19.76,
+        "change": -13.03,
+        "high": 22.39,
+        "low": 19.65
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.34,
+        "change": -2.47,
+        "high": 4.49,
+        "low": 4.2
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "ECB President-Designate Hernandez de Cos Speaks",
+        "country": "EUR",
+        "date": "2026-12-07T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Cash Rate",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.85%",
+        "previous": "4.85%"
+      },
+      {
+        "title": "RBA Rate Statement",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "RBA Press Conference",
+        "country": "AUD",
+        "date": "2026-12-07T23:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": [
+      {
+        "title": "Federal Funds Rate",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Statement",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Press Conference",
+        "country": "USD",
+        "date": "2026-12-09T14:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Core CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 450.0,
+      "value": 473.82457500000004,
+      "cost": 495.50994638250006,
+      "gain": -21.685371382500023,
+      "gain_pct": -4.376374589615279
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 138.81,
+      "value": 123.21308630400002,
+      "cost": 161.5399809584,
+      "gain": -38.32689465439999,
+      "gain_pct": -23.72594971660297
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 27.94,
+      "value": 81.847290712,
+      "cost": 214.47007443188,
+      "gain": -132.62278371987998,
+      "gain_pct": -61.83743073302455
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.76,
+      "value": 98.55560041600002,
+      "cost": 452.6500120422,
+      "gain": -354.0944116262,
+      "gain_pct": -78.22697497093807
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.34,
+      "value": 26.640395166,
+      "cost": 69.8849997615,
+      "gain": -43.24460459549999,
+      "gain_pct": -61.8796662274923
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 804.0809475980001,
+      "cost": 1394.05501357648,
+      "gain": -589.9740659784799,
+      "gain_pct": -42.32071620078234
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 597.037661304,
+      "current_pct": 74.3,
+      "target_pct": 20,
+      "diff": 54.3,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 207.043286294,
+      "current_pct": 25.7,
+      "target_pct": 50,
+      "diff": -24.3,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 804.0809475980001
+  },
+  "news": "[BBC Business]\nหัวข้อ: New 23-hour-a-day Wall Street trading kicks off in Asia\nเนื้อหา: Investors in key Asian financial hubs can now more easily trade US shares during their own working day.\n\n[BBC Business]\nหัวข้อ: Warning ticket prices will rise if more budget airlines collapse\nเนื้อหา: Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.\n\n[BBC Business]\nหัวข้อ: Three ways to spend less this December\nเนื้อหา: Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.\n\n[BBC Business]\nหัวข้อ: India wants to be a chip powerhouse. What's standing in its way?\nเนื้อหา: Despite a government push, catching up with Taiwan or South Korea will take time, say experts.\n\n[BBC Business]\nหัวข้อ: Business secretary warns against laws to slow AI development\nเนื้อหา: Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.\n\n[CNBC]\nหัวข้อ: Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round\nเนื้อหา: Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.\n\n[CNBC]\nหัวข้อ: Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’\nเนื้อหา: Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.\n\n[CNBC]\nหัวข้อ: CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink\nเนื้อหา: CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.\n\n[CNBC]\nหัวข้อ: TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says\nเนื้อหา: The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.\n\n[CNBC]\nหัวข้อ: No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says\nเนื้อหา: Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.\n\n[MarketWatch]\nหัวข้อ: Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.\nเนื้อหา: Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them\n\n[MarketWatch]\nหัวข้อ: Jensen Huang’s Senate performance was revealing — but not because of his answers\nเนื้อหา: The man once regarded as an AI kingpin seemed gray, ordinary and humbled.\n\n[MarketWatch]\nหัวข้อ: My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?\nเนื้อหา: “My husband received $5,000, but I believe the rest of his family received more.”\n\n[MarketWatch]\nหัวข้อ: Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip\nเนื้อหา: Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.\n\n[MarketWatch]\nหัวข้อ: Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks\nเนื้อหา: Halle Berry is bidding farewell to the Hollywood Hills mansion she owned for 21 years after selling it for $10.5 million—just seven weeks after putting it on the market.\n\n[Investing.com Gold]\nหัวข้อ: Economists lift India peak rate forecasts after RBI’s jumbo hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar gives back some gains as traders turn to the Fed\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares hold ground as banks counter industrials weakness; GDP data, Fed in focus\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UBS sees earlier BoE rate hike, expects move in December\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: China pledges to modernise factories as US trade truce nears expiry\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
