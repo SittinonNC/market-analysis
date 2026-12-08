@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-04T21-18-27Z",
+  "ts": "2026-12-08T02-44-24Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 450.0,
-      "value": 473.82457500000004,
+      "current_price": 458.57,
+      "value": 482.848300795,
       "cost": 495.50994638250006,
-      "gain": -21.685371382500023,
-      "gain_pct": -4.376374589615279,
-      "today_change": -3.66
+      "gain": -12.661645587500061,
+      "gain_pct": -2.555275767910848,
+      "today_change": 1.9
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 138.81,
-      "value": 123.21308630400002,
+      "current_price": 130.87,
+      "value": 116.16523740800001,
       "cost": 161.5399809584,
-      "gain": -38.32689465439999,
-      "gain_pct": -23.72594971660297,
-      "today_change": -7.81
+      "gain": -45.3747435504,
+      "gain_pct": -28.08886275781162,
+      "today_change": -5.72
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 27.94,
-      "value": 81.847290712,
+      "current_price": 26.89,
+      "value": 78.77142617199999,
       "cost": 214.47007443188,
-      "gain": -132.62278371987998,
-      "gain_pct": -61.83743073302455,
-      "today_change": -8.06
+      "gain": -135.69864825988,
+      "gain_pct": -63.27160030103902,
+      "today_change": -3.76
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 19.76,
-      "value": 98.55560041600002,
+      "current_price": 18.52,
+      "value": 92.370937232,
       "cost": 452.6500120422,
-      "gain": -354.0944116262,
-      "gain_pct": -78.22697497093807,
-      "today_change": -13.03
+      "gain": -360.2790748102,
+      "gain_pct": -79.59329840393589,
+      "today_change": -6.28
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.34,
-      "value": 26.640395166,
+      "current_price": 4.07,
+      "value": 24.983043393000003,
       "cost": 69.8849997615,
-      "gain": -43.24460459549999,
-      "gain_pct": -61.8796662274923,
-      "today_change": -2.47
+      "gain": -44.901956368499995,
+      "gain_pct": -64.25120772946859,
+      "today_change": -6.22
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 23.92,
-      "value": 99.817217552,
+      "current_price": 20.77,
+      "value": 86.672391662,
       "cost": 61.19646719899999,
-      "gain": 38.62075035300001,
-      "gain_pct": 63.10944425502901,
-      "today_change": -8.18
+      "gain": 25.475924463000005,
+      "gain_pct": 41.62973065121038,
+      "today_change": -13.17
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 12.47,
-      "value": 134.852966758,
+      "current_price": 11.41,
+      "value": 123.389923874,
       "cost": 61.09909999086,
-      "gain": 73.75386676714001,
-      "gain_pct": 120.71187100656651,
-      "today_change": 2.8
+      "gain": 62.29082388314001,
+      "gain_pct": 101.95047699959292,
+      "today_change": -8.5
     },
     "__total__": {
-      "value": 1038.7511319080002,
+      "value": 1005.2012605360001,
       "cost": 1516.3505807663398,
-      "gain": -477.59944885833966,
-      "gain_pct": -31.496637711377296
+      "gain": -511.14932023033975,
+      "gain_pct": -33.70917825428028
     }
   },
   "allocation": {
     "mag7": {
-      "value": 597.037661304,
-      "current_pct": 57.5,
+      "value": 599.013538203,
+      "current_pct": 59.6,
       "target_pct": 20,
-      "diff": 37.5,
+      "diff": 39.6,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 207.043286294,
-      "current_pct": 19.9,
+      "value": 196.12540679699998,
+      "current_pct": 19.5,
       "target_pct": 50,
-      "diff": -30.1,
+      "diff": -30.5,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1038.7511319080002
+    "__total__": 1005.2012605360001
   },
-  "news": "[BBC Business] Nvidia shares tumble and US markets slide on ongoing AI concerns\nSeveral key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\n[BBC Business] OECD upgrades UK growth outlook but  says inflation risks remain\nThe research organisation says higher energy costs and weather volatility could undermine growth next year.\n\n[BBC Business] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision\nEconomists had expected the economy to add 90,000 in the month.\n\n[BBC Business] Wall Street to launch all-night share trading\nRound the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.\n\n[CNBC] Bitcoin faces a race against time to prepare for quantum threat\nThe challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.\n\n[CNBC] 10-year Treasury yield slides after unexpected November decline in jobs\nTreasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.\n\n[CNBC] OpenAI tells employees it must ‘lean into the pressures’ of being public company\nBrockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.\n\n[CNBC] John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info\nProsecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.\n\n[MarketWatch] Treasury yields are falling Friday, but don’t blame the ugly jobs report\nThe recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”\n\n[MarketWatch] AI isn’t coming for your job. It’s creating new ones instead.\nMaybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.\n\n[MarketWatch] Oracle shares sink toward their worst year since 2001 as debt fears mount\nFresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.\n\n[MarketWatch] Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes\nUnexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+  "news": "[BBC Business] 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy\nNvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.\n\n[BBC Business] UK social media ban for under-16s to start on 26 May\nThe government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.\n\n[BBC Business] Nvidia shares fall further as Huang's affair delays financial filing\nNvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.\n\n[BBC Business] Moment French billionaire is slapped in the face as he arrives at court\nFrench billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.\n\n[CNBC] Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript\nTwo House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.\n\n[CNBC] U.S. State Department payment system hacked, shut down: NBC\nA State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.\n\n[CNBC] Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro\nNvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.\n\n[CNBC] Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow\nBinance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.\n\n[MarketWatch] How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst\nApple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.\n\n[MarketWatch] How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours\nIt’s been a tough start to December for investors. U.S. stocks fell again on Monday.\n\n[MarketWatch] My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?\n“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”\n\n[MarketWatch] Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?\nThe crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
