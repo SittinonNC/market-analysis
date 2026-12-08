@@ -1,0 +1,310 @@
+{
+  "ts": "2026-12-08T03-41-18Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3811.5,
+      "change": 0.0,
+      "high": 3820.9,
+      "low": 3786.6
+    },
+    "sp500": {
+      "price": 7222.54,
+      "change": -1.02,
+      "high": 7265.63,
+      "low": 7200.67
+    },
+    "dxy": {
+      "price": 104.72,
+      "change": 0.0,
+      "high": 104.73,
+      "low": 104.61
+    },
+    "vix": {
+      "price": 23.26,
+      "change": 7.34,
+      "high": 24.71,
+      "low": 21.33
+    },
+    "btc": {
+      "price": 47040.67,
+      "change": 0.0,
+      "high": 47523.47,
+      "low": 46555.21
+    },
+    "eth": {
+      "price": 1437.63,
+      "change": 0.0,
+      "high": 1444.8,
+      "low": 1424.39
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 349.46,
+        "change": 1.04,
+        "high": 352.16,
+        "low": 345.33
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 458.57,
+        "change": 1.9,
+        "high": 460.17,
+        "low": 450.52
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 130.87,
+        "change": -5.72,
+        "high": 132.46,
+        "low": 126.54
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 255.26,
+        "change": 0.29,
+        "high": 257.85,
+        "low": 254.15
+      },
+      "META": {
+        "name": "Meta",
+        "price": 650.6,
+        "change": 3.98,
+        "high": 659.18,
+        "low": 637.32
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 287.75,
+        "change": 0.9,
+        "high": 291.76,
+        "low": 286.74
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 368.12,
+        "change": -10.36,
+        "high": 371.6,
+        "low": 357.7
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 26.89,
+        "change": -3.76,
+        "high": 28.7,
+        "low": 26.59
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 358.6,
+        "change": -0.34,
+        "high": 364.37,
+        "low": 357.1
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.58,
+        "change": -6.51,
+        "high": 1.66,
+        "low": 1.55
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 54.49,
+        "change": -2.57,
+        "high": 56.81,
+        "low": 52.91
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.52,
+        "change": -6.28,
+        "high": 19.42,
+        "low": 18.19
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.07,
+        "change": -6.22,
+        "high": 4.27,
+        "low": 4.05
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Federal Funds Rate",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Statement",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Press Conference",
+        "country": "USD",
+        "date": "2026-12-09T14:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Core CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 458.57,
+      "value": 482.848300795,
+      "cost": 495.50994638250006,
+      "gain": -12.661645587500061,
+      "gain_pct": -2.555275767910848
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 130.87,
+      "value": 116.16523740800001,
+      "cost": 161.5399809584,
+      "gain": -45.3747435504,
+      "gain_pct": -28.08886275781162
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.89,
+      "value": 78.77142617199999,
+      "cost": 214.47007443188,
+      "gain": -135.69864825988,
+      "gain_pct": -63.27160030103902
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.52,
+      "value": 92.370937232,
+      "cost": 452.6500120422,
+      "gain": -360.2790748102,
+      "gain_pct": -79.59329840393589
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.07,
+      "value": 24.983043393000003,
+      "cost": 69.8849997615,
+      "gain": -44.901956368499995,
+      "gain_pct": -64.25120772946859
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 795.138945,
+      "cost": 1394.05501357648,
+      "gain": -598.9160685764799,
+      "gain_pct": -42.96215448771617
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 599.013538203,
+      "current_pct": 75.3,
+      "target_pct": 20,
+      "diff": 55.3,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 196.12540679699998,
+      "current_pct": 24.7,
+      "target_pct": 50,
+      "diff": -25.3,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 795.138945
+  },
+  "news": "[BBC Business]\nหัวข้อ: 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy\nเนื้อหา: Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.\n\n[BBC Business]\nหัวข้อ: UK social media ban for under-16s to start on 26 May\nเนื้อหา: The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.\n\n[BBC Business]\nหัวข้อ: Nvidia shares fall further as Huang's affair delays financial filing\nเนื้อหา: Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.\n\n[BBC Business]\nหัวข้อ: Moment French billionaire is slapped in the face as he arrives at court\nเนื้อหา: French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.\n\n[BBC Business]\nหัวข้อ: Elon Musk's Tesla and SpaceX call off talks over mega-merger\nเนื้อหา: A combination of the two companies would have marked one of the largest mergers in history.\n\n[CNBC]\nหัวข้อ: Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript\nเนื้อหา: Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.\n\n[CNBC]\nหัวข้อ: China’s November imports grow at fastest pace in over five years, outpacing exports for second month\nเนื้อหา: China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.\n\n[CNBC]\nหัวข้อ: U.S. State Department payment system hacked, shut down: NBC\nเนื้อหา: A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.\n\n[CNBC]\nหัวข้อ: Australia charges man over alleged China foreign interference\nเนื้อหา: Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.\n\n[CNBC]\nหัวข้อ: Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow\nเนื้อหา: Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.\n\n[MarketWatch]\nหัวข้อ: How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst\nเนื้อหา: Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.\n\n[MarketWatch]\nหัวข้อ: How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours\nเนื้อหา: It’s been a tough start to December for investors. U.S. stocks fell again on Monday.\n\n[MarketWatch]\nหัวข้อ: My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?\nเนื้อหา: “We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”\n\n[MarketWatch]\nหัวข้อ: Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?\nเนื้อหา: The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.\n\n[MarketWatch]\nหัวข้อ: ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?\nเนื้อหา: “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”\n\n[Investing.com Gold]\nหัวข้อ: China’s trade surplus hits record $1.16 trillion as exports stay strong\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: As shutdown approaches, US House and Senate split over how to keep federal agencies afloat\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump says Kennedy Center with neoclassical columns just one concept under consideration\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
