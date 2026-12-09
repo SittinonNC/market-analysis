@@ -1,0 +1,335 @@
+{
+  "ts": "2026-12-09T04-54-40Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3807.8,
+      "change": 0.61,
+      "high": 3809.3,
+      "low": 3760.5
+    },
+    "sp500": {
+      "price": 7257.08,
+      "change": 0.48,
+      "high": 7270.1,
+      "low": 7204.89
+    },
+    "dxy": {
+      "price": 104.73,
+      "change": 0.09,
+      "high": 104.79,
+      "low": 104.68
+    },
+    "vix": {
+      "price": 21.83,
+      "change": -6.15,
+      "high": 23.66,
+      "low": 21.4
+    },
+    "btc": {
+      "price": 47527.61,
+      "change": 0.0,
+      "high": 47707.11,
+      "low": 46837.73
+    },
+    "eth": {
+      "price": 1422.69,
+      "change": 0.0,
+      "high": 1435.48,
+      "low": 1403.23
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 354.05,
+        "change": 1.31,
+        "high": 354.7,
+        "low": 348.16
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 476.88,
+        "change": 3.99,
+        "high": 477.83,
+        "low": 460.69
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 129.86,
+        "change": -0.77,
+        "high": 132.93,
+        "low": 128.75
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 259.43,
+        "change": 1.63,
+        "high": 261.56,
+        "low": 255.66
+      },
+      "META": {
+        "name": "Meta",
+        "price": 660.62,
+        "change": 1.54,
+        "high": 669.3,
+        "low": 655.2
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 284.55,
+        "change": -1.11,
+        "high": 290.39,
+        "low": 283.87
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 364.7,
+        "change": -0.93,
+        "high": 366.54,
+        "low": 351.93
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 27.18,
+        "change": 1.08,
+        "high": 27.25,
+        "low": 25.81
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 361.58,
+        "change": 0.83,
+        "high": 370.14,
+        "low": 358.0
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.52,
+        "change": -3.8,
+        "high": 1.61,
+        "low": 1.48
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 57.14,
+        "change": 4.86,
+        "high": 57.45,
+        "low": 53.65
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 19.08,
+        "change": 3.02,
+        "high": 19.15,
+        "low": 17.86
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.95,
+        "change": -2.95,
+        "high": 4.1,
+        "low": 3.87
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "BOC Rate Statement",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Overnight Rate",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
+        "forecast": "2.75%",
+        "previous": "2.50%"
+      },
+      {
+        "title": "BOC Press Conference",
+        "country": "CAD",
+        "date": "2026-12-09T10:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Federal Funds Rate",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Statement",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Press Conference",
+        "country": "USD",
+        "date": "2026-12-09T14:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": [
+      {
+        "title": "Core CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 476.88,
+      "value": 502.12769628,
+      "cost": 495.50994638250006,
+      "gain": 6.617749897499948,
+      "gain_pct": 1.3355433015650293
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 129.86,
+      "value": 115.26872262400002,
+      "cost": 161.5399809584,
+      "gain": -46.27125833439999,
+      "gain_pct": -28.643842880181978
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 27.18,
+      "value": 79.62095066399999,
+      "cost": 214.47007443188,
+      "gain": -134.84912376788,
+      "gain_pct": -62.87549632511122
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.08,
+      "value": 95.164010928,
+      "cost": 452.6500120422,
+      "gain": -357.4860011142,
+      "gain_pct": -78.97624911161431
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.95,
+      "value": 24.246442605000002,
+      "cost": 69.8849997615,
+      "gain": -45.6385571565,
+      "gain_pct": -65.3052261747914
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 816.4278231010001,
+      "cost": 1394.05501357648,
+      "gain": -577.6271904754799,
+      "gain_pct": -41.435035550968976
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 617.396418904,
+      "current_pct": 75.6,
+      "target_pct": 20,
+      "diff": 55.6,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 199.031404197,
+      "current_pct": 24.4,
+      "target_pct": 50,
+      "diff": -25.6,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 816.4278231010001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Millions of people will get a £10 Christmas bonus - who gets it and when?\nเนื้อหา: Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.\n\n[BBC Business]\nหัวข้อ: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China\nเนื้อหา: Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.\n\n[BBC Business]\nหัวข้อ: Anthropic restricts new AI models over hacking fears as cyber-security warnings grow\nเนื้อหา: Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.\n\n[BBC Business]\nหัวข้อ: Ferrari boss says controversial EV was launched in wrong colour\nเนื้อหา: The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.\n\n[BBC Business]\nหัวข้อ: 'Knock louder!' - Parcel delivery firms may face stricter rules\nเนื้อหา: Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.\n\n[CNBC]\nหัวข้อ: Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts\nเนื้อหา: Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.\n\n[CNBC]\nหัวข้อ: Jensen Huang spotlight hides bigger shift in U.S.-China tech race\nเนื้อหา: China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.\n\n[CNBC]\nหัวข้อ: Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business\nเนื้อหา: Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.\n\n[CNBC]\nหัวข้อ: Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges\nเนื้อหา: Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.\n\n[CNBC]\nหัวข้อ: ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing\nเนื้อหา: The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.\n\n[MarketWatch]\nหัวข้อ: How to stop money anxiety from ruining your holidays\nเนื้อหา: Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.\n\n[MarketWatch]\nหัวข้อ: My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?\nเนื้อหา: “Between my pension and Social Security, we have an income of about $7,600 a month.”\n\n[MarketWatch]\nหัวข้อ: ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?\nเนื้อหา: “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”\n\n[MarketWatch]\nหัวข้อ: Lululemon is staring down yet another reset: ‘Our beloved icons became stale’\nเนื้อหา: The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”\n\n[MarketWatch]\nหัวข้อ: My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.\nเนื้อหา: “He was with a man in a black suit, asking her to sign a document.”\n\n[Investing.com Gold]\nหัวข้อ: Exclusive-KKR, Blackstone lead race for Tepco assets in landmark foreign-backed power deal, people say\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Lawmakers propose $12.5 billion in new funding for FAA air traffic control\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: New Zealand central bank raises cash rate, flags steeper hiking path\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Saudi Arabia’s Kingdom Tower hit by Houthi attack\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump aide emails Fed board members seeking rate cuts, CNBC reports\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
