@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-09T04-54-40Z",
+  "ts": "2026-12-09T13-58-41Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3807.8,
-      "change": 0.61,
-      "high": 3809.3,
+      "price": 3805.7,
+      "change": 0.23,
+      "high": 3812.4,
       "low": 3760.5
     },
     "sp500": {
@@ -15,27 +15,27 @@
       "low": 7204.89
     },
     "dxy": {
-      "price": 104.73,
-      "change": 0.09,
-      "high": 104.79,
-      "low": 104.68
+      "price": 104.57,
+      "change": -0.16,
+      "high": 104.87,
+      "low": 104.57
     },
     "vix": {
-      "price": 21.83,
-      "change": -6.15,
-      "high": 23.66,
-      "low": 21.4
+      "price": 21.92,
+      "change": 0.41,
+      "high": 23.1,
+      "low": 21.91
     },
     "btc": {
-      "price": 47527.61,
-      "change": 0.0,
-      "high": 47707.11,
+      "price": 49640.42,
+      "change": 4.95,
+      "high": 49781.21,
       "low": 46837.73
     },
     "eth": {
-      "price": 1422.69,
-      "change": 0.0,
-      "high": 1435.48,
+      "price": 1474.18,
+      "change": 3.17,
+      "high": 1477.66,
       "low": 1403.23
     },
     "mag7": {
@@ -328,7 +328,7 @@
     },
     "__total__": 816.4278231010001
   },
-  "news": "[BBC Business]\nหัวข้อ: Millions of people will get a £10 Christmas bonus - who gets it and when?\nเนื้อหา: Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.\n\n[BBC Business]\nหัวข้อ: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China\nเนื้อหา: Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.\n\n[BBC Business]\nหัวข้อ: Anthropic restricts new AI models over hacking fears as cyber-security warnings grow\nเนื้อหา: Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.\n\n[BBC Business]\nหัวข้อ: Ferrari boss says controversial EV was launched in wrong colour\nเนื้อหา: The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.\n\n[BBC Business]\nหัวข้อ: 'Knock louder!' - Parcel delivery firms may face stricter rules\nเนื้อหา: Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.\n\n[CNBC]\nหัวข้อ: Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts\nเนื้อหา: Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.\n\n[CNBC]\nหัวข้อ: Jensen Huang spotlight hides bigger shift in U.S.-China tech race\nเนื้อหา: China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.\n\n[CNBC]\nหัวข้อ: Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business\nเนื้อหา: Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.\n\n[CNBC]\nหัวข้อ: Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges\nเนื้อหา: Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.\n\n[CNBC]\nหัวข้อ: ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing\nเนื้อหา: The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.\n\n[MarketWatch]\nหัวข้อ: How to stop money anxiety from ruining your holidays\nเนื้อหา: Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.\n\n[MarketWatch]\nหัวข้อ: My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?\nเนื้อหา: “Between my pension and Social Security, we have an income of about $7,600 a month.”\n\n[MarketWatch]\nหัวข้อ: ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?\nเนื้อหา: “Combined, our accounts generate about $4,000 a month in bond and money-market interest.”\n\n[MarketWatch]\nหัวข้อ: Lululemon is staring down yet another reset: ‘Our beloved icons became stale’\nเนื้อหา: The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”\n\n[MarketWatch]\nหัวข้อ: My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.\nเนื้อหา: “He was with a man in a black suit, asking her to sign a document.”\n\n[Investing.com Gold]\nหัวข้อ: Exclusive-KKR, Blackstone lead race for Tepco assets in landmark foreign-backed power deal, people say\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Lawmakers propose $12.5 billion in new funding for FAA air traffic control\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: New Zealand central bank raises cash rate, flags steeper hiking path\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Saudi Arabia’s Kingdom Tower hit by Houthi attack\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump aide emails Fed board members seeking rate cuts, CNBC reports\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: JCB boss called before MPs over claims its diggers are being sold to Russia\nเนื้อหา: The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.\n\n[BBC Business]\nหัวข้อ: Anthropic tries to block Claude AI from being used to crack security systems\nเนื้อหา: Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.\n\n[BBC Business]\nหัวข้อ: Are you one of the millions who will get a £10 Christmas bonus?\nเนื้อหา: Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.\n\n[BBC Business]\nหัวข้อ: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China\nเนื้อหา: Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.\n\n[BBC Business]\nหัวข้อ: A resurgence for the soap that grows on trees\nเนื้อหา: After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.\n\n[CNBC]\nหัวข้อ: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts\nเนื้อหา: Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.\n\n[CNBC]\nหัวข้อ: The AI industry’s era of ‘tremendous self-policing’ is over\nเนื้อหา: In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.\n\n[CNBC]\nหัวข้อ: CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11\nเนื้อหา: CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.\n\n[CNBC]\nหัวข้อ: Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback\nเนื้อหา: Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.\n\n[CNBC]\nหัวข้อ: Weekly mortgage demand stalls ahead of Fed interest rate decision\nเนื้อหา: Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.\n\n[MarketWatch]\nหัวข้อ: Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says\nเนื้อหา: Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.\n\n[MarketWatch]\nหัวข้อ: This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug\nเนื้อหา: Madrigal’s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.\n\n[MarketWatch]\nหัวข้อ: Washington needs to restrict imports of Chinese tech products — to help American companies succeed\nเนื้อหา: FCC chairman to discuss agency’s new national security mandate today.\n\n[MarketWatch]\nหัวข้อ: Microsoft security chief says frontier AI labs won’t win the cybersecurity battle\nเนื้อหา: Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.\n\n[MarketWatch]\nหัวข้อ: The surprise loser of the Nvidia scandal could be Europe’s most valuable company\nเนื้อหา: The Dutch government has pushed against Washington for its MATCH Act, which pushes allies to align their export controls with the U.S.\n\n[Investing.com Gold]\nหัวข้อ: Fed poised to unveil rate hike, updated policymakers’ projections\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar holds near 21-month peak as markets brace for Fed hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Three portfolio plays for investors looking beyond the AI whiplash\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Democratic lawmaker presses financial regulators to step up AI scrutiny\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Sterling eyes fourth straight day of gains ahead of Fed rate call\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
