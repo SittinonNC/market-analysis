@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-10T03-51-56Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 457.89,
+      "value": 482.132299215,
+      "cost": 495.50994638250006,
+      "gain": -13.377647167500072,
+      "gain_pct": -2.6997736907532097,
+      "today_change": -3.98
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 132.82,
+      "value": 117.896132288,
+      "cost": 161.5399809584,
+      "gain": -43.643848670400004,
+      "gain_pct": -27.017366481948034,
+      "today_change": 2.28
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.92,
+      "value": 78.859308016,
+      "cost": 214.47007443188,
+      "gain": -135.61076641588,
+      "gain_pct": -63.23062402766718,
+      "today_change": -0.96
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.7,
+      "value": 98.25634252,
+      "cost": 452.6500120422,
+      "gain": -354.39366952219996,
+      "gain_pct": -78.29308739511539,
+      "today_change": 3.25
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.12,
+      "value": 25.289960388,
+      "cost": 69.8849997615,
+      "gain": -44.5950393735,
+      "gain_pct": -63.81203337725078,
+      "today_change": 4.3
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 18.08,
+      "value": 75.44712764799999,
+      "cost": 61.19646719899999,
+      "gain": 14.250660449000002,
+      "gain_pct": 23.286737129219237,
+      "today_change": -1.85
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 11.77,
+      "value": 127.283032778,
+      "cost": 61.09909999086,
+      "gain": 66.18393278714001,
+      "gain_pct": 108.32227119064055,
+      "today_change": 4.25
+    },
+    "__total__": {
+      "value": 1005.164202853,
+      "cost": 1516.3505807663398,
+      "gain": -511.1863779133398,
+      "gain_pct": -33.71162212731796
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 600.028431503,
+      "current_pct": 59.7,
+      "target_pct": 20,
+      "diff": 39.7,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 202.405610924,
+      "current_pct": 20.1,
+      "target_pct": 50,
+      "diff": -29.9,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1005.164202853
+  },
+  "news": "[BBC Business] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal\nHuang's conduct has led to several investigations into Nvidia's operations.\n\n[BBC Business] Federal Reserve hikes US interest rate and signals further rises likely in 2027\nIt comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.\n\n[BBC Business] Businesses told to patch systems over vulnerability in Microsoft software\nThe NCSC says the weakness could allow malicious actors to remotely execute code on a computer.\n\n[BBC Business] NI numbers and account information stolen in Hargreaves Lansdown cyber-attack\nOther personal information including names and dates of birth was compromised in the incident.\n\n[CNBC] Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others\nThe Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.\n\n[CNBC] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says\nTrump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"\n\n[CNBC] Here are the five key takeaways from the Fed rate decision and Warsh's press conference\nThe Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase\n\n[CNBC] Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary\nNvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.\n\n[MarketWatch] I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?\n“This is a luxury problem, I know, but I don’t want to blow this opportunity.”\n\n[MarketWatch] I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?\n“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”\n\n[MarketWatch] Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q\nNvidia was able to get the much-anticipated filing out by its extended deadline.\n\n[MarketWatch] Broadcom’s stock rises as the chip maker expects revenue to double\nBroadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
