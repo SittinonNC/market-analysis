@@ -1,0 +1,278 @@
+{
+  "ts": "2026-12-10T05-09-05Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3801.8,
+      "change": 0.0,
+      "high": 3881.2,
+      "low": 3740.0
+    },
+    "sp500": {
+      "price": 7258.07,
+      "change": 0.01,
+      "high": 7287.51,
+      "low": 7157.31
+    },
+    "dxy": {
+      "price": 104.65,
+      "change": 0.0,
+      "high": 105.25,
+      "low": 104.55
+    },
+    "vix": {
+      "price": 20.73,
+      "change": -5.04,
+      "high": 23.33,
+      "low": 20.47
+    },
+    "btc": {
+      "price": 48810.8,
+      "change": 0.0,
+      "high": 50426.25,
+      "low": 48760.15
+    },
+    "eth": {
+      "price": 1480.34,
+      "change": 0.0,
+      "high": 1509.8,
+      "low": 1470.09
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 352.27,
+        "change": -0.5,
+        "high": 353.85,
+        "low": 348.14
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 457.89,
+        "change": -3.98,
+        "high": 470.88,
+        "low": 453.55
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 132.82,
+        "change": 2.28,
+        "high": 134.39,
+        "low": 128.76
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 257.55,
+        "change": -0.72,
+        "high": 260.8,
+        "low": 254.09
+      },
+      "META": {
+        "name": "Meta",
+        "price": 651.17,
+        "change": -1.43,
+        "high": 662.75,
+        "low": 639.75
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 282.54,
+        "change": -0.71,
+        "high": 285.12,
+        "low": 278.36
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 349.02,
+        "change": -4.3,
+        "high": 361.2,
+        "low": 348.17
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 26.92,
+        "change": -0.96,
+        "high": 28.11,
+        "low": 25.75
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 359.68,
+        "change": -0.53,
+        "high": 363.56,
+        "low": 356.0
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.54,
+        "change": 1.32,
+        "high": 1.64,
+        "low": 1.44
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 58.06,
+        "change": 1.61,
+        "high": 59.55,
+        "low": 56.71
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 19.7,
+        "change": 3.25,
+        "high": 20.47,
+        "low": 18.98
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.12,
+        "change": 4.3,
+        "high": 4.19,
+        "low": 3.93
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "Core CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 457.89,
+      "value": 482.132299215,
+      "cost": 495.50994638250006,
+      "gain": -13.377647167500072,
+      "gain_pct": -2.6997736907532097
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 132.82,
+      "value": 117.896132288,
+      "cost": 161.5399809584,
+      "gain": -43.643848670400004,
+      "gain_pct": -27.017366481948034
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.92,
+      "value": 78.859308016,
+      "cost": 214.47007443188,
+      "gain": -135.61076641588,
+      "gain_pct": -63.23062402766718
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.7,
+      "value": 98.25634252,
+      "cost": 452.6500120422,
+      "gain": -354.39366952219996,
+      "gain_pct": -78.29308739511539
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.12,
+      "value": 25.289960388,
+      "cost": 69.8849997615,
+      "gain": -44.5950393735,
+      "gain_pct": -63.81203337725078
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 802.434042427,
+      "cost": 1394.05501357648,
+      "gain": -591.6209711494799,
+      "gain_pct": -42.43885394677954
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 600.028431503,
+      "current_pct": 74.8,
+      "target_pct": 20,
+      "diff": 54.8,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 202.405610924,
+      "current_pct": 25.2,
+      "target_pct": 50,
+      "diff": -24.8,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 802.434042427
+  },
+  "news": "[BBC Business]\nหัวข้อ: Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal\nเนื้อหา: Huang's conduct has led to several investigations into Nvidia's operations.\n\n[BBC Business]\nหัวข้อ: Federal Reserve hikes US interest rate and signals further rises likely in 2027\nเนื้อหา: It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.\n\n[BBC Business]\nหัวข้อ: Businesses told to patch systems over vulnerability in Microsoft software\nเนื้อหา: The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.\n\n[BBC Business]\nหัวข้อ: NI numbers and account information stolen in Hargreaves Lansdown cyber-attack\nเนื้อหา: Other personal information including names and dates of birth was compromised in the incident.\n\n[BBC Business]\nหัวข้อ: Megaspeed denies links to man accused of diverting Nvidia chips to China\nเนื้อหา: Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.\n\n[CNBC]\nหัวข้อ: Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others\nเนื้อหา: The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.\n\n[CNBC]\nหัวข้อ: U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says\nเนื้อหา: Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"\n\n[CNBC]\nหัวข้อ: Here are the five key takeaways from the Fed rate decision and Warsh's press conference\nเนื้อหา: The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase\n\n[CNBC]\nหัวข้อ: Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary\nเนื้อหา: Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.\n\n[CNBC]\nหัวข้อ: Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?\nเนื้อหา: Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.\n\n[MarketWatch]\nหัวข้อ: I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?\nเนื้อหา: “This is a luxury problem, I know, but I don’t want to blow this opportunity.”\n\n[MarketWatch]\nหัวข้อ: I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?\nเนื้อหา: “I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”\n\n[MarketWatch]\nหัวข้อ: Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q\nเนื้อหา: Nvidia was able to get the much-anticipated filing out by its extended deadline.\n\n[MarketWatch]\nหัวข้อ: Broadcom’s stock rises as the chip maker expects revenue to double\nเนื้อหา: Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.\n\n[MarketWatch]\nหัวข้อ: Adobe’s stock falls as weak outlook adds to the software sector’s gloom\nเนื้อหา: Software maker’s revenue projections, growth rate are red flags for investors.\n\n[Investing.com Gold]\nหัวข้อ: Australia marks first year of world-first teen social media ban with mixed results\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asia markets choppy after Fed hikes, Nvidia files 10-Q\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: EU institutions agree on legal framework for digital euro\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
