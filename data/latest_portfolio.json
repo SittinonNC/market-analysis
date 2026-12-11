@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-10T03-51-56Z",
+  "ts": "2026-12-11T06-19-33Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 457.89,
-      "value": 482.132299215,
+      "current_price": 441.6,
+      "value": 464.9798496,
       "cost": 495.50994638250006,
-      "gain": -13.377647167500072,
-      "gain_pct": -2.6997736907532097,
-      "today_change": -3.98
+      "gain": -30.53009678250004,
+      "gain_pct": -6.16134893060913,
+      "today_change": -3.56
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 132.82,
-      "value": 117.896132288,
+      "current_price": 125.57,
+      "value": 111.460753888,
       "cost": 161.5399809584,
-      "gain": -43.643848670400004,
-      "gain_pct": -27.017366481948034,
-      "today_change": 2.28
+      "gain": -50.07922707040001,
+      "gain_pct": -31.001134687081883,
+      "today_change": -5.46
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 26.92,
-      "value": 78.859308016,
+      "current_price": 24.93,
+      "value": 73.029812364,
       "cost": 214.47007443188,
-      "gain": -135.61076641588,
-      "gain_pct": -63.23062402766718,
-      "today_change": -0.96
+      "gain": -141.44026206787998,
+      "gain_pct": -65.94871682799935,
+      "today_change": -7.39
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 19.7,
-      "value": 98.25634252,
+      "current_price": 18.4,
+      "value": 91.77242144,
       "cost": 452.6500120422,
-      "gain": -354.39366952219996,
-      "gain_pct": -78.29308739511539,
-      "today_change": 3.25
+      "gain": -360.8775906022,
+      "gain_pct": -79.72552325229051,
+      "today_change": -6.6
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.12,
-      "value": 25.289960388,
+      "current_price": 4.11,
+      "value": 25.228576989000004,
       "cost": 69.8849997615,
-      "gain": -44.5950393735,
-      "gain_pct": -63.81203337725078,
-      "today_change": 4.3
+      "gain": -44.656422772499994,
+      "gain_pct": -63.89986824769432,
+      "today_change": -0.24
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 18.08,
-      "value": 75.44712764799999,
+      "current_price": 17.14,
+      "value": 71.52454468399999,
       "cost": 61.19646719899999,
-      "gain": 14.250660449000002,
-      "gain_pct": 23.286737129219237,
-      "today_change": -1.85
+      "gain": 10.328077485000001,
+      "gain_pct": 16.876917831571774,
+      "today_change": -5.2
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 11.77,
-      "value": 127.283032778,
+      "current_price": 11.07,
+      "value": 119.713098798,
       "cost": 61.09909999086,
-      "gain": 66.18393278714001,
-      "gain_pct": 108.32227119064055,
-      "today_change": 4.25
+      "gain": 58.61399880714001,
+      "gain_pct": 95.9326713747146,
+      "today_change": -5.95
     },
     "__total__": {
-      "value": 1005.164202853,
+      "value": 957.7090577630001,
       "cost": 1516.3505807663398,
-      "gain": -511.1863779133398,
-      "gain_pct": -33.71162212731796
+      "gain": -558.6415230033397,
+      "gain_pct": -36.84118501943073
     }
   },
   "allocation": {
     "mag7": {
-      "value": 600.028431503,
-      "current_pct": 59.7,
+      "value": 576.4406034880001,
+      "current_pct": 60.2,
       "target_pct": 20,
-      "diff": 39.7,
+      "diff": 40.2,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 202.405610924,
-      "current_pct": 20.1,
+      "value": 190.030810793,
+      "current_pct": 19.8,
       "target_pct": 50,
-      "diff": -29.9,
+      "diff": -30.2,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1005.164202853
+    "__total__": 957.7090577630001
   },
-  "news": "[BBC Business] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal\nHuang's conduct has led to several investigations into Nvidia's operations.\n\n[BBC Business] Federal Reserve hikes US interest rate and signals further rises likely in 2027\nIt comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.\n\n[BBC Business] Businesses told to patch systems over vulnerability in Microsoft software\nThe NCSC says the weakness could allow malicious actors to remotely execute code on a computer.\n\n[BBC Business] NI numbers and account information stolen in Hargreaves Lansdown cyber-attack\nOther personal information including names and dates of birth was compromised in the incident.\n\n[CNBC] Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others\nThe Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.\n\n[CNBC] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says\nTrump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"\n\n[CNBC] Here are the five key takeaways from the Fed rate decision and Warsh's press conference\nThe Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase\n\n[CNBC] Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary\nNvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.\n\n[MarketWatch] I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?\n“This is a luxury problem, I know, but I don’t want to blow this opportunity.”\n\n[MarketWatch] I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?\n“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”\n\n[MarketWatch] Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q\nNvidia was able to get the much-anticipated filing out by its extended deadline.\n\n[MarketWatch] Broadcom’s stock rises as the chip maker expects revenue to double\nBroadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+  "news": "[BBC Business] Drivers charged up to 12p more per litre for petrol in 'blackspots'\nThe competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business] Should you always go to work socials?\nWhether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[BBC Business] Huang says Nvidia will overhaul chip sales model amid smuggling concerns\nHuang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.\n\n[BBC Business] Who is Time Person of The Year Dario Amodei?\nIt comes as advances made by AI are triggering increased concerns about the technology.\n\n[CNBC] U.S. House advances resolution to halt Iran war as government shutdown looms\nThe White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"\n\n[CNBC] Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing\nLawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.\n\n[CNBC] Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation\nOil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.\n\n[CNBC] Nvidia’s China problem: A map through the indictments\nIt began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.\n\n[MarketWatch] GameStop’s stock drops 13% after the company proposes more than doubling its share count\nGameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.\n\n[MarketWatch] Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out\nCostco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.\n\n[MarketWatch] Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nThe Moneyist shares his five rules for downsizing.\n\n[MarketWatch] Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return\nThe chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
