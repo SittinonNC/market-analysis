@@ -1,0 +1,245 @@
+{
+  "ts": "2026-12-11T17-24-36Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3739.5,
+      "change": -0.17,
+      "high": 3763.1,
+      "low": 3662.3
+    },
+    "sp500": {
+      "price": 7097.28,
+      "change": 0.72,
+      "high": 7124.74,
+      "low": 7029.13
+    },
+    "dxy": {
+      "price": 105.48,
+      "change": -0.18,
+      "high": 105.69,
+      "low": 104.95
+    },
+    "vix": {
+      "price": 23.33,
+      "change": -11.06,
+      "high": 27.95,
+      "low": 23.02
+    },
+    "btc": {
+      "price": 46664.81,
+      "change": -0.45,
+      "high": 47393.34,
+      "low": 45677.11
+    },
+    "eth": {
+      "price": 1437.7,
+      "change": -0.72,
+      "high": 1465.17,
+      "low": 1413.74
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 340.33,
+        "change": -0.32,
+        "high": 342.35,
+        "low": 338.22
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 441.01,
+        "change": -0.13,
+        "high": 443.25,
+        "low": 435.7
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 126.34,
+        "change": 0.61,
+        "high": 127.58,
+        "low": 123.88
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 253.5,
+        "change": 1.44,
+        "high": 255.9,
+        "low": 250.6
+      },
+      "META": {
+        "name": "Meta",
+        "price": 682.67,
+        "change": 5.13,
+        "high": 686.66,
+        "low": 660.53
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 267.92,
+        "change": -1.49,
+        "high": 269.72,
+        "low": 262.07
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 346.45,
+        "change": -0.41,
+        "high": 352.95,
+        "low": 343.6
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 24.04,
+        "change": -3.57,
+        "high": 24.81,
+        "low": 23.58
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 342.83,
+        "change": -0.92,
+        "high": 346.25,
+        "low": 340.42
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.34,
+        "change": -4.29,
+        "high": 1.42,
+        "low": 1.29
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 55.88,
+        "change": -1.39,
+        "high": 57.3,
+        "low": 54.03
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.39,
+        "change": -0.05,
+        "high": 18.74,
+        "low": 17.77
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.05,
+        "change": -1.46,
+        "high": 4.14,
+        "low": 3.95
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 441.01,
+      "value": 464.358612935,
+      "cost": 495.50994638250006,
+      "gain": -31.151333447500065,
+      "gain_pct": -6.286722128369417
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 126.34,
+      "value": 112.144235456,
+      "cost": 161.5399809584,
+      "gain": -49.395745502400004,
+      "gain_pct": -30.578031029433177
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 24.04,
+      "value": 70.42265099199999,
+      "cost": 214.47007443188,
+      "gain": -144.04742343988,
+      "gain_pct": -67.16434627136401
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.39,
+      "value": 91.722545124,
+      "cost": 452.6500120422,
+      "gain": -360.92746691819997,
+      "gain_pct": -79.7365419896534
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.05,
+      "value": 24.860276595,
+      "cost": 69.8849997615,
+      "gain": -45.024723166499996,
+      "gain_pct": -64.42687747035572
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 763.508321102,
+      "cost": 1394.05501357648,
+      "gain": -630.54669247448,
+      "gain_pct": -45.231119743029225
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 576.502848391,
+      "current_pct": 75.5,
+      "target_pct": 20,
+      "diff": 55.5,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 187.00547271099998,
+      "current_pct": 24.5,
+      "target_pct": 50,
+      "diff": -25.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 763.508321102
+  },
+  "news": "[BBC Business]\nหัวข้อ: UK economy stalls in October but overall growth robust\nเนื้อหา: The economy failed to grow in October, which was weaker than analysts had expected.\n\n[BBC Business]\nหัวข้อ: Drivers charged up to 12p more per litre for petrol in 'blackspots'\nเนื้อหา: The competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business]\nหัวข้อ: Oil price falls to lowest since August on US-Iran war peace hopes\nเนื้อหา: Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.\n\n[BBC Business]\nหัวข้อ: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales\nเนื้อหา: Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.\n\n[BBC Business]\nหัวข้อ: From Christmas parties to leaving dos: Should you always go to work socials?\nเนื้อหา: Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[CNBC]\nหัวข้อ: Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider\nเนื้อหา: Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.\n\n[CNBC]\nหัวข้อ: Chicago Fed President Goolsbee worries that inflation is 'getting worse'\nเนื้อหา: Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.\n\n[CNBC]\nหัวข้อ: Senate set to take up funding bill, hours before government shutdown deadline\nเนื้อหา: House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.\n\n[CNBC]\nหัวข้อ: Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says\nเนื้อหา: House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.\n\n[CNBC]\nหัวข้อ: Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts\nเนื้อหา: Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war\nเนื้อหา: Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.\n\n[MarketWatch]\nหัวข้อ: How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’\nเนื้อหา: Wells Fargo has turned bearish on the stocks of both Uber and Lyft, with the market share of rideshare rivals expected to surge next year.\n\n[MarketWatch]\nหัวข้อ: Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.\nเนื้อหา: The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.\n\n[MarketWatch]\nหัวข้อ: Congress looks poised to avert a government shutdown — but get ready for more budget battles next year\nเนื้อหา: Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.\n\n[Investing.com Gold]\nหัวข้อ: BoE to hike rates to 4.25% on December 17, majority view flips from hold: poll\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK economy stalls in October but AI-linked sectors race ahead\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed may need to get more aggressive if inflation worsens, Goolsbee says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US dollar set for eighth straight weekly gain against euro\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Senate poised to pass spending bill to avert government shutdown\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
