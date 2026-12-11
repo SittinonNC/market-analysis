@@ -1,0 +1,254 @@
+{
+  "ts": "2026-12-11T10-26-48Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3748.0,
+      "change": 0.06,
+      "high": 3756.5,
+      "low": 3662.3
+    },
+    "sp500": {
+      "price": 7046.57,
+      "change": -2.91,
+      "high": 7266.13,
+      "low": 7038.67
+    },
+    "dxy": {
+      "price": 105.04,
+      "change": -0.6,
+      "high": 105.69,
+      "low": 104.95
+    },
+    "vix": {
+      "price": 26.61,
+      "change": 1.45,
+      "high": 27.95,
+      "low": 26.61
+    },
+    "btc": {
+      "price": 46830.1,
+      "change": -0.1,
+      "high": 47393.34,
+      "low": 46239.51
+    },
+    "eth": {
+      "price": 1457.86,
+      "change": 0.68,
+      "high": 1462.54,
+      "low": 1430.4
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 341.43,
+        "change": -3.08,
+        "high": 351.78,
+        "low": 340.87
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 441.6,
+        "change": -3.56,
+        "high": 463.36,
+        "low": 440.65
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 125.57,
+        "change": -5.46,
+        "high": 132.89,
+        "low": 125.08
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 249.89,
+        "change": -2.97,
+        "high": 258.53,
+        "low": 249.19
+      },
+      "META": {
+        "name": "Meta",
+        "price": 649.34,
+        "change": -0.28,
+        "high": 673.42,
+        "low": 642.8
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 271.98,
+        "change": -3.74,
+        "high": 282.29,
+        "low": 270.56
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 347.87,
+        "change": -0.33,
+        "high": 362.45,
+        "low": 345.75
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 24.93,
+        "change": -7.39,
+        "high": 27.47,
+        "low": 24.42
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 346.02,
+        "change": -3.8,
+        "high": 359.23,
+        "low": 345.48
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.4,
+        "change": -9.09,
+        "high": 1.53,
+        "low": 1.38
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 56.67,
+        "change": -2.39,
+        "high": 59.82,
+        "low": 56.03
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.4,
+        "change": -6.6,
+        "high": 19.64,
+        "low": 18.29
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.11,
+        "change": -0.24,
+        "high": 4.25,
+        "low": 4.03
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "GDP m/m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "0.1%",
+        "previous": "0.2%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 441.6,
+      "value": 464.9798496,
+      "cost": 495.50994638250006,
+      "gain": -30.53009678250004,
+      "gain_pct": -6.16134893060913
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 125.57,
+      "value": 111.460753888,
+      "cost": 161.5399809584,
+      "gain": -50.07922707040001,
+      "gain_pct": -31.001134687081883
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 24.93,
+      "value": 73.029812364,
+      "cost": 214.47007443188,
+      "gain": -141.44026206787998,
+      "gain_pct": -65.94871682799935
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.4,
+      "value": 91.77242144,
+      "cost": 452.6500120422,
+      "gain": -360.8775906022,
+      "gain_pct": -79.72552325229051
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.11,
+      "value": 25.228576989000004,
+      "cost": 69.8849997615,
+      "gain": -44.656422772499994,
+      "gain_pct": -63.89986824769432
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 766.4714142810001,
+      "cost": 1394.05501357648,
+      "gain": -627.5835992954799,
+      "gain_pct": -45.01856764500275
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 576.4406034880001,
+      "current_pct": 75.2,
+      "target_pct": 20,
+      "diff": 55.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 190.030810793,
+      "current_pct": 24.8,
+      "target_pct": 50,
+      "diff": -25.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 766.4714142810001
+  },
+  "news": "[BBC Business]\nหัวข้อ: UK economy stalls in October but overall growth robust\nเนื้อหา: The economy failed to grow in October, which was weaker than analysts had expected.\n\n[BBC Business]\nหัวข้อ: Drivers charged up to 12p more per litre for petrol in 'blackspots'\nเนื้อหา: The competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business]\nหัวข้อ: Should you always go to work socials?\nเนื้อหา: Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[BBC Business]\nหัวข้อ: Construction jobs shielded as visa rules tightened further\nเนื้อหา: It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.\n\n[BBC Business]\nหัวข้อ: What GWR renationalisation means for passengers\nเนื้อหา: GWR is returning to public ownership, but will fares, delays and overcrowding improve?\n\n[CNBC]\nหัวข้อ: Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation\nเนื้อหา: Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.\n\n[CNBC]\nหัวข้อ: Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks\nเนื้อหา: The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.\n\n[CNBC]\nหัวข้อ: Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing\nเนื้อหา: Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.\n\n[CNBC]\nหัวข้อ: Chip export control bills in peril as House fails to advance defense authorization measure\nเนื้อหา: Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.\n\n[CNBC]\nหัวข้อ: Michigan auto industry under pressure from China, Southern states\nเนื้อหา: Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.\n\n[MarketWatch]\nหัวข้อ: Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million\nเนื้อหา: “Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns\nเนื้อหา: Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.\n\n[MarketWatch]\nหัวข้อ: GameStop’s stock drops 13% after the company proposes more than doubling its share count\nเนื้อหา: GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.\n\n[MarketWatch]\nหัวข้อ: Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out\nเนื้อหา: Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.\n\n[Investing.com Gold]\nหัวข้อ: Investors seek balm in tech earnings after rocky week\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan not liable for accidents in US nuclear project it finances, trade minister says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar set for seventh consecutive weekly rise as investors sour on AI trade\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares hit two-week low as energy and banks lead selloff\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks slide as AI fears linger, boosting US bonds\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}

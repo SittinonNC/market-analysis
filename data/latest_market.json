@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-11T07-12-33Z",
+  "ts": "2026-12-11T10-26-48Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3686.8,
-      "change": -1.58,
-      "high": 3712.6,
-      "low": 3662.4
+      "price": 3748.0,
+      "change": 0.06,
+      "high": 3756.5,
+      "low": 3662.3
     },
     "sp500": {
       "price": 7046.57,
@@ -15,28 +15,28 @@
       "low": 7038.67
     },
     "dxy": {
-      "price": 105.57,
-      "change": -0.09,
+      "price": 105.04,
+      "change": -0.6,
       "high": 105.69,
-      "low": 105.55
+      "low": 104.95
     },
     "vix": {
-      "price": 26.23,
-      "change": 26.53,
-      "high": 26.53,
-      "low": 19.89
+      "price": 26.61,
+      "change": 1.45,
+      "high": 27.95,
+      "low": 26.61
     },
     "btc": {
-      "price": 46752.53,
-      "change": 0.0,
+      "price": 46830.1,
+      "change": -0.1,
       "high": 47393.34,
-      "low": 46462.08
+      "low": 46239.51
     },
     "eth": {
-      "price": 1445.05,
-      "change": 0.0,
+      "price": 1457.86,
+      "change": 0.68,
       "high": 1462.54,
-      "low": 1439.78
+      "low": 1430.4
     },
     "mag7": {
       "AAPL": {
@@ -247,7 +247,7 @@
     },
     "__total__": 766.4714142810001
   },
-  "news": "[BBC Business]\nหัวข้อ: Drivers charged up to 12p more per litre for petrol in 'blackspots'\nเนื้อหา: The competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business]\nหัวข้อ: Should you always go to work socials?\nเนื้อหา: Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[BBC Business]\nหัวข้อ: What GWR renationalisation means for passengers\nเนื้อหา: GWR is returning to public ownership, but will fares, delays and overcrowding improve?\n\n[BBC Business]\nหัวข้อ: Huang says Nvidia will overhaul chip sales model amid smuggling concerns\nเนื้อหา: Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.\n\n[BBC Business]\nหัวข้อ: Who is Time Person of The Year Dario Amodei?\nเนื้อหา: It comes as advances made by AI are triggering increased concerns about the technology.\n\n[CNBC]\nหัวข้อ: U.S. House advances resolution to halt Iran war as government shutdown looms\nเนื้อหา: The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"\n\n[CNBC]\nหัวข้อ: Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing\nเนื้อหา: Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.\n\n[CNBC]\nหัวข้อ: Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation\nเนื้อหา: Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.\n\n[CNBC]\nหัวข้อ: Nvidia’s China problem: A map through the indictments\nเนื้อหา: It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.\n\n[CNBC]\nหัวข้อ: Quantumania: How quantum computers work and why they could threaten digital security\nเนื้อหา: Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.\n\n[MarketWatch]\nหัวข้อ: GameStop’s stock drops 13% after the company proposes more than doubling its share count\nเนื้อหา: GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.\n\n[MarketWatch]\nหัวข้อ: Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out\nเนื้อหา: Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.\n\n[MarketWatch]\nหัวข้อ: Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nเนื้อหา: The Moneyist shares his five rules for downsizing.\n\n[MarketWatch]\nหัวข้อ: Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return\nเนื้อหา: The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.\n\n[MarketWatch]\nหัวข้อ: Private equity in your 401(k)? Trump says yes. Warren Buffett said no.\nเนื้อหา: Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.\n\n[Investing.com Gold]\nหัวข้อ: Stocks dive on AI financing worries, boosting bonds and dollar\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Australia PM to meet AI CEOs as cyberattack surge threatens economy\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: AI, AI, AI... so who pays for it?\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Standard Chartered says Bank of England to raise interest rates next week\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Only one more to go? Five questions for the ECB\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: UK economy stalls in October but overall growth robust\nเนื้อหา: The economy failed to grow in October, which was weaker than analysts had expected.\n\n[BBC Business]\nหัวข้อ: Drivers charged up to 12p more per litre for petrol in 'blackspots'\nเนื้อหา: The competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business]\nหัวข้อ: Should you always go to work socials?\nเนื้อหา: Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[BBC Business]\nหัวข้อ: Construction jobs shielded as visa rules tightened further\nเนื้อหา: It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.\n\n[BBC Business]\nหัวข้อ: What GWR renationalisation means for passengers\nเนื้อหา: GWR is returning to public ownership, but will fares, delays and overcrowding improve?\n\n[CNBC]\nหัวข้อ: Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation\nเนื้อหา: Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.\n\n[CNBC]\nหัวข้อ: Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks\nเนื้อหา: The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.\n\n[CNBC]\nหัวข้อ: Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing\nเนื้อหา: Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.\n\n[CNBC]\nหัวข้อ: Chip export control bills in peril as House fails to advance defense authorization measure\nเนื้อหา: Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.\n\n[CNBC]\nหัวข้อ: Michigan auto industry under pressure from China, Southern states\nเนื้อหา: Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.\n\n[MarketWatch]\nหัวข้อ: Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million\nเนื้อหา: “Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns\nเนื้อหา: Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.\n\n[MarketWatch]\nหัวข้อ: GameStop’s stock drops 13% after the company proposes more than doubling its share count\nเนื้อหา: GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.\n\n[MarketWatch]\nหัวข้อ: Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out\nเนื้อหา: Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.\n\n[Investing.com Gold]\nหัวข้อ: Investors seek balm in tech earnings after rocky week\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan not liable for accidents in US nuclear project it finances, trade minister says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar set for seventh consecutive weekly rise as investors sour on AI trade\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares hit two-week low as energy and banks lead selloff\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks slide as AI fears linger, boosting US bonds\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
