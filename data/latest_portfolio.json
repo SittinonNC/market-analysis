@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-11T06-19-33Z",
+  "ts": "2026-12-12T06-17-45Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 441.6,
-      "value": 464.9798496,
+      "current_price": 439.91,
+      "value": 463.200375085,
       "cost": 495.50994638250006,
-      "gain": -30.53009678250004,
-      "gain_pct": -6.16134893060913,
-      "today_change": -3.56
+      "gain": -32.30957129750004,
+      "gain_pct": -6.520468768261464,
+      "today_change": -0.38
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 125.57,
-      "value": 111.460753888,
+      "current_price": 127.53,
+      "value": 113.20052515200001,
       "cost": 161.5399809584,
-      "gain": -50.07922707040001,
-      "gain_pct": -31.001134687081883,
-      "today_change": -5.46
+      "gain": -48.3394558064,
+      "gain_pct": -29.92414355852155,
+      "today_change": 1.56
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 24.93,
-      "value": 73.029812364,
+      "current_price": 23.91,
+      "value": 70.04182966799999,
       "cost": 214.47007443188,
-      "gain": -141.44026206787998,
-      "gain_pct": -65.94871682799935,
-      "today_change": -7.39
+      "gain": -144.42824476388,
+      "gain_pct": -67.34191012264199,
+      "today_change": -4.09
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 18.4,
-      "value": 91.77242144,
+      "current_price": 18.13,
+      "value": 90.425760908,
       "cost": 452.6500120422,
-      "gain": -360.8775906022,
-      "gain_pct": -79.72552325229051,
-      "today_change": -6.6
+      "gain": -362.2242511342,
+      "gain_pct": -80.02302916108843,
+      "today_change": -1.47
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.11,
-      "value": 25.228576989000004,
+      "current_price": 4.0,
+      "value": 24.5533596,
       "cost": 69.8849997615,
-      "gain": -44.656422772499994,
-      "gain_pct": -63.89986824769432,
-      "today_change": -0.24
+      "gain": -45.3316401615,
+      "gain_pct": -64.86605182257355,
+      "today_change": -2.68
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 17.14,
-      "value": 71.52454468399999,
+      "current_price": 16.23,
+      "value": 67.727150538,
       "cost": 61.19646719899999,
-      "gain": 10.328077485000001,
-      "gain_pct": 16.876917831571774,
-      "today_change": -5.2
+      "gain": 6.530683339000014,
+      "gain_pct": 10.671667234913082,
+      "today_change": -5.31
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 11.07,
-      "value": 119.713098798,
+      "current_price": 10.52,
+      "value": 113.765293528,
       "cost": 61.09909999086,
-      "gain": 58.61399880714001,
-      "gain_pct": 95.9326713747146,
-      "today_change": -5.95
+      "gain": 52.66619353714,
+      "gain_pct": 86.19798580505851,
+      "today_change": -4.97
     },
     "__total__": {
-      "value": 957.7090577630001,
+      "value": 942.9142944790002,
       "cost": 1516.3505807663398,
-      "gain": -558.6415230033397,
-      "gain_pct": -36.84118501943073
+      "gain": -573.4362862873396,
+      "gain_pct": -37.81686725753974
     }
   },
   "allocation": {
     "mag7": {
-      "value": 576.4406034880001,
-      "current_pct": 60.2,
+      "value": 576.4009002370001,
+      "current_pct": 61.1,
       "target_pct": 20,
-      "diff": 40.2,
+      "diff": 41.1,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 190.030810793,
-      "current_pct": 19.8,
+      "value": 185.02095017599999,
+      "current_pct": 19.6,
       "target_pct": 50,
-      "diff": -30.2,
+      "diff": -30.4,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 957.7090577630001
+    "__total__": 942.9142944790002
   },
-  "news": "[BBC Business] Drivers charged up to 12p more per litre for petrol in 'blackspots'\nThe competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business] Should you always go to work socials?\nWhether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[BBC Business] Huang says Nvidia will overhaul chip sales model amid smuggling concerns\nHuang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.\n\n[BBC Business] Who is Time Person of The Year Dario Amodei?\nIt comes as advances made by AI are triggering increased concerns about the technology.\n\n[CNBC] U.S. House advances resolution to halt Iran war as government shutdown looms\nThe White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"\n\n[CNBC] Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing\nLawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.\n\n[CNBC] Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation\nOil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.\n\n[CNBC] Nvidia’s China problem: A map through the indictments\nIt began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.\n\n[MarketWatch] GameStop’s stock drops 13% after the company proposes more than doubling its share count\nGameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.\n\n[MarketWatch] Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out\nCostco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.\n\n[MarketWatch] Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?\nThe Moneyist shares his five rules for downsizing.\n\n[MarketWatch] Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return\nThe chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+  "news": "[BBC Business] Ryanair reports data breach, affecting half a million passengers\nUK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.\n\n[BBC Business] Jensen Huang was unsure if he had security clearance. How is that possible?\nThe Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.\n\n[BBC Business] UK economy stalls in October but overall growth robust\nThe economy failed to grow in October, which was weaker than analysts had expected.\n\n[BBC Business] Drivers charged up to 12p more per litre for petrol in 'blackspots'\nThe competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[CNBC] Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens\nNvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.\n\n[CNBC] Senate passes funding bill, averting government shutdown with hours to spare\nThe government funding bill will extend funding at current levels through March 2027.\n\n[CNBC] Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider\nMultiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.\n\n[CNBC] Principal outage: What to know as millions of customers can’t access 401(k)s\nPrincipal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.\n\n[MarketWatch] My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.\n“He was with a man in a black suit, asking her to sign a document.”\n\n[MarketWatch] ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?\n“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”\n\n[MarketWatch] My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\n“My wife loves it and calls it her happy place.”\n\n[MarketWatch] Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff\nNetflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
