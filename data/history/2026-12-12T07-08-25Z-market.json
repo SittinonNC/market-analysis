@@ -1,0 +1,245 @@
+{
+  "ts": "2026-12-12T07-08-25Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3743.7,
+      "change": -0.06,
+      "high": 3763.1,
+      "low": 3662.3
+    },
+    "sp500": {
+      "price": 7066.17,
+      "change": 0.28,
+      "high": 7124.74,
+      "low": 7029.13
+    },
+    "dxy": {
+      "price": 105.51,
+      "change": -0.15,
+      "high": 105.7,
+      "low": 104.95
+    },
+    "vix": {
+      "price": 23.25,
+      "change": -11.36,
+      "high": 27.95,
+      "low": 22.68
+    },
+    "btc": {
+      "price": 47546.12,
+      "change": 1.31,
+      "high": 47627.67,
+      "low": 46934.47
+    },
+    "eth": {
+      "price": 1460.76,
+      "change": 0.84,
+      "high": 1462.29,
+      "low": 1448.73
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 338.65,
+        "change": -0.81,
+        "high": 342.35,
+        "low": 338.15
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 439.91,
+        "change": -0.38,
+        "high": 443.25,
+        "low": 435.7
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 127.53,
+        "change": 1.56,
+        "high": 128.92,
+        "low": 123.88
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 252.39,
+        "change": 1.0,
+        "high": 255.9,
+        "low": 250.6
+      },
+      "META": {
+        "name": "Meta",
+        "price": 687.34,
+        "change": 5.85,
+        "high": 688.0,
+        "low": 660.53
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 268.85,
+        "change": -1.15,
+        "high": 269.72,
+        "low": 262.07
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 349.17,
+        "change": 0.37,
+        "high": 352.95,
+        "low": 343.6
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 23.91,
+        "change": -4.09,
+        "high": 24.81,
+        "low": 23.58
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 341.69,
+        "change": -1.25,
+        "high": 346.25,
+        "low": 339.89
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.3,
+        "change": -7.14,
+        "high": 1.42,
+        "low": 1.29
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 55.84,
+        "change": -1.46,
+        "high": 57.3,
+        "low": 54.03
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.13,
+        "change": -1.47,
+        "high": 18.74,
+        "low": 17.77
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.0,
+        "change": -2.68,
+        "high": 4.14,
+        "low": 3.95
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 439.91,
+      "value": 463.200375085,
+      "cost": 495.50994638250006,
+      "gain": -32.30957129750004,
+      "gain_pct": -6.520468768261464
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 127.53,
+      "value": 113.20052515200001,
+      "cost": 161.5399809584,
+      "gain": -48.3394558064,
+      "gain_pct": -29.92414355852155
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.91,
+      "value": 70.04182966799999,
+      "cost": 214.47007443188,
+      "gain": -144.42824476388,
+      "gain_pct": -67.34191012264199
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.13,
+      "value": 90.425760908,
+      "cost": 452.6500120422,
+      "gain": -362.2242511342,
+      "gain_pct": -80.02302916108843
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.0,
+      "value": 24.5533596,
+      "cost": 69.8849997615,
+      "gain": -45.3316401615,
+      "gain_pct": -64.86605182257355
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 761.4218504130001,
+      "cost": 1394.05501357648,
+      "gain": -632.6331631634798,
+      "gain_pct": -45.38078892169721
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 576.4009002370001,
+      "current_pct": 75.7,
+      "target_pct": 20,
+      "diff": 55.7,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 185.02095017599999,
+      "current_pct": 24.3,
+      "target_pct": 50,
+      "diff": -25.7,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 761.4218504130001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Ryanair reports data breach affecting 500,000 passengers\nเนื้อหา: UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.\n\n[BBC Business]\nหัวข้อ: Jensen Huang was unsure if he had security clearance. How is that possible?\nเนื้อหา: The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.\n\n[BBC Business]\nหัวข้อ: UK economy stalls in October but overall growth robust\nเนื้อหา: The economy failed to grow in October, which was weaker than analysts had expected.\n\n[BBC Business]\nหัวข้อ: Drivers charged up to 12p more per litre for petrol in 'blackspots'\nเนื้อหา: The competition regulator said garages charged more in areas where there were fewer retailers competing.\n\n[BBC Business]\nหัวข้อ: From Christmas parties to leaving dos: Should you always go to work socials?\nเนื้อหา: Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.\n\n[CNBC]\nหัวข้อ: Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens\nเนื้อหา: Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.\n\n[CNBC]\nหัวข้อ: Senate passes funding bill, averting government shutdown with hours to spare\nเนื้อหา: The government funding bill will extend funding at current levels through March 2027.\n\n[CNBC]\nหัวข้อ: Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider\nเนื้อหา: Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.\n\n[CNBC]\nหัวข้อ: Europe is betting on homegrown energy startups to power its AI ambitions\nเนื้อหา: European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.\n\n[CNBC]\nหัวข้อ: Principal outage: What to know as millions of customers can’t access 401(k)s\nเนื้อหา: Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.\n\n[MarketWatch]\nหัวข้อ: My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.\nเนื้อหา: “He was with a man in a black suit, asking her to sign a document.”\n\n[MarketWatch]\nหัวข้อ: ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?\nเนื้อหา: “I have $164,000 in equity in my home and own a piece of land valued at $60,000.”\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff\nเนื้อหา: Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.\n\n[MarketWatch]\nหัวข้อ: 19 stocks that were up at least 5% as the S&P 500 sank this week\nเนื้อหา: Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.\n\n[Investing.com Gold]\nหัวข้อ: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US calls Mexico’s manufacturing practices unreasonable and actionable under trade act\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Senate passes funding bill that also gives Trump control over Copyright Office\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Senate passes bill to avert government shutdown, sending it to Trump\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US judge blocks Trump rule ending housing aid for mixed immigration status families\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
