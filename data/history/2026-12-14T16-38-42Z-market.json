@@ -1,0 +1,303 @@
+{
+  "ts": "2026-12-14T16-38-42Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3692.2,
+      "change": 0.0,
+      "high": 3770.5,
+      "low": 3686.4
+    },
+    "sp500": {
+      "price": 7071.67,
+      "change": 0.08,
+      "high": 7126.6,
+      "low": 7068.82
+    },
+    "dxy": {
+      "price": 105.86,
+      "change": 0.0,
+      "high": 105.96,
+      "low": 105.44
+    },
+    "vix": {
+      "price": 22.11,
+      "change": -4.9,
+      "high": 24.05,
+      "low": 21.97
+    },
+    "btc": {
+      "price": 46862.87,
+      "change": -1.52,
+      "high": 47920.72,
+      "low": 46633.47
+    },
+    "eth": {
+      "price": 1449.56,
+      "change": -1.36,
+      "high": 1487.25,
+      "low": 1447.34
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 335.23,
+        "change": -1.01,
+        "high": 340.46,
+        "low": 335.2
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 436.03,
+        "change": -0.88,
+        "high": 443.05,
+        "low": 435.51
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 126.97,
+        "change": -0.44,
+        "high": 129.67,
+        "low": 126.88
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 254.14,
+        "change": 0.69,
+        "high": 256.49,
+        "low": 250.74
+      },
+      "META": {
+        "name": "Meta",
+        "price": 673.25,
+        "change": -2.05,
+        "high": 692.65,
+        "low": 672.39
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 271.65,
+        "change": 1.04,
+        "high": 275.25,
+        "low": 268.74
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 363.88,
+        "change": 4.21,
+        "high": 370.55,
+        "low": 349.03
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 23.33,
+        "change": -2.43,
+        "high": 24.77,
+        "low": 23.13
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 340.55,
+        "change": -0.33,
+        "high": 343.99,
+        "low": 339.5
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.2,
+        "change": -7.69,
+        "high": 1.36,
+        "low": 1.2
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 56.64,
+        "change": 1.43,
+        "high": 59.02,
+        "low": 55.44
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.54,
+        "change": 2.26,
+        "high": 19.23,
+        "low": 18.12
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.83,
+        "change": -4.25,
+        "high": 4.09,
+        "low": 3.83
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "CPI m/m",
+        "country": "CAD",
+        "date": "2026-12-14T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.4%",
+        "previous": "0.2%"
+      },
+      {
+        "title": "Median CPI y/y",
+        "country": "CAD",
+        "date": "2026-12-14T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.1%",
+        "previous": "2.0%"
+      },
+      {
+        "title": "Trimmed CPI y/y",
+        "country": "CAD",
+        "date": "2026-12-14T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "1.9%",
+        "previous": "1.8%"
+      }
+    ],
+    "upcoming": [
+      {
+        "title": "Core PPI m/m",
+        "country": "USD",
+        "date": "2026-12-15T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "PPI m/m",
+        "country": "USD",
+        "date": "2026-12-15T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.6%"
+      },
+      {
+        "title": "Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.0%",
+        "previous": "0.2%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 436.03,
+      "value": 459.11495430499997,
+      "cost": 495.50994638250006,
+      "gain": -36.39499207750009,
+      "gain_pct": -7.344956916244347
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 126.97,
+      "value": 112.70344764800001,
+      "cost": 161.5399809584,
+      "gain": -48.8365333104,
+      "gain_pct": -30.231855309538787
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.33,
+      "value": 68.34278068399999,
+      "cost": 214.47007443188,
+      "gain": -146.12729374788,
+      "gain_pct": -68.1341180744976
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.54,
+      "value": 92.47068986400001,
+      "cost": 452.6500120422,
+      "gain": -360.1793221782,
+      "gain_pct": -79.57126092921013
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.83,
+      "value": 23.509841817,
+      "cost": 69.8849997615,
+      "gain": -46.375157944499996,
+      "gain_pct": -66.35924462011418
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 756.1417143179999,
+      "cost": 1394.05501357648,
+      "gain": -637.91329925848,
+      "gain_pct": -45.759549877583304
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 571.8184019529999,
+      "current_pct": 75.6,
+      "target_pct": 20,
+      "diff": 55.6,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 184.323312365,
+      "current_pct": 24.4,
+      "target_pct": 50,
+      "diff": -25.6,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 756.1417143179999
+  },
+  "news": "[BBC Business]\nหัวข้อ: Investment firm AJ Bell latest to be hit by suspected cyber-attack\nเนื้อหา: The firm says it has \"identified a security incident\" and is contacting affected customers.\n\n[BBC Business]\nหัวข้อ: BP agrees $3.6bn deal to exit North Sea after 60 years\nเนื้อหา: The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.\n\n[BBC Business]\nหัวข้อ: Trade wars, real wars and the economics of the G20\nเนื้อหา: From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.\n\n[BBC Business]\nหัวข้อ: Meta resolves outage after Instagram, Facebook and WhatsApp go down\nเนื้อหา: A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.\n\n[BBC Business]\nหัวข้อ: A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'\nเนื้อหา: Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.\n\n[CNBC]\nหัวข้อ: Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her\nเนื้อหา: The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.\n\n[CNBC]\nหัวข้อ: Stellantis plans to idle nine North American plants to cut inventories, costs\nเนื้อหา: Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.\n\n[CNBC]\nหัวข้อ: Meta outage disrupts Instagram, Facebook and WhatsApp\nเนื้อหา: Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.\n\n[CNBC]\nหัวข้อ: Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption\nเนื้อหา: Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.\n\n[CNBC]\nหัวข้อ: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20\nเนื้อหา: Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.\n\n[MarketWatch]\nหัวข้อ: The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.\nเนื้อหา: The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.\n\n[MarketWatch]\nหัวข้อ: Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says\nเนื้อหา: An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.\n\n[MarketWatch]\nหัวข้อ: They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.\nเนื้อหา: Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.\n\n[MarketWatch]\nหัวข้อ: The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks\nเนื้อหา: Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.\n\n[MarketWatch]\nหัวข้อ: Inside Marc Benioff’s race to save Salesforce from existential software doom\nเนื้อหา: ‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.\n\n[Investing.com Gold]\nหัวข้อ: Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall St up as megacaps, chip stocks recoup losses\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed’s Cook not under Justice Department criminal investigation, White House aide says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Belgian parties divided over way forward after government’s collapse\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed’s Musalem tells CNBC that interest rates need to rise\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
