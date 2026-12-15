@@ -1,0 +1,287 @@
+{
+  "ts": "2026-12-15T11-34-38Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3717.7,
+      "change": 0.76,
+      "high": 3733.4,
+      "low": 3673.3
+    },
+    "sp500": {
+      "price": 6984.58,
+      "change": -1.15,
+      "high": 7126.6,
+      "low": 6983.69
+    },
+    "dxy": {
+      "price": 105.99,
+      "change": 0.07,
+      "high": 106.08,
+      "low": 105.89
+    },
+    "vix": {
+      "price": 24.11,
+      "change": -2.03,
+      "high": 24.19,
+      "low": 23.56
+    },
+    "btc": {
+      "price": 45410.44,
+      "change": -0.63,
+      "high": 45833.2,
+      "low": 43655.39
+    },
+    "eth": {
+      "price": 1385.59,
+      "change": 0.16,
+      "high": 1392.72,
+      "low": 1353.15
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 332.67,
+        "change": -1.77,
+        "high": 340.46,
+        "low": 331.28
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 428.19,
+        "change": -2.66,
+        "high": 443.05,
+        "low": 427.95
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 123.62,
+        "change": -3.07,
+        "high": 129.67,
+        "low": 123.54
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 253.28,
+        "change": 0.35,
+        "high": 256.49,
+        "low": 250.69
+      },
+      "META": {
+        "name": "Meta",
+        "price": 659.14,
+        "change": -4.03,
+        "high": 692.65,
+        "low": 657.19
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 266.59,
+        "change": -0.84,
+        "high": 275.28,
+        "low": 266.57
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 362.57,
+        "change": 3.84,
+        "high": 370.58,
+        "low": 349.03
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 23.43,
+        "change": -2.01,
+        "high": 24.78,
+        "low": 22.78
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 339.82,
+        "change": -0.55,
+        "high": 343.99,
+        "low": 337.31
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.17,
+        "change": -10.0,
+        "high": 1.36,
+        "low": 1.16
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 56.92,
+        "change": 1.93,
+        "high": 59.02,
+        "low": 55.44
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.41,
+        "change": 1.54,
+        "high": 19.24,
+        "low": 18.09
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.72,
+        "change": -7.0,
+        "high": 4.09,
+        "low": 3.69
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "Unemployment Rate",
+        "country": "GBP",
+        "date": "2026-12-15T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.6%",
+        "previous": "4.6%"
+      },
+      {
+        "title": "Core PPI m/m",
+        "country": "USD",
+        "date": "2026-12-15T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "PPI m/m",
+        "country": "USD",
+        "date": "2026-12-15T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.3%"
+      }
+    ],
+    "upcoming": [
+      {
+        "title": "Core Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.6%"
+      },
+      {
+        "title": "Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.0%",
+        "previous": "0.2%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 428.19,
+      "value": 450.859877265,
+      "cost": 495.50994638250006,
+      "gain": -44.65006911750004,
+      "gain_pct": -9.010932967838594
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 123.62,
+      "value": 109.729859008,
+      "cost": 161.5399809584,
+      "gain": -51.8101219504,
+      "gain_pct": -32.07263096294546
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.43,
+      "value": 68.63572016399999,
+      "cost": 214.47007443188,
+      "gain": -145.83435426788,
+      "gain_pct": -67.99753049659147
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.41,
+      "value": 91.82229775600001,
+      "cost": 452.6500120422,
+      "gain": -360.8277142862,
+      "gain_pct": -79.71450451492763
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.72,
+      "value": 22.834624428,
+      "cost": 69.8849997615,
+      "gain": -47.0503753335,
+      "gain_pct": -67.32542819499342
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 743.8823786209999,
+      "cost": 1394.05501357648,
+      "gain": -650.17263495548,
+      "gain_pct": -46.638951018686654
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 560.589736273,
+      "current_pct": 75.4,
+      "target_pct": 20,
+      "diff": 55.4,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 183.29264234800002,
+      "current_pct": 24.6,
+      "target_pct": 50,
+      "diff": -25.4,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 743.8823786209999
+  },
+  "news": "[BBC Business]\nหัวข้อ: Millions of drivers face possible payment delays after car finance compensation scheme axed\nเนื้อหา: An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business]\nหัวข้อ: Pay growth fails to outstrip price rises for first time in more than three years\nเนื้อหา: Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business]\nหัวข้อ: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items\nเนื้อหา: As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[BBC Business]\nหัวข้อ: UK electric vehicle sales target to be cut by government\nเนื้อหา: New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.\n\n[BBC Business]\nหัวข้อ: Billionaire Warren Buffett leaves millions for longtime employees\nเนื้อหา: The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.\n\n[CNBC]\nหัวข้อ: Nvidia shares erase all gains since Jensen Huang returned as CEO\nเนื้อหา: Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.\n\n[CNBC]\nหัวข้อ: Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant\nเนื้อหา: The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.\n\n[CNBC]\nหัวข้อ: Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system\nเนื้อหา: \n\n[CNBC]\nหัวข้อ: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways\nเนื้อหา: Despite the enthusiastic announcements from both sides, details around the deal are scant.\n\n[CNBC]\nหัวข้อ: Exxon told senators a proposed oil windfall tax would raise fuel costs\nเนื้อหา: CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.\n\n[MarketWatch]\nหัวข้อ: Europe just cleared Tesla’s assisted-driving software — with a few notable catches\nเนื้อหา: Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.\n\n[MarketWatch]\nหัวข้อ: Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part\nเนื้อหา: The final tally of his estate reads much like his investment decisions.\n\n[MarketWatch]\nหัวข้อ: JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook\nเนื้อหา: The year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.\n\n[MarketWatch]\nหัวข้อ: ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\nเนื้อหา: “My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch]\nหัวข้อ: Why Oracle’s earnings beat could bring good news for the AI trade\nเนื้อหา: Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online\n\n[Investing.com Gold]\nหัวข้อ: Dollar holds firm into slew of central bank meetings\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Europe’s market rally faces a 2027 stress test\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Canadian home sales and prices fell in November,  Canadian Real Estate Association says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares retreat as AI doubts linger, dollar firms\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Global investors stay bullish in December despite AI fears, BofA survey shows\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
