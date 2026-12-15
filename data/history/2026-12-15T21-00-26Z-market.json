@@ -1,0 +1,286 @@
+{
+  "ts": "2026-12-15T21-00-26Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3729.3,
+      "change": 1.08,
+      "high": 3747.6,
+      "low": 3673.3
+    },
+    "sp500": {
+      "price": 6893.53,
+      "change": -1.3,
+      "high": 7025.14,
+      "low": 6893.32
+    },
+    "dxy": {
+      "price": 105.75,
+      "change": -0.16,
+      "high": 106.11,
+      "low": 105.67
+    },
+    "vix": {
+      "price": 24.53,
+      "change": -0.33,
+      "high": 25.57,
+      "low": 22.82
+    },
+    "btc": {
+      "price": 45390.02,
+      "change": -0.67,
+      "high": 45887.01,
+      "low": 43655.39
+    },
+    "eth": {
+      "price": 1402.3,
+      "change": 1.36,
+      "high": 1415.78,
+      "low": 1353.15
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 327.72,
+        "change": -1.49,
+        "high": 333.37,
+        "low": 327.66
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 422.35,
+        "change": -1.36,
+        "high": 436.3,
+        "low": 421.42
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 119.25,
+        "change": -3.54,
+        "high": 123.57,
+        "low": 119.13
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 250.82,
+        "change": -0.97,
+        "high": 259.52,
+        "low": 250.82
+      },
+      "META": {
+        "name": "Meta",
+        "price": 657.89,
+        "change": -0.19,
+        "high": 678.41,
+        "low": 657.79
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 262.5,
+        "change": -1.53,
+        "high": 270.32,
+        "low": 262.23
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 366.25,
+        "change": 1.01,
+        "high": 379.02,
+        "low": 365.65
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 22.98,
+        "change": -1.92,
+        "high": 23.9,
+        "low": 22.56
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 337.87,
+        "change": -0.57,
+        "high": 342.5,
+        "low": 335.93
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.23,
+        "change": 5.13,
+        "high": 1.3,
+        "low": 1.18
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 57.01,
+        "change": 0.16,
+        "high": 60.72,
+        "low": 56.67
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.24,
+        "change": -0.92,
+        "high": 18.56,
+        "low": 17.4
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.63,
+        "change": -2.42,
+        "high": 3.8,
+        "low": 3.56
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "CPI y/y",
+        "country": "GBP",
+        "date": "2026-12-16T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.6%"
+      },
+      {
+        "title": "Core Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.6%"
+      },
+      {
+        "title": "Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.0%",
+        "previous": "0.2%"
+      },
+      {
+        "title": "Employment Change",
+        "country": "AUD",
+        "date": "2026-12-16T19:30:00-05:00",
+        "impact": "High",
+        "forecast": "23.0K",
+        "previous": "-43.5K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "AUD",
+        "date": "2026-12-16T19:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.9%",
+        "previous": "4.9%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 422.35,
+      "value": 444.710687225,
+      "cost": 495.50994638250006,
+      "gain": -50.799259157500046,
+      "gain_pct": -10.251915128720032
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 119.25,
+      "value": 105.85087920000001,
+      "cost": 161.5399809584,
+      "gain": -55.6891017584,
+      "gain_pct": -34.473881591419236
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 22.98,
+      "value": 67.317492504,
+      "cost": 214.47007443188,
+      "gain": -147.15258192788,
+      "gain_pct": -68.61217459716909
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.24,
+      "value": 90.97440038399999,
+      "cost": 452.6500120422,
+      "gain": -361.6756116582,
+      "gain_pct": -79.9018230500967
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.63,
+      "value": 22.282173837,
+      "cost": 69.8849997615,
+      "gain": -47.602825924499996,
+      "gain_pct": -68.1159420289855
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 731.13563315,
+      "cost": 1394.05501357648,
+      "gain": -662.91938042648,
+      "gain_pct": -47.55331561311524
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 550.561566425,
+      "current_pct": 75.3,
+      "target_pct": 20,
+      "diff": 55.3,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 180.574066725,
+      "current_pct": 24.7,
+      "target_pct": 50,
+      "diff": -25.3,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 731.13563315
+  },
+  "news": "[BBC Business]\nหัวข้อ: Sainsbury's hit by data breach as spate of cyber incidents continues\nเนื้อหา: Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.\n\n[BBC Business]\nหัวข้อ: Millions of drivers face possible payment delays after car finance compensation scheme axed\nเนื้อหา: An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business]\nหัวข้อ: Pay growth fails to outstrip price rises for first time in more than three years\nเนื้อหา: Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business]\nหัวข้อ: Tesla's self-driving system approved for whole of EU\nเนื้อหา: Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.\n\n[BBC Business]\nหัวข้อ: Meet the supermarket bargain hunters doing Christmas dinner for under £20\nเนื้อหา: As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[CNBC]\nหัวข้อ: Oracle pops 10% as analysts applaud earnings momentum\nเนื้อหา: Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"\n\n[CNBC]\nหัวข้อ: New York Fed President Williams points to more rate hikes, cites AI's impact\nเนื้อหา: Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.\n\n[CNBC]\nหัวข้อ: People from all walks of life are using AI more than ever before, CNBC survey finds\nเนื้อหา: Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds\n\n[CNBC]\nหัวข้อ: Gas prices fall to the lowest since early March but are stubbornly high for mid-December\nเนื้อหา: Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.\n\n[CNBC]\nหัวข้อ: As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it\nเนื้อหา: Julia Spina compares Apple’s implied and realized volatility with the S&amp;P 500 and explains the payoff and risks of a January iron condor.\n\n[MarketWatch]\nหัวข้อ: What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.\nเนื้อหา: “I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”\n\n[MarketWatch]\nหัวข้อ: Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in\nเนื้อหา: Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured.\n\n[MarketWatch]\nหัวข้อ: Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.\nเนื้อหา: The drug company expects lower-than-expected sales next year. Its stock is sliding.\n\n[MarketWatch]\nหัวข้อ: Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks\nเนื้อหา: The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: Dollar hovers around one-year high ahead of central bank meetings\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed’s Williams says ’flow of data’ will drive future policy decisions\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US regulators tell Congress consumers’ money is safe amid rising cyber risks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Argentina monthly inflation slows to 1.5% in November\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Argentina’s monthly inflation hits lowest since Milei took office\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
