@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-15T10-28-58Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 428.19,
+      "value": 450.859877265,
+      "cost": 495.50994638250006,
+      "gain": -44.65006911750004,
+      "gain_pct": -9.010932967838594,
+      "today_change": -2.66
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 123.62,
+      "value": 109.729859008,
+      "cost": 161.5399809584,
+      "gain": -51.8101219504,
+      "gain_pct": -32.07263096294546,
+      "today_change": -3.07
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.43,
+      "value": 68.63572016399999,
+      "cost": 214.47007443188,
+      "gain": -145.83435426788,
+      "gain_pct": -67.99753049659147,
+      "today_change": -2.01
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.41,
+      "value": 91.82229775600001,
+      "cost": 452.6500120422,
+      "gain": -360.8277142862,
+      "gain_pct": -79.71450451492763,
+      "today_change": 1.54
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.72,
+      "value": 22.834624428,
+      "cost": 69.8849997615,
+      "gain": -47.0503753335,
+      "gain_pct": -67.32542819499342,
+      "today_change": -7.0
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 15.31,
+      "value": 63.888026786,
+      "cost": 61.19646719899999,
+      "gain": 2.6915595870000075,
+      "gain_pct": 4.39822707125811,
+      "today_change": -5.67
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 10.82,
+      "value": 117.00955094800001,
+      "cost": 61.09909999086,
+      "gain": 55.910450957140014,
+      "gain_pct": 91.50781429759822,
+      "today_change": 2.85
+    },
+    "__total__": {
+      "value": 924.7799563549999,
+      "cost": 1516.3505807663398,
+      "gain": -591.57062441134,
+      "gain_pct": -39.01278714269159
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 560.589736273,
+      "current_pct": 60.6,
+      "target_pct": 20,
+      "diff": 40.6,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 183.29264234800002,
+      "current_pct": 19.8,
+      "target_pct": 50,
+      "diff": -30.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 924.7799563549999
+  },
+  "news": "[BBC Business] Millions of drivers face possible payment delays after car finance compensation scheme axed\nAn estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business] Pay growth fails to outstrip price rises for first time in more than three years\nGrowth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business] 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items\nAs shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[BBC Business] UK electric vehicle sales target to be cut by government\nNew petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.\n\n[CNBC] Nvidia shares erase all gains since Jensen Huang returned as CEO\nNvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.\n\n[CNBC] Exxon told senators a proposed oil windfall tax would raise fuel costs\nCNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.\n\n[CNBC] Read the email threatening to end the Lakers' TV deal\nCharter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.\n\n[CNBC] Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways\nDespite the enthusiastic announcements from both sides, details around the deal are scant.\n\n[MarketWatch] JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook\nThe year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.\n\n[MarketWatch] ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\n“My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch] Why Oracle’s earnings beat could bring good news for the AI trade\nOracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online\n\n[MarketWatch] A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against\nThis fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
