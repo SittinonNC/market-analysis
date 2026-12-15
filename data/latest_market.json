@@ -1,136 +1,136 @@
 {
-  "ts": "2026-12-15T11-34-38Z",
+  "ts": "2026-12-15T15-00-02Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3717.7,
-      "change": 0.76,
-      "high": 3733.4,
+      "price": 3714.3,
+      "change": 0.67,
+      "high": 3734.5,
       "low": 3673.3
     },
     "sp500": {
-      "price": 6984.58,
-      "change": -1.15,
-      "high": 7126.6,
-      "low": 6983.69
+      "price": 6985.84,
+      "change": 0.02,
+      "high": 7025.14,
+      "low": 6982.94
     },
     "dxy": {
-      "price": 105.99,
-      "change": 0.07,
-      "high": 106.08,
-      "low": 105.89
+      "price": 105.87,
+      "change": -0.05,
+      "high": 106.11,
+      "low": 105.86
     },
     "vix": {
-      "price": 24.11,
-      "change": -2.03,
+      "price": 23.67,
+      "change": -3.82,
       "high": 24.19,
-      "low": 23.56
+      "low": 22.82
     },
     "btc": {
-      "price": 45410.44,
-      "change": -0.63,
-      "high": 45833.2,
+      "price": 45017.56,
+      "change": -1.49,
+      "high": 45887.01,
       "low": 43655.39
     },
     "eth": {
-      "price": 1385.59,
-      "change": 0.16,
-      "high": 1392.72,
+      "price": 1389.07,
+      "change": 0.41,
+      "high": 1404.36,
       "low": 1353.15
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
-        "price": 332.67,
-        "change": -1.77,
-        "high": 340.46,
-        "low": 331.28
+        "price": 330.51,
+        "change": -0.65,
+        "high": 333.37,
+        "low": 330.36
       },
       "MSFT": {
         "name": "Microsoft",
-        "price": 428.19,
-        "change": -2.66,
-        "high": 443.05,
-        "low": 427.95
+        "price": 432.52,
+        "change": 1.01,
+        "high": 436.3,
+        "low": 431.79
       },
       "NVDA": {
         "name": "Nvidia",
-        "price": 123.62,
-        "change": -3.07,
-        "high": 129.67,
-        "low": 123.54
+        "price": 122.55,
+        "change": -0.87,
+        "high": 123.57,
+        "low": 122.02
       },
       "AMZN": {
         "name": "Amazon",
-        "price": 253.28,
-        "change": 0.35,
-        "high": 256.49,
-        "low": 250.69
+        "price": 255.68,
+        "change": 0.95,
+        "high": 259.52,
+        "low": 255.35
       },
       "META": {
         "name": "Meta",
-        "price": 659.14,
-        "change": -4.03,
-        "high": 692.65,
-        "low": 657.19
+        "price": 666.86,
+        "change": 1.17,
+        "high": 678.41,
+        "low": 666.33
       },
       "GOOGL": {
         "name": "Alphabet",
-        "price": 266.59,
-        "change": -0.84,
-        "high": 275.28,
-        "low": 266.57
+        "price": 267.17,
+        "change": 0.22,
+        "high": 270.32,
+        "low": 267.11
       },
       "TSLA": {
         "name": "Tesla",
-        "price": 362.57,
-        "change": 3.84,
-        "high": 370.58,
-        "low": 349.03
+        "price": 375.44,
+        "change": 3.55,
+        "high": 379.02,
+        "low": 369.6
       }
     },
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
-        "price": 23.43,
-        "change": -2.01,
-        "high": 24.78,
-        "low": 22.78
+        "price": 23.22,
+        "change": -0.9,
+        "high": 23.9,
+        "low": 23.17
       },
       "UNH": {
         "name": "UnitedHealth",
-        "price": 339.82,
-        "change": -0.55,
-        "high": 343.99,
-        "low": 337.31
+        "price": 340.08,
+        "change": 0.08,
+        "high": 342.5,
+        "low": 338.39
       },
       "EOSE": {
         "name": "Eos Energy",
-        "price": 1.17,
-        "change": -10.0,
-        "high": 1.36,
-        "low": 1.16
+        "price": 1.21,
+        "change": 3.42,
+        "high": 1.26,
+        "low": 1.2
       },
       "RKLB": {
         "name": "Rocket Lab",
-        "price": 56.92,
-        "change": 1.93,
-        "high": 59.02,
-        "low": 55.44
+        "price": 58.44,
+        "change": 2.67,
+        "high": 59.2,
+        "low": 56.85
       },
       "OKLO": {
         "name": "Oklo",
-        "price": 18.41,
-        "change": 1.54,
-        "high": 19.24,
-        "low": 18.09
+        "price": 17.92,
+        "change": -2.66,
+        "high": 18.2,
+        "low": 17.4
       },
       "ONDS": {
         "name": "Ondas Holdings",
-        "price": 3.72,
-        "change": -7.0,
-        "high": 4.09,
-        "low": 3.69
+        "price": 3.68,
+        "change": -1.08,
+        "high": 3.8,
+        "low": 3.66
       }
     }
   },
@@ -188,47 +188,47 @@
     "MSFT": {
       "shares": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 428.19,
-      "value": 450.859877265,
+      "current_price": 432.52,
+      "value": 455.41912262,
       "cost": 495.50994638250006,
-      "gain": -44.65006911750004,
-      "gain_pct": -9.010932967838594
+      "gain": -40.090823762500065,
+      "gain_pct": -8.090821194445343
     },
     "NVDA": {
       "shares": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 123.62,
-      "value": 109.729859008,
+      "current_price": 122.55,
+      "value": 108.78008592,
       "cost": 161.5399809584,
-      "gain": -51.8101219504,
-      "gain_pct": -32.07263096294546
+      "gain": -52.7598950384,
+      "gain_pct": -32.660580201496245
     },
     "ASTS": {
       "shares": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 23.43,
-      "value": 68.63572016399999,
+      "current_price": 23.22,
+      "value": 68.02054725599999,
       "cost": 214.47007443188,
-      "gain": -145.83435426788,
-      "gain_pct": -67.99753049659147
+      "gain": -146.44952717588,
+      "gain_pct": -68.28436441019436
     },
     "OKLO": {
       "shares": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 18.41,
-      "value": 91.82229775600001,
+      "current_price": 17.92,
+      "value": 89.37835827200001,
       "cost": 452.6500120422,
-      "gain": -360.8277142862,
-      "gain_pct": -79.71450451492763
+      "gain": -363.2716537702,
+      "gain_pct": -80.25442264570903
     },
     "ONDS": {
       "shares": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 3.72,
-      "value": 22.834624428,
+      "current_price": 3.68,
+      "value": 22.589090832,
       "cost": 69.8849997615,
-      "gain": -47.0503753335,
-      "gain_pct": -67.32542819499342
+      "gain": -47.2959089295,
+      "gain_pct": -67.67676767676768
     },
     "ARQQ": {
       "value": "N/A",
@@ -243,25 +243,25 @@
       "gain_pct": "N/A"
     },
     "__total__": {
-      "value": 743.8823786209999,
+      "value": 744.1872049,
       "cost": 1394.05501357648,
-      "gain": -650.17263495548,
-      "gain_pct": -46.638951018686654
+      "gain": -649.86780867648,
+      "gain_pct": -46.61708486017559
     }
   },
   "allocation": {
     "mag7": {
-      "value": 560.589736273,
-      "current_pct": 75.4,
+      "value": 564.19920854,
+      "current_pct": 75.8,
       "target_pct": 20,
-      "diff": 55.4,
+      "diff": 55.8,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 183.29264234800002,
-      "current_pct": 24.6,
+      "value": 179.98799636,
+      "current_pct": 24.2,
       "target_pct": 50,
-      "diff": -25.4,
+      "diff": -25.8,
       "status": "Underweight"
     },
     "crypto": {
@@ -278,9 +278,9 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 743.8823786209999
+    "__total__": 744.1872049
   },
-  "news": "[BBC Business]\nหัวข้อ: Millions of drivers face possible payment delays after car finance compensation scheme axed\nเนื้อหา: An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business]\nหัวข้อ: Pay growth fails to outstrip price rises for first time in more than three years\nเนื้อหา: Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business]\nหัวข้อ: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items\nเนื้อหา: As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[BBC Business]\nหัวข้อ: UK electric vehicle sales target to be cut by government\nเนื้อหา: New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.\n\n[BBC Business]\nหัวข้อ: Billionaire Warren Buffett leaves millions for longtime employees\nเนื้อหา: The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.\n\n[CNBC]\nหัวข้อ: Nvidia shares erase all gains since Jensen Huang returned as CEO\nเนื้อหา: Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.\n\n[CNBC]\nหัวข้อ: Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant\nเนื้อหา: The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.\n\n[CNBC]\nหัวข้อ: Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system\nเนื้อหา: \n\n[CNBC]\nหัวข้อ: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways\nเนื้อหา: Despite the enthusiastic announcements from both sides, details around the deal are scant.\n\n[CNBC]\nหัวข้อ: Exxon told senators a proposed oil windfall tax would raise fuel costs\nเนื้อหา: CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.\n\n[MarketWatch]\nหัวข้อ: Europe just cleared Tesla’s assisted-driving software — with a few notable catches\nเนื้อหา: Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.\n\n[MarketWatch]\nหัวข้อ: Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part\nเนื้อหา: The final tally of his estate reads much like his investment decisions.\n\n[MarketWatch]\nหัวข้อ: JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook\nเนื้อหา: The year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.\n\n[MarketWatch]\nหัวข้อ: ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\nเนื้อหา: “My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch]\nหัวข้อ: Why Oracle’s earnings beat could bring good news for the AI trade\nเนื้อหา: Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online\n\n[Investing.com Gold]\nหัวข้อ: Dollar holds firm into slew of central bank meetings\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Europe’s market rally faces a 2027 stress test\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Canadian home sales and prices fell in November,  Canadian Real Estate Association says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares retreat as AI doubts linger, dollar firms\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Global investors stay bullish in December despite AI fears, BofA survey shows\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Sainsbury's hit by data breach as spate of cyber incidents continues\nเนื้อหา: Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.\n\n[BBC Business]\nหัวข้อ: Millions of drivers face possible payment delays after car finance compensation scheme axed\nเนื้อหา: An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business]\nหัวข้อ: Pay growth fails to outstrip price rises for first time in more than three years\nเนื้อหา: Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business]\nหัวข้อ: Tesla's self-driving system approved for whole of EU\nเนื้อหา: Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.\n\n[BBC Business]\nหัวข้อ: I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving\nเนื้อหา: As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[CNBC]\nหัวข้อ: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%\nเนื้อหา: Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.\n\n[CNBC]\nหัวข้อ: The economy isn't doing Main Street many favors\nเนื้อหา: Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.\n\n[CNBC]\nหัวข้อ: Santoli: How the stock market lost its mojo instead of getting a normal year-end bid\nเนื้อหา: Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.\n\n[CNBC]\nหัวข้อ: GM promotes product chief Anderson, president Reuss amid Barra succession speculation\nเนื้อหา: General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.\n\n[CNBC]\nหัวข้อ: Principal 401(k) customers can transact again after nearly two weeks of disruptions\nเนื้อหา: Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.\n\n[MarketWatch]\nหัวข้อ: They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.\nเนื้อหา: Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.\n\n[MarketWatch]\nหัวข้อ: AI boom adds to stubborn U.S. inflation, wholesale-price report shows\nเนื้อหา: Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence.\n\n[MarketWatch]\nหัวข้อ: My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.\nเนื้อหา: We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been\n\n[MarketWatch]\nหัวข้อ: Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.\nเนื้อหา: The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: Analysis-Wanted: Developing nation willing to be debt pause clause pioneer\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares retreat, US futures attempt rebound ahead of inflation data\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: New German far-right state premier unveils plans for ’remigration’ office\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US producer prices ease in November amid lower energy prices\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Diana ’revenge dress’ sale caps record year for luxury auctions\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
