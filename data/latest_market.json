@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-16T09-14-38Z",
+  "ts": "2026-12-16T13-01-18Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3681.2,
-      "change": -1.52,
+      "price": 3680.7,
+      "change": -1.54,
       "high": 3727.2,
-      "low": 3680.9
+      "low": 3666.9
     },
     "sp500": {
       "price": NaN,
@@ -17,26 +17,26 @@
     "dxy": {
       "price": 106.29,
       "change": 0.0,
-      "high": 106.29,
+      "high": 106.41,
       "low": 105.8
     },
     "vix": {
-      "price": 24.43,
+      "price": 24.3,
       "change": 0.0,
-      "high": 24.51,
-      "low": 24.36
+      "high": 24.7,
+      "low": 24.12
     },
     "btc": {
-      "price": 44140.51,
-      "change": -0.21,
+      "price": 44103.97,
+      "change": -0.29,
       "high": 45093.35,
-      "low": 43898.04
+      "low": 43568.59
     },
     "eth": {
-      "price": 1379.0,
-      "change": -0.04,
+      "price": 1377.05,
+      "change": -0.18,
       "high": 1409.96,
-      "low": 1375.08
+      "low": 1356.39
     },
     "mag7": {
       "AAPL": {
@@ -279,7 +279,7 @@
     },
     "__total__": NaN
   },
-  "news": "[BBC Business]\nหัวข้อ: Government to propose £150 fee on all households to fund BBC\nเนื้อหา: The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.\n\n[BBC Business]\nหัวข้อ: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal\nเนื้อหา: Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.\n\n[BBC Business]\nหัวข้อ: Tesco plans grocery deliveries by drone\nเนื้อหา: If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.\n\n[BBC Business]\nหัวข้อ: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal\nเนื้อหา: Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.\n\n[BBC Business]\nหัวข้อ: Will the Nvidia scandal help rival chip makers?\nเนื้อหา: With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?\n\n[CNBC]\nหัวข้อ: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say\nเนื้อหา: Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.\n\n[CNBC]\nหัวข้อ: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says\nเนื้อหา: Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.\n\n[CNBC]\nหัวข้อ: ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not\nเนื้อหา: Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.\n\n[CNBC]\nหัวข้อ: Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand\nเนื้อหา: Bond yields were flat Wednesday after yields fell for two straight sessions.\n\n[CNBC]\nหัวข้อ: Japan exports growth in November sharply misses estimates, imports overshoot expectations\nเนื้อหา: Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.\n\n[MarketWatch]\nหัวข้อ: My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?\nเนื้อหา: ‘I left the jewelry box at my father’s house for personal reasons’\n\n[MarketWatch]\nหัวข้อ: ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\nเนื้อหา: “My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch]\nหัวข้อ: Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will\nเนื้อหา: The final tally of his estate reads much like his investment decisions.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’\nเนื้อหา: Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: UK inflation sticks at 3.6% ahead of expected BoE rate hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares slip as defence stocks drag; eyes on ECB rate decision, key data\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Indonesia central bank hikes rates again to defend rupiah\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar advances against yen and Aussie as rate hikes loom\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Treasury curve flattens, but economic message remains unclear\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: UK inflation rate holds steady as cheaper fuel offsets higher food costs\nเนื้อหา: Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.\n\n[BBC Business]\nหัวข้อ: What is happening to UK prices?\nเนื้อหา: UK inflation rose in September, pushed up by higher petrol and diesel prices.\n\n[BBC Business]\nหัวข้อ: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach\nเนื้อหา: The parent company of the High Street retailers said an unauthorised third party accessed its systems.\n\n[BBC Business]\nหัวข้อ: Government to propose £150 fee on all households to fund BBC\nเนื้อหา: The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.\n\n[BBC Business]\nหัวข้อ: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal\nเนื้อหา: Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.\n\n[CNBC]\nหัวข้อ: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns\nเนื้อหา: The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.\n\n[CNBC]\nหัวข้อ: Trump made a fortune in crypto. Now billions in family wealth are evaporating\nเนื้อหา: As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.\n\n[CNBC]\nหัวข้อ: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say\nเนื้อหา: Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.\n\n[CNBC]\nหัวข้อ: The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead\nเนื้อหา: Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.\n\n[CNBC]\nหัวข้อ: The mortgage market is 'frozen,' says MBA economist\nเนื้อหา: Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.\n\n[MarketWatch]\nหัวข้อ: ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\nเนื้อหา: “My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch]\nหัวข้อ: The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.\nเนื้อหา: What Ralph Acampora needs to see before calling a bottom. Plus, Trump Media’s nuclear bet, how your net worth stacks up for your age and a cancer-screening blood test Medicare could soon cover.\n\n[MarketWatch]\nหัวข้อ: Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show\nเนื้อหา: One analyst has recalculated numbers to show just how cozy those relationship are.\n\n[MarketWatch]\nหัวข้อ: Can I ask for more severance pay? I’m scared they’ll just fire me.\nเนื้อหา: “I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: Fed survey shows CFOs expect higher inflation in 2027\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar scales new highs before economic data, Swedish crown slides\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: S&P 500, Nasdaq futures gain as AI trade picks up ahead of economic data\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: EU-Indonesia trade deal clears final hurdle in European Parliament\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dominica heads to polls as Skerrit looks to extend 22-year premiership\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
