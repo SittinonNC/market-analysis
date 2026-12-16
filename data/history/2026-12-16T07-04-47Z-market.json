@@ -1,0 +1,286 @@
+{
+  "ts": "2026-12-16T07-04-47Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3701.3,
+      "change": -0.98,
+      "high": 3727.2,
+      "low": 3691.3
+    },
+    "sp500": {
+      "price": NaN,
+      "change": NaN,
+      "high": NaN,
+      "low": NaN
+    },
+    "dxy": {
+      "price": 106.04,
+      "change": 0.0,
+      "high": 106.06,
+      "low": 105.8
+    },
+    "vix": {
+      "price": 24.61,
+      "change": 0.0,
+      "high": 25.3,
+      "low": 21.97
+    },
+    "btc": {
+      "price": 44169.88,
+      "change": -0.15,
+      "high": 45093.35,
+      "low": 44086.43
+    },
+    "eth": {
+      "price": 1387.29,
+      "change": 0.56,
+      "high": 1409.96,
+      "low": 1375.08
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "META": {
+        "name": "Meta",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "CPI y/y",
+        "country": "GBP",
+        "date": "2026-12-16T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.6%"
+      },
+      {
+        "title": "Core Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.6%"
+      },
+      {
+        "title": "Retail Sales m/m",
+        "country": "USD",
+        "date": "2026-12-16T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.0%",
+        "previous": "0.2%"
+      },
+      {
+        "title": "Employment Change",
+        "country": "AUD",
+        "date": "2026-12-16T19:30:00-05:00",
+        "impact": "High",
+        "forecast": "23.0K",
+        "previous": "-43.5K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "country": "AUD",
+        "date": "2026-12-16T19:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.9%",
+        "previous": "4.9%"
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 495.50994638250006,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 161.5399809584,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 214.47007443188,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 452.6500120422,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 69.8849997615,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": NaN,
+      "cost": 1394.05501357648,
+      "gain": NaN,
+      "gain_pct": NaN
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": NaN,
+      "current_pct": NaN,
+      "target_pct": 20,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "watchlist": {
+      "value": NaN,
+      "current_pct": NaN,
+      "target_pct": 50,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": NaN,
+      "target_pct": 15,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": NaN,
+      "target_pct": 15,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "__total__": NaN
+  },
+  "news": "[BBC Business]\nหัวข้อ: Government to propose £150 fee on all households to fund BBC\nเนื้อหา: The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.\n\n[BBC Business]\nหัวข้อ: The key questions Lutnick could face over Nvidia scandal\nเนื้อหา: Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.\n\n[BBC Business]\nหัวข้อ: Tesco plans grocery deliveries by drone\nเนื้อหา: If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.\n\n[BBC Business]\nหัวข้อ: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal\nเนื้อหา: Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.\n\n[BBC Business]\nหัวข้อ: Will the Nvidia scandal help rival chip makers?\nเนื้อหา: With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?\n\n[CNBC]\nหัวข้อ: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say\nเนื้อหา: Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.\n\n[CNBC]\nหัวข้อ: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war\nเนื้อหา: Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.\n\n[CNBC]\nหัวข้อ: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang\nเนื้อหา: Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.\n\n[CNBC]\nหัวข้อ: Japan exports growth in November sharply misses estimates, imports overshoot expectations\nเนื้อหา: Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.\n\n[CNBC]\nหัวข้อ: Border Patrol agent charged with murder of Alex Pretti in Minneapolis\nเนื้อหา: The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.\n\n[MarketWatch]\nหัวข้อ: My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?\nเนื้อหา: ‘I left the jewelry box at my father’s house for personal reasons’\n\n[MarketWatch]\nหัวข้อ: ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\nเนื้อหา: “My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch]\nหัวข้อ: Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will\nเนื้อหา: The final tally of his estate reads much like his investment decisions.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’\nเนื้อหา: Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: Treasury curve flattens, but economic message remains unclear\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: Santa rally? Don’t think he got the memo\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump administration extends Obamacare enrollment period\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Australia’s Westpac warns of rising stress among home and business borrowers\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
