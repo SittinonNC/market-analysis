@@ -1,0 +1,310 @@
+{
+  "ts": "2026-12-16T22-15-51Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3676.5,
+      "change": -1.65,
+      "high": 3727.2,
+      "low": 3632.7
+    },
+    "sp500": {
+      "price": 6974.08,
+      "change": 1.17,
+      "high": 6993.77,
+      "low": 6885.91
+    },
+    "dxy": {
+      "price": 106.59,
+      "change": 0.82,
+      "high": 106.65,
+      "low": 105.8
+    },
+    "vix": {
+      "price": 23.77,
+      "change": -6.42,
+      "high": 25.36,
+      "low": 23.23
+    },
+    "btc": {
+      "price": 44018.18,
+      "change": -0.49,
+      "high": 45093.35,
+      "low": 42559.08
+    },
+    "eth": {
+      "price": 1351.98,
+      "change": -2.0,
+      "high": 1409.96,
+      "low": 1306.4
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 326.57,
+        "change": -0.34,
+        "high": 328.48,
+        "low": 323.2
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 422.29,
+        "change": 0.0,
+        "high": 426.3,
+        "low": 418.67
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 123.28,
+        "change": 3.41,
+        "high": 124.44,
+        "low": 118.25
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 250.29,
+        "change": -0.23,
+        "high": 251.01,
+        "low": 245.56
+      },
+      "META": {
+        "name": "Meta",
+        "price": 677.91,
+        "change": 3.07,
+        "high": 681.27,
+        "low": 661.55
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 266.0,
+        "change": 1.31,
+        "high": 266.75,
+        "low": 259.0
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 363.56,
+        "change": -0.72,
+        "high": 371.61,
+        "low": 358.95
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 23.02,
+        "change": 0.17,
+        "high": 23.52,
+        "low": 21.74
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 338.88,
+        "change": 0.33,
+        "high": 343.76,
+        "low": 325.3
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.24,
+        "change": 0.81,
+        "high": 1.28,
+        "low": 1.17
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 53.79,
+        "change": -5.66,
+        "high": 56.62,
+        "low": 50.52
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.6,
+        "change": 2.03,
+        "high": 18.85,
+        "low": 17.64
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.73,
+        "change": 2.75,
+        "high": 3.79,
+        "low": 3.48
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "Monetary Policy Summary",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "MPC Official Bank Rate Votes",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "5-0-4",
+        "previous": "9-0-0"
+      },
+      {
+        "title": "Official Bank Rate",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "Main Refinancing Rate",
+        "country": "EUR",
+        "date": "2026-12-17T08:15:00-05:00",
+        "impact": "High",
+        "forecast": "2.90%",
+        "previous": "2.65%"
+      },
+      {
+        "title": "Monetary Policy Statement",
+        "country": "EUR",
+        "date": "2026-12-17T08:15:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ECB Press Conference",
+        "country": "EUR",
+        "date": "2026-12-17T08:45:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "BOJ Policy Rate",
+        "country": "JPY",
+        "date": "2026-12-17T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "<1.50%",
+        "previous": "<1.25%"
+      },
+      {
+        "title": "Monetary Policy Statement",
+        "country": "JPY",
+        "date": "2026-12-17T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 422.29,
+      "value": 444.64751061500004,
+      "cost": 495.50994638250006,
+      "gain": -50.86243576750002,
+      "gain_pct": -10.26466494544141
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 123.28,
+      "value": 109.42806195200001,
+      "cost": 161.5399809584,
+      "gain": -52.1119190064,
+      "gain_pct": -32.2594559546345
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.02,
+      "value": 67.434668296,
+      "cost": 214.47007443188,
+      "gain": -147.03540613588,
+      "gain_pct": -68.55753956600662
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.6,
+      "value": 92.76994776000001,
+      "cost": 452.6500120422,
+      "gain": -359.8800642822,
+      "gain_pct": -79.5051485050328
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.73,
+      "value": 22.896007827000002,
+      "cost": 69.8849997615,
+      "gain": -46.98899193449999,
+      "gain_pct": -67.23759332454983
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 737.1761964500001,
+      "cost": 1394.05501357648,
+      "gain": -656.8788171264798,
+      "gain_pct": -47.120006795229855
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 554.0755725670001,
+      "current_pct": 75.2,
+      "target_pct": 20,
+      "diff": 55.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 183.10062388300003,
+      "current_pct": 24.8,
+      "target_pct": 50,
+      "diff": -25.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 737.1761964500001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing\nเนื้อหา: It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.\n\n[BBC Business]\nหัวข้อ: UK inflation rate holds steady as cheaper fuel offsets higher food costs\nเนื้อหา: Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.\n\n[BBC Business]\nหัวข้อ: What is happening to UK prices?\nเนื้อหา: UK inflation rose in September, pushed up by higher petrol and diesel prices.\n\n[BBC Business]\nหัวข้อ: Google to pay record $1bn over 'pushing' AI tools on children and schools\nเนื้อหา: Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.\n\n[BBC Business]\nหัวข้อ: New BBC licence fee plan for every household set out by culture secretary\nเนื้อหา: BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.\n\n[CNBC]\nหัวข้อ: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\nเนื้อหา: Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.\n\n[CNBC]\nหัวข้อ: Uber snaps record losing streak as robotaxi pressure drags on the stock\nเนื้อหา: A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.\n\n[CNBC]\nหัวข้อ: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement\nเนื้อหา: Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.\n\n[CNBC]\nหัวข้อ: Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low\nเนื้อหา: Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.\n\n[CNBC]\nหัวข้อ: Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year\nเนื้อหา: \"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.\n\n[MarketWatch]\nหัวข้อ: Micron’s earnings report is expected to show major growth — but Wall Street is jittery\nเนื้อหา: Micron investors will be looking past this quarter for signs of durability extending beyond the near term.\n\n[MarketWatch]\nหัวข้อ: For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year\nเนื้อหา: The S&amp;P 500 is down around 5% so far this month\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says\nเนื้อหา: Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: EU leaders appoint De Cos as next ECB head\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: New Zealand economy grows in Q3 but misses forecasts\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US stocks rally, powered by tech shares\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US health spending jumped to $5.7 trillion in 2025\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar scales new highs on hawkish Fed projections, fresh US data\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
