@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-15T10-28-58Z",
+  "ts": "2026-12-16T21-28-58Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 428.19,
-      "value": 450.859877265,
+      "current_price": 422.29,
+      "value": 444.64751061500004,
       "cost": 495.50994638250006,
-      "gain": -44.65006911750004,
-      "gain_pct": -9.010932967838594,
-      "today_change": -2.66
+      "gain": -50.86243576750002,
+      "gain_pct": -10.26466494544141,
+      "today_change": 0.0
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 123.62,
-      "value": 109.729859008,
+      "current_price": 123.28,
+      "value": 109.42806195200001,
       "cost": 161.5399809584,
-      "gain": -51.8101219504,
-      "gain_pct": -32.07263096294546,
-      "today_change": -3.07
+      "gain": -52.1119190064,
+      "gain_pct": -32.2594559546345,
+      "today_change": 3.41
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 23.43,
-      "value": 68.63572016399999,
+      "current_price": 23.02,
+      "value": 67.434668296,
       "cost": 214.47007443188,
-      "gain": -145.83435426788,
-      "gain_pct": -67.99753049659147,
-      "today_change": -2.01
+      "gain": -147.03540613588,
+      "gain_pct": -68.55753956600662,
+      "today_change": 0.17
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 18.41,
-      "value": 91.82229775600001,
+      "current_price": 18.6,
+      "value": 92.76994776000001,
       "cost": 452.6500120422,
-      "gain": -360.8277142862,
-      "gain_pct": -79.71450451492763,
-      "today_change": 1.54
+      "gain": -359.8800642822,
+      "gain_pct": -79.5051485050328,
+      "today_change": 2.03
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 3.72,
-      "value": 22.834624428,
+      "current_price": 3.73,
+      "value": 22.896007827000002,
       "cost": 69.8849997615,
-      "gain": -47.0503753335,
-      "gain_pct": -67.32542819499342,
-      "today_change": -7.0
+      "gain": -46.98899193449999,
+      "gain_pct": -67.23759332454983,
+      "today_change": 2.75
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 15.31,
-      "value": 63.888026786,
+      "current_price": 13.97,
+      "value": 58.296259582,
       "cost": 61.19646719899999,
-      "gain": 2.6915595870000075,
-      "gain_pct": 4.39822707125811,
-      "today_change": -5.67
+      "gain": -2.9002076169999924,
+      "gain_pct": -4.739174906239334,
+      "today_change": -11.3
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 10.82,
-      "value": 117.00955094800001,
+      "current_price": 10.94,
+      "value": 118.307253916,
       "cost": 61.09909999086,
-      "gain": 55.910450957140014,
-      "gain_pct": 91.50781429759822,
-      "today_change": 2.85
+      "gain": 57.208153925139996,
+      "gain_pct": 93.63174569461407,
+      "today_change": 3.7
     },
     "__total__": {
-      "value": 924.7799563549999,
+      "value": 913.7797099480001,
       "cost": 1516.3505807663398,
-      "gain": -591.57062441134,
-      "gain_pct": -39.01278714269159
+      "gain": -602.5708708183397,
+      "gain_pct": -39.7382293027388
     }
   },
   "allocation": {
     "mag7": {
-      "value": 560.589736273,
+      "value": 554.0755725670001,
       "current_pct": 60.6,
       "target_pct": 20,
       "diff": 40.6,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 183.29264234800002,
-      "current_pct": 19.8,
+      "value": 183.10062388300003,
+      "current_pct": 20.0,
       "target_pct": 50,
-      "diff": -30.2,
+      "diff": -30.0,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 924.7799563549999
+    "__total__": 913.7797099480001
   },
-  "news": "[BBC Business] Millions of drivers face possible payment delays after car finance compensation scheme axed\nAn estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.\n\n[BBC Business] Pay growth fails to outstrip price rises for first time in more than three years\nGrowth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.\n\n[BBC Business] 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items\nAs shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.\n\n[BBC Business] UK electric vehicle sales target to be cut by government\nNew petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.\n\n[CNBC] Nvidia shares erase all gains since Jensen Huang returned as CEO\nNvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.\n\n[CNBC] Exxon told senators a proposed oil windfall tax would raise fuel costs\nCNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.\n\n[CNBC] Read the email threatening to end the Lakers' TV deal\nCharter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.\n\n[CNBC] Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways\nDespite the enthusiastic announcements from both sides, details around the deal are scant.\n\n[MarketWatch] JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook\nThe year hasn’t even ended and the first of the big Wall Street investment banks’ S&amp;P 500 target prices for 2027 are starting to buckle already.\n\n[MarketWatch] ‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?\n“My career was in finance, so I am savvier than many about money.”\n\n[MarketWatch] Why Oracle’s earnings beat could bring good news for the AI trade\nOracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online\n\n[MarketWatch] A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against\nThis fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
+  "news": "[BBC Business] UK inflation rate holds steady as cheaper fuel offsets higher food costs\nLower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.\n\n[BBC Business] What is happening to UK prices?\nUK inflation rose in September, pushed up by higher petrol and diesel prices.\n\n[BBC Business] New BBC licence fee plan for every household set out by culture secretary\nBBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.\n\n[BBC Business] Travelodge criticised for ending bookings for rough sleepers\nThe budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".\n\n[CNBC] Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low\nHomebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.\n\n[CNBC] Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year\n\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.\n\n[CNBC] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\nTwo bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.\n\n[CNBC] Charles Schwab's thinkorswim trading platform experiencing outage\nUsers of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.\n\n[MarketWatch] I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\n“I cannot get my head around spending.”\n\n[MarketWatch] These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says\nApple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.\n\n[MarketWatch] ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\n“She makes $40,000 a year, and I make close to $150,000.”\n\n[MarketWatch] ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?\n“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }

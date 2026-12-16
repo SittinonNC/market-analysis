@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-16T21-28-58Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 422.29,
+      "value": 444.64751061500004,
+      "cost": 495.50994638250006,
+      "gain": -50.86243576750002,
+      "gain_pct": -10.26466494544141,
+      "today_change": 0.0
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 123.28,
+      "value": 109.42806195200001,
+      "cost": 161.5399809584,
+      "gain": -52.1119190064,
+      "gain_pct": -32.2594559546345,
+      "today_change": 3.41
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.02,
+      "value": 67.434668296,
+      "cost": 214.47007443188,
+      "gain": -147.03540613588,
+      "gain_pct": -68.55753956600662,
+      "today_change": 0.17
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.6,
+      "value": 92.76994776000001,
+      "cost": 452.6500120422,
+      "gain": -359.8800642822,
+      "gain_pct": -79.5051485050328,
+      "today_change": 2.03
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.73,
+      "value": 22.896007827000002,
+      "cost": 69.8849997615,
+      "gain": -46.98899193449999,
+      "gain_pct": -67.23759332454983,
+      "today_change": 2.75
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 13.97,
+      "value": 58.296259582,
+      "cost": 61.19646719899999,
+      "gain": -2.9002076169999924,
+      "gain_pct": -4.739174906239334,
+      "today_change": -11.3
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 10.94,
+      "value": 118.307253916,
+      "cost": 61.09909999086,
+      "gain": 57.208153925139996,
+      "gain_pct": 93.63174569461407,
+      "today_change": 3.7
+    },
+    "__total__": {
+      "value": 913.7797099480001,
+      "cost": 1516.3505807663398,
+      "gain": -602.5708708183397,
+      "gain_pct": -39.7382293027388
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 554.0755725670001,
+      "current_pct": 60.6,
+      "target_pct": 20,
+      "diff": 40.6,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 183.10062388300003,
+      "current_pct": 20.0,
+      "target_pct": 50,
+      "diff": -30.0,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 913.7797099480001
+  },
+  "news": "[BBC Business] UK inflation rate holds steady as cheaper fuel offsets higher food costs\nLower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.\n\n[BBC Business] What is happening to UK prices?\nUK inflation rose in September, pushed up by higher petrol and diesel prices.\n\n[BBC Business] New BBC licence fee plan for every household set out by culture secretary\nBBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.\n\n[BBC Business] Travelodge criticised for ending bookings for rough sleepers\nThe budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".\n\n[CNBC] Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low\nHomebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.\n\n[CNBC] Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year\n\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.\n\n[CNBC] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\nTwo bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.\n\n[CNBC] Charles Schwab's thinkorswim trading platform experiencing outage\nUsers of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.\n\n[MarketWatch] I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\n“I cannot get my head around spending.”\n\n[MarketWatch] These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says\nApple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.\n\n[MarketWatch] ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\n“She makes $40,000 a year, and I make close to $150,000.”\n\n[MarketWatch] ‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?\n“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
