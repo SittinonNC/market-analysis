@@ -1,0 +1,310 @@
+{
+  "ts": "2026-12-17T07-56-26Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3703.2,
+      "change": 1.77,
+      "high": 3706.1,
+      "low": 3671.0
+    },
+    "sp500": {
+      "price": 6974.08,
+      "change": 1.17,
+      "high": 6993.77,
+      "low": 6885.91
+    },
+    "dxy": {
+      "price": 106.47,
+      "change": -0.14,
+      "high": 106.57,
+      "low": 106.45
+    },
+    "vix": {
+      "price": 23.77,
+      "change": -6.42,
+      "high": 25.36,
+      "low": 23.23
+    },
+    "btc": {
+      "price": 45220.65,
+      "change": 2.8,
+      "high": 45267.24,
+      "low": 43844.64
+    },
+    "eth": {
+      "price": 1407.26,
+      "change": 3.56,
+      "high": 1408.26,
+      "low": 1354.89
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 326.57,
+        "change": -0.34,
+        "high": 328.5,
+        "low": 323.2
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 422.29,
+        "change": 0.0,
+        "high": 426.3,
+        "low": 418.67
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 123.28,
+        "change": 3.41,
+        "high": 124.44,
+        "low": 118.25
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 250.29,
+        "change": -0.23,
+        "high": 251.8,
+        "low": 245.56
+      },
+      "META": {
+        "name": "Meta",
+        "price": 677.91,
+        "change": 3.07,
+        "high": 681.31,
+        "low": 661.55
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 266.0,
+        "change": 1.31,
+        "high": 266.76,
+        "low": 259.0
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 363.56,
+        "change": -0.72,
+        "high": 371.63,
+        "low": 358.93
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 23.02,
+        "change": 0.17,
+        "high": 23.57,
+        "low": 21.74
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 338.88,
+        "change": 0.33,
+        "high": 343.76,
+        "low": 325.25
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.24,
+        "change": 0.81,
+        "high": 1.28,
+        "low": 1.17
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 53.79,
+        "change": -5.66,
+        "high": 56.62,
+        "low": 50.52
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 18.6,
+        "change": 2.03,
+        "high": 18.85,
+        "low": 17.64
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 3.73,
+        "change": 2.75,
+        "high": 3.79,
+        "low": 3.48
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "Monetary Policy Summary",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "MPC Official Bank Rate Votes",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "5-0-4",
+        "previous": "9-0-0"
+      },
+      {
+        "title": "Official Bank Rate",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "Main Refinancing Rate",
+        "country": "EUR",
+        "date": "2026-12-17T08:15:00-05:00",
+        "impact": "High",
+        "forecast": "2.90%",
+        "previous": "2.65%"
+      },
+      {
+        "title": "Monetary Policy Statement",
+        "country": "EUR",
+        "date": "2026-12-17T08:15:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ECB Press Conference",
+        "country": "EUR",
+        "date": "2026-12-17T08:45:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "BOJ Policy Rate",
+        "country": "JPY",
+        "date": "2026-12-17T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "<1.50%",
+        "previous": "<1.25%"
+      },
+      {
+        "title": "Monetary Policy Statement",
+        "country": "JPY",
+        "date": "2026-12-17T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 422.29,
+      "value": 444.64751061500004,
+      "cost": 495.50994638250006,
+      "gain": -50.86243576750002,
+      "gain_pct": -10.26466494544141
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 123.28,
+      "value": 109.42806195200001,
+      "cost": 161.5399809584,
+      "gain": -52.1119190064,
+      "gain_pct": -32.2594559546345
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 23.02,
+      "value": 67.434668296,
+      "cost": 214.47007443188,
+      "gain": -147.03540613588,
+      "gain_pct": -68.55753956600662
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 18.6,
+      "value": 92.76994776000001,
+      "cost": 452.6500120422,
+      "gain": -359.8800642822,
+      "gain_pct": -79.5051485050328
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 3.73,
+      "value": 22.896007827000002,
+      "cost": 69.8849997615,
+      "gain": -46.98899193449999,
+      "gain_pct": -67.23759332454983
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 737.1761964500001,
+      "cost": 1394.05501357648,
+      "gain": -656.8788171264798,
+      "gain_pct": -47.120006795229855
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 554.0755725670001,
+      "current_pct": 75.2,
+      "target_pct": 20,
+      "diff": 55.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 183.10062388300003,
+      "current_pct": 24.8,
+      "target_pct": 50,
+      "diff": -25.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 737.1761964500001
+  },
+  "news": "[BBC Business]\nหัวข้อ: Interest rate vote on knife-edge ahead of decision\nเนื้อหา: Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.\n\n[BBC Business]\nหัวข้อ: My £83 a year pension forecast was a shock - it's never too late to start saving\nเนื้อหา: The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.\n\n[BBC Business]\nหัวข้อ: Burnham to unveil 10-year plan to 'put power back into people's hands'\nเนื้อหา: The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".\n\n[BBC Business]\nหัวข้อ: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\nเนื้อหา: It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.\n\n[BBC Business]\nหัวข้อ: India and EU sign 'mother of all deals' as Trump reshapes global trade\nเนื้อหา: India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.\n\n[CNBC]\nหัวข้อ: Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote\nเนื้อหา: Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.\n\n[CNBC]\nหัวข้อ: Wall Street is growing wary of AI debt. Here’s what it will still finance\nเนื้อหา: With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.\n\n[CNBC]\nหัวข้อ: U.S. and South Korean officials reject claims Washington wanted a piece of Samsung\nเนื้อหา: U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.\n\n[CNBC]\nหัวข้อ: Senate passes bill banning Chinese automakers in U.S. through at least 2042\nเนื้อหา: The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.\n\n[CNBC]\nหัวข้อ: Europe’s major central banks poised to follow the Fed with year-end rate hikes\nเนื้อหา: Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?\nเนื้อหา: “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”\n\n[MarketWatch]\nหัวข้อ: ‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage\nเนื้อหา: Options traders who favor the platform said the outage made it difficult to manage their positions\n\n[MarketWatch]\nหัวข้อ: Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns\nเนื้อหา: An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.\n\n[Investing.com Gold]\nหัวข้อ: ECB to hike interest rates again as investors look ahead to 2027\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asian stocks rally as AI trades roar back, central banks loom\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Explainer-Japan’s yen intervention dilemma: When to act, and will it work?\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: Four central banks, three growth scares, but few nervous doves\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump vetoes Epstein Files bill, setting up showdown with Congress\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
