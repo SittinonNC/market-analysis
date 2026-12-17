@@ -1,55 +1,55 @@
 {
-  "ts": "2026-12-17T19-10-51Z",
+  "ts": "2026-12-17T23-42-30Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3726.7,
-      "change": 2.42,
-      "high": 3739.1,
-      "low": 3671.0
+      "price": 3710.5,
+      "change": 1.97,
+      "high": 3718.0,
+      "low": 3707.0
     },
     "sp500": {
-      "price": 7172.31,
-      "change": 2.84,
-      "high": 7186.72,
+      "price": 7196.6,
+      "change": 3.19,
+      "high": 7198.5,
       "low": 7055.47
     },
     "dxy": {
-      "price": 106.15,
-      "change": -0.44,
+      "price": 106.03,
+      "change": -0.55,
       "high": 106.57,
-      "low": 106.09
+      "low": 106.01
     },
     "vix": {
-      "price": 20.44,
-      "change": -14.01,
+      "price": 20.38,
+      "change": -14.26,
       "high": 22.76,
-      "low": 20.44
+      "low": 20.05
     },
     "btc": {
-      "price": 46182.36,
-      "change": 4.99,
+      "price": 44564.17,
+      "change": 1.31,
       "high": 46411.39,
       "low": 43844.64
     },
     "eth": {
-      "price": 1487.69,
-      "change": 9.48,
+      "price": 1430.27,
+      "change": 5.26,
       "high": 1499.84,
       "low": 1354.89
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
-        "price": 328.57,
-        "change": 0.61,
+        "price": 328.73,
+        "change": 0.66,
         "high": 329.9,
         "low": 324.96
       },
       "MSFT": {
         "name": "Microsoft",
-        "price": 439.85,
-        "change": 4.16,
+        "price": 439.2,
+        "change": 4.0,
         "high": 441.96,
         "low": 431.2
       },
@@ -57,34 +57,34 @@
         "name": "Nvidia",
         "price": 137.77,
         "change": 11.75,
-        "high": 138.4,
+        "high": 138.46,
         "low": 130.39
       },
       "AMZN": {
         "name": "Amazon",
-        "price": 259.3,
-        "change": 3.6,
+        "price": 259.43,
+        "change": 3.65,
         "high": 260.3,
         "low": 253.87
       },
       "META": {
         "name": "Meta",
-        "price": 706.79,
-        "change": 4.26,
+        "price": 703.8,
+        "change": 3.82,
         "high": 712.45,
         "low": 687.5
       },
       "GOOGL": {
         "name": "Alphabet",
-        "price": 279.38,
-        "change": 5.03,
-        "high": 279.99,
+        "price": 279.92,
+        "change": 5.23,
+        "high": 280.85,
         "low": 270.91
       },
       "TSLA": {
         "name": "Tesla",
-        "price": 374.44,
-        "change": 2.99,
+        "price": 376.03,
+        "change": 3.43,
         "high": 381.11,
         "low": 371.08
       }
@@ -92,44 +92,44 @@
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
-        "price": 25.73,
-        "change": 11.77,
+        "price": 25.96,
+        "change": 12.77,
         "high": 26.35,
         "low": 24.25
       },
       "UNH": {
         "name": "UnitedHealth",
-        "price": 345.9,
-        "change": 2.07,
+        "price": 349.16,
+        "change": 3.03,
         "high": 349.3,
         "low": 337.17
       },
       "EOSE": {
         "name": "Eos Energy",
-        "price": 1.3,
-        "change": 4.84,
+        "price": 1.29,
+        "change": 4.03,
         "high": 1.37,
-        "low": 1.29
+        "low": 1.27
       },
       "RKLB": {
         "name": "Rocket Lab",
-        "price": 55.78,
-        "change": 3.7,
+        "price": 56.75,
+        "change": 5.5,
         "high": 57.29,
         "low": 54.99
       },
       "OKLO": {
         "name": "Oklo",
-        "price": 19.9,
-        "change": 6.99,
+        "price": 20.22,
+        "change": 8.71,
         "high": 20.51,
         "low": 19.5
       },
       "ONDS": {
         "name": "Ondas Holdings",
-        "price": 4.09,
-        "change": 9.65,
-        "high": 4.14,
+        "price": 4.22,
+        "change": 13.14,
+        "high": 4.24,
         "low": 3.91
       }
     }
@@ -155,11 +155,11 @@
     "MSFT": {
       "shares": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 439.85,
-      "value": 463.13719847500005,
+      "current_price": 439.2,
+      "value": 462.4527852,
       "cost": 495.50994638250006,
-      "gain": -32.37274790750001,
-      "gain_pct": -6.533218584982843
+      "gain": -33.05716118250007,
+      "gain_pct": -6.67134159946452
     },
     "NVDA": {
       "shares": 0.8876384,
@@ -173,29 +173,29 @@
     "ASTS": {
       "shares": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 25.73,
-      "value": 75.373328204,
+      "current_price": 25.96,
+      "value": 76.047089008,
       "cost": 214.47007443188,
-      "gain": -139.09674622787998,
-      "gain_pct": -64.85601620475023
+      "gain": -138.42298542388,
+      "gain_pct": -64.54186477556611
     },
     "OKLO": {
       "shares": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 19.9,
-      "value": 99.25386884,
+      "current_price": 20.22,
+      "value": 100.849910952,
       "cost": 452.6500120422,
-      "gain": -353.3961432022,
-      "gain_pct": -78.07271264785768
+      "gain": -351.8001010902,
+      "gain_pct": -77.72011305224534
     },
     "ONDS": {
       "shares": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.09,
-      "value": 25.105810191,
+      "current_price": 4.22,
+      "value": 25.903794377999997,
       "cost": 69.8849997615,
-      "gain": -44.779189570499994,
-      "gain_pct": -64.07553798858146
+      "gain": -43.9812053835,
+      "gain_pct": -62.933684672815104
     },
     "ARQQ": {
       "value": "N/A",
@@ -210,25 +210,25 @@
       "gain_pct": "N/A"
     },
     "__total__": {
-      "value": 785.1601480780001,
+      "value": 787.543521906,
       "cost": 1394.05501357648,
-      "gain": -608.8948654984798,
-      "gain_pct": -43.67796532909746
+      "gain": -606.5114916704799,
+      "gain_pct": -43.506998343950634
     }
   },
   "allocation": {
     "mag7": {
-      "value": 585.4271408430001,
-      "current_pct": 74.6,
+      "value": 584.742727568,
+      "current_pct": 74.2,
       "target_pct": 20,
-      "diff": 54.6,
+      "diff": 54.2,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 199.733007235,
-      "current_pct": 25.4,
+      "value": 202.800794338,
+      "current_pct": 25.8,
       "target_pct": 50,
-      "diff": -24.6,
+      "diff": -24.2,
       "status": "Underweight"
     },
     "crypto": {
@@ -245,9 +245,9 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 785.1601480780001
+    "__total__": 787.543521906
   },
-  "news": "[BBC Business]\nหัวข้อ: Interest rates held at 4% in knife-edge vote but February rise possible\nเนื้อหา: The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.\n\n[BBC Business]\nหัวข้อ: Poundland rescued in last-minute deal that will save more than 10,000 jobs\nเนื้อหา: The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.\n\n[BBC Business]\nหัวข้อ: My £83 a year pension forecast was a shock - it's never too late to start saving\nเนื้อหา: The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.\n\n[BBC Business]\nหัวข้อ: TikTok fined €1.9bn and told to stop 'addictive features'\nเนื้อหา: The social media platform said it strongly disagreed with the decision and would be appealing.\n\n[BBC Business]\nหัวข้อ: What's happening to UK interest rates and what does it mean for mortgages?\nเนื้อหา: The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.\n\n[CNBC]\nหัวข้อ: Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge\nเนื้อหา: Trump vetoed a bill that would let Epstein survivors sue over withheld records.\n\n[CNBC]\nหัวข้อ: Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review\nเนื้อหา: Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.\n\n[CNBC]\nหัวข้อ: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat\nเนื้อหา: The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.\n\n[CNBC]\nหัวข้อ: Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch\nเนื้อหา: The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.\n\n[CNBC]\nหัวข้อ: Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant\nเนื้อหา: Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.\n\n[MarketWatch]\nหัวข้อ: We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars\nเนื้อหา: Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants\n\n[MarketWatch]\nหัวข้อ: My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?\nเนื้อหา: “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer\nเนื้อหา: It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.\n\n[MarketWatch]\nหัวข้อ: Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing\nเนื้อหา: Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.\n\n[Investing.com Gold]\nหัวข้อ: Stocks rally with AI-linked shares, euro up after ECB hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fed officials united on inflation fight, but keeping rate view cards close\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: TSX trades higher amid upbeat AI sentiment, rising commodity prices\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Brazil’s Galipolo welcomes fiscal package but warns of structural challenges\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: ECB raises rates and opens door to further hike as inflation rises\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details\nเนื้อหา: The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.\n\n[BBC Business]\nหัวข้อ: Housing, health and welfare: BBC reporters on what PM's plan means for you\nเนื้อหา: Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.\n\n[BBC Business]\nหัวข้อ: Interest rates held at 4% in knife-edge vote but February rise possible\nเนื้อหา: The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.\n\n[BBC Business]\nหัวข้อ: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing\nเนื้อหา: The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"\n\n[BBC Business]\nหัวข้อ: Poundland rescued in last-minute deal that will save more than 10,000 jobs\nเนื้อหา: The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.\n\n[CNBC]\nหัวข้อ: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel\nเนื้อหา: Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.\n\n[CNBC]\nหัวข้อ: Micron beats on earnings as revenue more than quadruples. Stock still drops\nเนื้อหา: Micron is in the midst of a growth surge due to AI demand and price hikes for memory.\n\n[CNBC]\nหัวข้อ: FDA approves Novo's next-generation obesity injection, Glemway\nเนื้อหา: It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.\n\n[CNBC]\nหัวข้อ: NYC Council passes delivery bill that targets Amazon’s package network\nเนื้อหา: Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"\n\n[CNBC]\nหัวข้อ: Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide\nเนื้อหา: Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\nเนื้อหา: “He’s promised to pay me back in full by the end of March.”\n\n[MarketWatch]\nหัวข้อ: Chip stocks just entered a new bull market. Here’s what history says could happen next.\nเนื้อหา: A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.\n\n[MarketWatch]\nหัวข้อ: Move over, Wegovy. Americans will have a new weight-loss shot to choose from.\nเนื้อหา: Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.\n\n[MarketWatch]\nหัวข้อ: For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.\nเนื้อหา: Census data flash a warning sign for an aging America\n\n[Investing.com Gold]\nหัวข้อ: Behind China’s renewed push to turn geopolitical turmoil into yuan gains\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: BoE rate pause, ECB hike open door to possible policy divergence from Fed\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump ’disappointed so far’ with Fed’s Warsh, says rate cuts could help pay down debt\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan to raise rates to 31-year high, signal more hikes\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
