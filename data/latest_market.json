@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-16T22-15-51Z",
+  "ts": "2026-12-17T01-29-05Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3676.5,
-      "change": -1.65,
-      "high": 3727.2,
-      "low": 3632.7
+      "price": 3682.1,
+      "change": -1.5,
+      "high": 3695.8,
+      "low": 3671.0
     },
     "sp500": {
       "price": 6974.08,
@@ -15,10 +15,10 @@
       "low": 6885.91
     },
     "dxy": {
-      "price": 106.59,
-      "change": 0.82,
-      "high": 106.65,
-      "low": 105.8
+      "price": 106.5,
+      "change": 0.74,
+      "high": 106.57,
+      "low": 106.5
     },
     "vix": {
       "price": 23.77,
@@ -27,110 +27,110 @@
       "low": 23.23
     },
     "btc": {
-      "price": 44018.18,
-      "change": -0.49,
-      "high": 45093.35,
-      "low": 42559.08
+      "price": 44652.26,
+      "change": 0.0,
+      "high": 44626.93,
+      "low": 43844.64
     },
     "eth": {
-      "price": 1351.98,
-      "change": -2.0,
-      "high": 1409.96,
-      "low": 1306.4
+      "price": 1380.91,
+      "change": 0.0,
+      "high": 1380.79,
+      "low": 1354.89
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
-        "price": 326.57,
-        "change": -0.34,
-        "high": 328.48,
-        "low": 323.2
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "MSFT": {
         "name": "Microsoft",
-        "price": 422.29,
-        "change": 0.0,
-        "high": 426.3,
-        "low": 418.67
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "NVDA": {
         "name": "Nvidia",
-        "price": 123.28,
-        "change": 3.41,
-        "high": 124.44,
-        "low": 118.25
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "AMZN": {
         "name": "Amazon",
-        "price": 250.29,
-        "change": -0.23,
-        "high": 251.01,
-        "low": 245.56
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "META": {
         "name": "Meta",
-        "price": 677.91,
-        "change": 3.07,
-        "high": 681.27,
-        "low": 661.55
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "GOOGL": {
         "name": "Alphabet",
-        "price": 266.0,
-        "change": 1.31,
-        "high": 266.75,
-        "low": 259.0
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "TSLA": {
         "name": "Tesla",
-        "price": 363.56,
-        "change": -0.72,
-        "high": 371.61,
-        "low": 358.95
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       }
     },
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
-        "price": 23.02,
-        "change": 0.17,
-        "high": 23.52,
-        "low": 21.74
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "UNH": {
         "name": "UnitedHealth",
-        "price": 338.88,
-        "change": 0.33,
-        "high": 343.76,
-        "low": 325.3
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "EOSE": {
         "name": "Eos Energy",
-        "price": 1.24,
-        "change": 0.81,
-        "high": 1.28,
-        "low": 1.17
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "RKLB": {
         "name": "Rocket Lab",
-        "price": 53.79,
-        "change": -5.66,
-        "high": 56.62,
-        "low": 50.52
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "OKLO": {
         "name": "Oklo",
-        "price": 18.6,
-        "change": 2.03,
-        "high": 18.85,
-        "low": 17.64
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       },
       "ONDS": {
         "name": "Ondas Holdings",
-        "price": 3.73,
-        "change": 2.75,
-        "high": 3.79,
-        "low": 3.48
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
       }
     }
   },
@@ -211,47 +211,47 @@
     "MSFT": {
       "shares": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 422.29,
-      "value": 444.64751061500004,
+      "current_price": NaN,
+      "value": NaN,
       "cost": 495.50994638250006,
-      "gain": -50.86243576750002,
-      "gain_pct": -10.26466494544141
+      "gain": NaN,
+      "gain_pct": NaN
     },
     "NVDA": {
       "shares": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 123.28,
-      "value": 109.42806195200001,
+      "current_price": NaN,
+      "value": NaN,
       "cost": 161.5399809584,
-      "gain": -52.1119190064,
-      "gain_pct": -32.2594559546345
+      "gain": NaN,
+      "gain_pct": NaN
     },
     "ASTS": {
       "shares": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 23.02,
-      "value": 67.434668296,
+      "current_price": NaN,
+      "value": NaN,
       "cost": 214.47007443188,
-      "gain": -147.03540613588,
-      "gain_pct": -68.55753956600662
+      "gain": NaN,
+      "gain_pct": NaN
     },
     "OKLO": {
       "shares": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 18.6,
-      "value": 92.76994776000001,
+      "current_price": NaN,
+      "value": NaN,
       "cost": 452.6500120422,
-      "gain": -359.8800642822,
-      "gain_pct": -79.5051485050328
+      "gain": NaN,
+      "gain_pct": NaN
     },
     "ONDS": {
       "shares": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 3.73,
-      "value": 22.896007827000002,
+      "current_price": NaN,
+      "value": NaN,
       "cost": 69.8849997615,
-      "gain": -46.98899193449999,
-      "gain_pct": -67.23759332454983
+      "gain": NaN,
+      "gain_pct": NaN
     },
     "ARQQ": {
       "value": "N/A",
@@ -266,44 +266,44 @@
       "gain_pct": "N/A"
     },
     "__total__": {
-      "value": 737.1761964500001,
+      "value": NaN,
       "cost": 1394.05501357648,
-      "gain": -656.8788171264798,
-      "gain_pct": -47.120006795229855
+      "gain": NaN,
+      "gain_pct": NaN
     }
   },
   "allocation": {
     "mag7": {
-      "value": 554.0755725670001,
-      "current_pct": 75.2,
+      "value": NaN,
+      "current_pct": NaN,
       "target_pct": 20,
-      "diff": 55.2,
-      "status": "Overweight"
+      "diff": NaN,
+      "status": "On Target"
     },
     "watchlist": {
-      "value": 183.10062388300003,
-      "current_pct": 24.8,
+      "value": NaN,
+      "current_pct": NaN,
       "target_pct": 50,
-      "diff": -25.2,
-      "status": "Underweight"
+      "diff": NaN,
+      "status": "On Target"
     },
     "crypto": {
       "value": 0.0,
-      "current_pct": 0.0,
+      "current_pct": NaN,
       "target_pct": 15,
-      "diff": -15.0,
-      "status": "Underweight"
+      "diff": NaN,
+      "status": "On Target"
     },
     "gold": {
       "value": 0.0,
-      "current_pct": 0.0,
+      "current_pct": NaN,
       "target_pct": 15,
-      "diff": -15.0,
-      "status": "Underweight"
+      "diff": NaN,
+      "status": "On Target"
     },
-    "__total__": 737.1761964500001
+    "__total__": NaN
   },
-  "news": "[BBC Business]\nหัวข้อ: Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing\nเนื้อหา: It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.\n\n[BBC Business]\nหัวข้อ: UK inflation rate holds steady as cheaper fuel offsets higher food costs\nเนื้อหา: Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.\n\n[BBC Business]\nหัวข้อ: What is happening to UK prices?\nเนื้อหา: UK inflation rose in September, pushed up by higher petrol and diesel prices.\n\n[BBC Business]\nหัวข้อ: Google to pay record $1bn over 'pushing' AI tools on children and schools\nเนื้อหา: Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.\n\n[BBC Business]\nหัวข้อ: New BBC licence fee plan for every household set out by culture secretary\nเนื้อหา: BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.\n\n[CNBC]\nหัวข้อ: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\nเนื้อหา: Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.\n\n[CNBC]\nหัวข้อ: Uber snaps record losing streak as robotaxi pressure drags on the stock\nเนื้อหา: A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.\n\n[CNBC]\nหัวข้อ: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement\nเนื้อหา: Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.\n\n[CNBC]\nหัวข้อ: Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low\nเนื้อหา: Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.\n\n[CNBC]\nหัวข้อ: Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year\nเนื้อหา: \"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.\n\n[MarketWatch]\nหัวข้อ: Micron’s earnings report is expected to show major growth — but Wall Street is jittery\nเนื้อหา: Micron investors will be looking past this quarter for signs of durability extending beyond the near term.\n\n[MarketWatch]\nหัวข้อ: For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year\nเนื้อหา: The S&amp;P 500 is down around 5% so far this month\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says\nเนื้อหา: Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.\n\n[MarketWatch]\nหัวข้อ: ‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?\nเนื้อหา: “She makes $40,000 a year, and I make close to $150,000.”\n\n[Investing.com Gold]\nหัวข้อ: EU leaders appoint De Cos as next ECB head\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: New Zealand economy grows in Q3 but misses forecasts\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US stocks rally, powered by tech shares\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US health spending jumped to $5.7 trillion in 2025\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar scales new highs on hawkish Fed projections, fresh US data\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Interest rate vote on knife-edge ahead of decision\nเนื้อหา: Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.\n\n[BBC Business]\nหัวข้อ: Burnham to unveil 10-year plan to 'put power back into people's hands'\nเนื้อหา: The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".\n\n[BBC Business]\nหัวข้อ: My £83 a year pension forecast was a shock - it's never too late to start saving\nเนื้อหา: The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.\n\n[BBC Business]\nหัวข้อ: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\nเนื้อหา: It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.\n\n[BBC Business]\nหัวข้อ: Google to pay record $1bn over 'pushing' AI tools on children and schools\nเนื้อหา: Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.\n\n[CNBC]\nหัวข้อ: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry\nเนื้อหา: Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.\n\n[CNBC]\nหัวข้อ: Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan\nเนื้อหา: TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.\n\n[CNBC]\nหัวข้อ: Senate passes bill banning Chinese automakers in U.S. through at least 2042\nเนื้อหา: The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.\n\n[CNBC]\nหัวข้อ: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement\nเนื้อหา: Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.\n\n[CNBC]\nหัวข้อ: Uber snaps record losing streak as robotaxi pressure drags on the stock\nเนื้อหา: A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.\n\n[MarketWatch]\nหัวข้อ: My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.\nเนื้อหา: “My wife loves it and calls it her happy place.”\n\n[MarketWatch]\nหัวข้อ: My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?\nเนื้อหา: “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”\n\n[MarketWatch]\nหัวข้อ: ‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage\nเนื้อหา: Options traders who favor the platform said the outage made it difficult to manage their positions\n\n[MarketWatch]\nหัวข้อ: Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns\nเนื้อหา: An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.\n\n[MarketWatch]\nหัวข้อ: Nvidia’s stock edges higher, but the company’s challenges are mounting\nเนื้อหา: Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.\n\n[Investing.com Gold]\nหัวข้อ: Australia unemployment dips in November, market still seeks rate cuts\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US stocks rally, powered by tech shares\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-China’s welfare crackdown risks squeezing the consumers it needs\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of England set to raise rates even as slowdown signs gather\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US sanctions 17 people, six firms, alleging ties to Bahamas drug ring\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
