@@ -1,0 +1,245 @@
+{
+  "ts": "2026-12-18T23-46-24Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3675.1,
+      "change": -1.59,
+      "high": 3731.8,
+      "low": 3644.3
+    },
+    "sp500": {
+      "price": 7301.33,
+      "change": 1.46,
+      "high": 7317.13,
+      "low": 7181.06
+    },
+    "dxy": {
+      "price": 106.44,
+      "change": 0.37,
+      "high": 106.47,
+      "low": 105.81
+    },
+    "vix": {
+      "price": 17.39,
+      "change": -14.67,
+      "high": 21.19,
+      "low": 17.15
+    },
+    "btc": {
+      "price": 45766.1,
+      "change": 2.22,
+      "high": 46057.03,
+      "low": 43881.87
+    },
+    "eth": {
+      "price": 1516.36,
+      "change": 5.65,
+      "high": 1527.72,
+      "low": 1415.64
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 337.76,
+        "change": 2.75,
+        "high": 338.6,
+        "low": 326.33
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 452.15,
+        "change": 2.95,
+        "high": 453.75,
+        "low": 441.78
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.22,
+        "change": 2.5,
+        "high": 141.71,
+        "low": 134.57
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 264.38,
+        "change": 1.91,
+        "high": 266.7,
+        "low": 258.89
+      },
+      "META": {
+        "name": "Meta",
+        "price": 712.46,
+        "change": 1.23,
+        "high": 716.38,
+        "low": 706.7
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 282.49,
+        "change": 0.92,
+        "high": 283.27,
+        "low": 276.03
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 393.33,
+        "change": 4.6,
+        "high": 393.82,
+        "low": 374.59
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 28.12,
+        "change": 8.32,
+        "high": 28.14,
+        "low": 25.21
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 347.28,
+        "change": -0.54,
+        "high": 353.85,
+        "low": 345.75
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.48,
+        "change": 14.73,
+        "high": 1.48,
+        "low": 1.25
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 59.93,
+        "change": 5.6,
+        "high": 60.18,
+        "low": 55.19
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 21.89,
+        "change": 8.26,
+        "high": 22.06,
+        "low": 19.55
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.68,
+        "change": 10.9,
+        "high": 4.72,
+        "low": 4.21
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 452.15,
+      "value": 476.088403525,
+      "cost": 495.50994638250006,
+      "gain": -19.42154285750007,
+      "gain_pct": -3.9195061570990055
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.22,
+      "value": 125.352294848,
+      "cost": 161.5399809584,
+      "gain": -36.18768611040001,
+      "gain_pct": -22.40169021668952
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 28.12,
+      "value": 82.374581776,
+      "cost": 214.47007443188,
+      "gain": -132.09549265587998,
+      "gain_pct": -61.591573092793496
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.89,
+      "value": 109.17925572400001,
+      "cost": 452.6500120422,
+      "gain": -343.47075631819996,
+      "gain_pct": -75.87998391264344
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.68,
+      "value": 28.727430732,
+      "cost": 69.8849997615,
+      "gain": -41.157569029499996,
+      "gain_pct": -58.89328063241106
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 821.721966605,
+      "cost": 1394.05501357648,
+      "gain": -572.3330469714799,
+      "gain_pct": -41.05526979908392
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 601.440698373,
+      "current_pct": 73.2,
+      "target_pct": 20,
+      "diff": 53.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 220.281268232,
+      "current_pct": 26.8,
+      "target_pct": 50,
+      "diff": -23.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 821.721966605
+  },
+  "news": "[BBC Business]\nหัวข้อ: Cartel of building firms overcharged for schools and hospitals, regulator says\nเนื้อหา: An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\n\n[BBC Business]\nหัวข้อ: Huge demand for Grand Theft Auto VI drives up shop sales\nเนื้อหา: Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.\n\n[BBC Business]\nหัวข้อ: Why some cyclists run red lights - and what could stop them\nเนื้อหา: What the evidence tell us about how best to tackle it - including a potential role for behavioural science.\n\n[BBC Business]\nหัวข้อ: We have never seen this many cyber-attacks. This is why they're happening\nเนื้อหา: There has been an explosion in hacking in the last two months, hitting services and big brands alike.\n\n[BBC Business]\nหัวข้อ: Japan lifts interest rate again, ending the year with most hikes since 1989\nเนื้อหา: The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.\n\n[CNBC]\nหัวข้อ: Anthropic soars 12% to close above $2 trillion market cap for the first time\nเนื้อหา: Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.\n\n[CNBC]\nหัวข้อ: An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry\nเนื้อหา: \n\n[CNBC]\nหัวข้อ: U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid\nเนื้อหา: Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.\n\n[CNBC]\nหัวข้อ: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing\nเนื้อหา: Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.\n\n[CNBC]\nหัวข้อ: Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing\nเนื้อหา: The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: “I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”\n\n[MarketWatch]\nหัวข้อ: Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion\nเนื้อหา: Just seven other U.S. companies have ever cleared that market-cap threshold.\n\n[MarketWatch]\nหัวข้อ: Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA\nเนื้อหา: “Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.\n\n[MarketWatch]\nหัวข้อ: How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards\nเนื้อหา: Nvidia’s stock performance ranks second-to-last in a major chip index for the year.\n\n[MarketWatch]\nหัวข้อ: Marijuana stocks slide after judge recommends against rescheduling for recreational weed\nเนื้อหา: One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.\n\n[Investing.com Gold]\nหัวข้อ: Inflation data headlines holiday-shortened week as investors hope for Santa rally\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump says he wants Fed’s Cook out, as Hassett prepares report\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Justice Department watchdog to probe whether it can police its lawyers\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks jump more than 1%; yen briefly strengthens after BOJ hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bolivia passes investment law aimed at attracting private capital\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
