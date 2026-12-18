@@ -1,0 +1,254 @@
+{
+  "ts": "2026-12-18T07-34-04Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3687.5,
+      "change": -1.26,
+      "high": 3731.8,
+      "low": 3686.5
+    },
+    "sp500": {
+      "price": 7196.6,
+      "change": 3.19,
+      "high": 7198.5,
+      "low": 7055.47
+    },
+    "dxy": {
+      "price": 106.02,
+      "change": -0.03,
+      "high": 106.05,
+      "low": 105.81
+    },
+    "vix": {
+      "price": 20.38,
+      "change": -14.26,
+      "high": 22.76,
+      "low": 20.05
+    },
+    "btc": {
+      "price": 44804.03,
+      "change": 0.07,
+      "high": 45415.12,
+      "low": 44324.97
+    },
+    "eth": {
+      "price": 1429.03,
+      "change": -0.43,
+      "high": 1454.8,
+      "low": 1415.64
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 328.73,
+        "change": 0.66,
+        "high": 329.9,
+        "low": 324.96
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 439.2,
+        "change": 4.0,
+        "high": 441.96,
+        "low": 430.91
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 137.77,
+        "change": 11.75,
+        "high": 138.46,
+        "low": 130.35
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 259.43,
+        "change": 3.65,
+        "high": 260.3,
+        "low": 253.87
+      },
+      "META": {
+        "name": "Meta",
+        "price": 703.8,
+        "change": 3.82,
+        "high": 712.45,
+        "low": 687.5
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 279.92,
+        "change": 5.23,
+        "high": 280.85,
+        "low": 270.91
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 376.03,
+        "change": 3.43,
+        "high": 381.13,
+        "low": 371.08
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 25.96,
+        "change": 12.77,
+        "high": 26.35,
+        "low": 24.25
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 349.16,
+        "change": 3.03,
+        "high": 349.33,
+        "low": 337.17
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.29,
+        "change": 4.03,
+        "high": 1.37,
+        "low": 1.27
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 56.75,
+        "change": 5.5,
+        "high": 57.29,
+        "low": 54.98
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 20.22,
+        "change": 8.71,
+        "high": 20.51,
+        "low": 19.5
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.22,
+        "change": 13.14,
+        "high": 4.24,
+        "low": 3.91
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "BOJ Press Conference",
+        "country": "JPY",
+        "date": "2026-12-18T01:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 439.2,
+      "value": 462.4527852,
+      "cost": 495.50994638250006,
+      "gain": -33.05716118250007,
+      "gain_pct": -6.67134159946452
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 137.77,
+      "value": 122.28994236800001,
+      "cost": 161.5399809584,
+      "gain": -39.250038590399996,
+      "gain_pct": -24.297414397063548
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 25.96,
+      "value": 76.047089008,
+      "cost": 214.47007443188,
+      "gain": -138.42298542388,
+      "gain_pct": -64.54186477556611
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.22,
+      "value": 100.849910952,
+      "cost": 452.6500120422,
+      "gain": -351.8001010902,
+      "gain_pct": -77.72011305224534
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.22,
+      "value": 25.903794377999997,
+      "cost": 69.8849997615,
+      "gain": -43.9812053835,
+      "gain_pct": -62.933684672815104
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 787.543521906,
+      "cost": 1394.05501357648,
+      "gain": -606.5114916704799,
+      "gain_pct": -43.506998343950634
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 584.742727568,
+      "current_pct": 74.2,
+      "target_pct": 20,
+      "diff": 54.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 202.800794338,
+      "current_pct": 25.8,
+      "target_pct": 50,
+      "diff": -24.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 787.543521906
+  },
+  "news": "[BBC Business]\nหัวข้อ: Why some cyclists run red lights - and what could stop them\nเนื้อหา: What the evidence tell us about how best to tackle it - including a potential role for behavioural science.\n\n[BBC Business]\nหัวข้อ: 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking\nเนื้อหา: There has been an explosion in hacking in the last two months, hitting services and big brands alike.\n\n[BBC Business]\nหัวข้อ: Crypto thefts soar past $9bn to new high, researchers say\nเนื้อหา: A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.\n\n[BBC Business]\nหัวข้อ: Housing, health and welfare: BBC reporters on what PM's plan means for you\nเนื้อหา: Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.\n\n[BBC Business]\nหัวข้อ: Interest rates held at 4% in knife-edge vote but February rise possible\nเนื้อหา: The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.\n\n[CNBC]\nหัวข้อ: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel\nเนื้อหา: Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.\n\n[CNBC]\nหัวข้อ: Why South Korea’s central bank is staring at a potential strike for the first time in 76 years\nเนื้อหา: The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.\n\n[CNBC]\nหัวข้อ: Micron beats on earnings as revenue more than quadruples. Stock still drops\nเนื้อหา: Micron is in the midst of a growth surge due to AI demand and price hikes for memory.\n\n[CNBC]\nหัวข้อ: CD sales are surging — here's why Gen Z are driving a physical music revival\nเนื้อหา: \"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.\n\n[CNBC]\nหัวข้อ: Japan raises rates to fresh 31-year high as core inflation surges to highest in a year\nเนื้อหา: Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.\n\n[MarketWatch]\nหัวข้อ: Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest\nเนื้อหา: Revenue drops again, with particular weakness in Greater China.\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure\nเนื้อหา: Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.\n\n[MarketWatch]\nหัวข้อ: My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?\nเนื้อหา: “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”\n\n[MarketWatch]\nหัวข้อ: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\nเนื้อหา: “He’s promised to pay me back in full by the end of March.”\n\n[Investing.com Gold]\nหัวข้อ: French economic recovery on hold as central bank downgrades outlook\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asian stocks rise but AI worries linger, yen firms after BOJ hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan Governor Ueda’s comments at news conference\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan raises rates to 31-year high, signals more hikes\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}

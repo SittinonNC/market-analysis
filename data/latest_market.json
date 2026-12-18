@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-17T23-42-30Z",
+  "ts": "2026-12-18T07-34-04Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3710.5,
-      "change": 1.97,
-      "high": 3718.0,
-      "low": 3707.0
+      "price": 3687.5,
+      "change": -1.26,
+      "high": 3731.8,
+      "low": 3686.5
     },
     "sp500": {
       "price": 7196.6,
@@ -15,10 +15,10 @@
       "low": 7055.47
     },
     "dxy": {
-      "price": 106.03,
-      "change": -0.55,
-      "high": 106.57,
-      "low": 106.01
+      "price": 106.02,
+      "change": -0.03,
+      "high": 106.05,
+      "low": 105.81
     },
     "vix": {
       "price": 20.38,
@@ -27,16 +27,16 @@
       "low": 20.05
     },
     "btc": {
-      "price": 44564.17,
-      "change": 1.31,
-      "high": 46411.39,
-      "low": 43844.64
+      "price": 44804.03,
+      "change": 0.07,
+      "high": 45415.12,
+      "low": 44324.97
     },
     "eth": {
-      "price": 1430.27,
-      "change": 5.26,
-      "high": 1499.84,
-      "low": 1354.89
+      "price": 1429.03,
+      "change": -0.43,
+      "high": 1454.8,
+      "low": 1415.64
     },
     "mag7": {
       "AAPL": {
@@ -51,14 +51,14 @@
         "price": 439.2,
         "change": 4.0,
         "high": 441.96,
-        "low": 431.2
+        "low": 430.91
       },
       "NVDA": {
         "name": "Nvidia",
         "price": 137.77,
         "change": 11.75,
         "high": 138.46,
-        "low": 130.39
+        "low": 130.35
       },
       "AMZN": {
         "name": "Amazon",
@@ -85,7 +85,7 @@
         "name": "Tesla",
         "price": 376.03,
         "change": 3.43,
-        "high": 381.11,
+        "high": 381.13,
         "low": 371.08
       }
     },
@@ -101,7 +101,7 @@
         "name": "UnitedHealth",
         "price": 349.16,
         "change": 3.03,
-        "high": 349.3,
+        "high": 349.33,
         "low": 337.17
       },
       "EOSE": {
@@ -116,7 +116,7 @@
         "price": 56.75,
         "change": 5.5,
         "high": 57.29,
-        "low": 54.99
+        "low": 54.98
       },
       "OKLO": {
         "name": "Oklo",
@@ -247,7 +247,7 @@
     },
     "__total__": 787.543521906
   },
-  "news": "[BBC Business]\nหัวข้อ: House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details\nเนื้อหา: The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.\n\n[BBC Business]\nหัวข้อ: Housing, health and welfare: BBC reporters on what PM's plan means for you\nเนื้อหา: Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.\n\n[BBC Business]\nหัวข้อ: Interest rates held at 4% in knife-edge vote but February rise possible\nเนื้อหา: The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.\n\n[BBC Business]\nหัวข้อ: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing\nเนื้อหา: The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"\n\n[BBC Business]\nหัวข้อ: Poundland rescued in last-minute deal that will save more than 10,000 jobs\nเนื้อหา: The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.\n\n[CNBC]\nหัวข้อ: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel\nเนื้อหา: Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.\n\n[CNBC]\nหัวข้อ: Micron beats on earnings as revenue more than quadruples. Stock still drops\nเนื้อหา: Micron is in the midst of a growth surge due to AI demand and price hikes for memory.\n\n[CNBC]\nหัวข้อ: FDA approves Novo's next-generation obesity injection, Glemway\nเนื้อหา: It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.\n\n[CNBC]\nหัวข้อ: NYC Council passes delivery bill that targets Amazon’s package network\nเนื้อหา: Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"\n\n[CNBC]\nหัวข้อ: Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide\nเนื้อหา: Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\nเนื้อหา: “He’s promised to pay me back in full by the end of March.”\n\n[MarketWatch]\nหัวข้อ: Chip stocks just entered a new bull market. Here’s what history says could happen next.\nเนื้อหา: A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.\n\n[MarketWatch]\nหัวข้อ: Move over, Wegovy. Americans will have a new weight-loss shot to choose from.\nเนื้อหา: Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.\n\n[MarketWatch]\nหัวข้อ: For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.\nเนื้อหา: Census data flash a warning sign for an aging America\n\n[Investing.com Gold]\nหัวข้อ: Behind China’s renewed push to turn geopolitical turmoil into yuan gains\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: BoE rate pause, ECB hike open door to possible policy divergence from Fed\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump ’disappointed so far’ with Fed’s Warsh, says rate cuts could help pay down debt\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan to raise rates to 31-year high, signal more hikes\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Why some cyclists run red lights - and what could stop them\nเนื้อหา: What the evidence tell us about how best to tackle it - including a potential role for behavioural science.\n\n[BBC Business]\nหัวข้อ: 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking\nเนื้อหา: There has been an explosion in hacking in the last two months, hitting services and big brands alike.\n\n[BBC Business]\nหัวข้อ: Crypto thefts soar past $9bn to new high, researchers say\nเนื้อหา: A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.\n\n[BBC Business]\nหัวข้อ: Housing, health and welfare: BBC reporters on what PM's plan means for you\nเนื้อหา: Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.\n\n[BBC Business]\nหัวข้อ: Interest rates held at 4% in knife-edge vote but February rise possible\nเนื้อหา: The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.\n\n[CNBC]\nหัวข้อ: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel\nเนื้อหา: Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.\n\n[CNBC]\nหัวข้อ: Why South Korea’s central bank is staring at a potential strike for the first time in 76 years\nเนื้อหา: The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.\n\n[CNBC]\nหัวข้อ: Micron beats on earnings as revenue more than quadruples. Stock still drops\nเนื้อหา: Micron is in the midst of a growth surge due to AI demand and price hikes for memory.\n\n[CNBC]\nหัวข้อ: CD sales are surging — here's why Gen Z are driving a physical music revival\nเนื้อหา: \"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.\n\n[CNBC]\nหัวข้อ: Japan raises rates to fresh 31-year high as core inflation surges to highest in a year\nเนื้อหา: Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.\n\n[MarketWatch]\nหัวข้อ: Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest\nเนื้อหา: Revenue drops again, with particular weakness in Greater China.\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure\nเนื้อหา: Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.\n\n[MarketWatch]\nหัวข้อ: My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?\nเนื้อหา: “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”\n\n[MarketWatch]\nหัวข้อ: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\nเนื้อหา: “He’s promised to pay me back in full by the end of March.”\n\n[Investing.com Gold]\nหัวข้อ: French economic recovery on hold as central bank downgrades outlook\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asian stocks rise but AI worries linger, yen firms after BOJ hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan Governor Ueda’s comments at news conference\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan raises rates to 31-year high, signals more hikes\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
