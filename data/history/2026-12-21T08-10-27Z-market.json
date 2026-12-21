@@ -1,0 +1,262 @@
+{
+  "ts": "2026-12-21T08-10-27Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3667.8,
+      "change": 0.0,
+      "high": 3707.4,
+      "low": 3661.6
+    },
+    "sp500": {
+      "price": 7301.33,
+      "change": 1.46,
+      "high": 7317.13,
+      "low": 7181.06
+    },
+    "dxy": {
+      "price": 106.39,
+      "change": 0.0,
+      "high": 106.42,
+      "low": 106.23
+    },
+    "vix": {
+      "price": 17.39,
+      "change": 0.0,
+      "high": 21.19,
+      "low": 17.15
+    },
+    "btc": {
+      "price": 45857.36,
+      "change": -1.18,
+      "high": 46405.54,
+      "low": 45454.92
+    },
+    "eth": {
+      "price": 1518.4,
+      "change": -1.41,
+      "high": 1540.7,
+      "low": 1497.24
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 337.76,
+        "change": 2.75,
+        "high": 338.8,
+        "low": 326.33
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 452.15,
+        "change": 2.95,
+        "high": 453.76,
+        "low": 441.78
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.22,
+        "change": 2.5,
+        "high": 141.72,
+        "low": 134.57
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 264.38,
+        "change": 1.91,
+        "high": 266.71,
+        "low": 258.89
+      },
+      "META": {
+        "name": "Meta",
+        "price": 712.46,
+        "change": 1.23,
+        "high": 716.38,
+        "low": 706.7
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 282.49,
+        "change": 0.92,
+        "high": 283.27,
+        "low": 276.03
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 393.33,
+        "change": 4.6,
+        "high": 393.82,
+        "low": 374.59
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 28.12,
+        "change": 8.32,
+        "high": 28.14,
+        "low": 25.2
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 347.28,
+        "change": -0.54,
+        "high": 353.85,
+        "low": 345.75
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.48,
+        "change": 14.73,
+        "high": 1.48,
+        "low": 1.25
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 59.93,
+        "change": 5.6,
+        "high": 60.18,
+        "low": 55.19
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 21.89,
+        "change": 8.26,
+        "high": 22.06,
+        "low": 19.55
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.68,
+        "change": 10.9,
+        "high": 4.72,
+        "low": 4.21
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 452.15,
+      "value": 476.088403525,
+      "cost": 495.50994638250006,
+      "gain": -19.42154285750007,
+      "gain_pct": -3.9195061570990055
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.22,
+      "value": 125.352294848,
+      "cost": 161.5399809584,
+      "gain": -36.18768611040001,
+      "gain_pct": -22.40169021668952
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 28.12,
+      "value": 82.374581776,
+      "cost": 214.47007443188,
+      "gain": -132.09549265587998,
+      "gain_pct": -61.591573092793496
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.89,
+      "value": 109.17925572400001,
+      "cost": 452.6500120422,
+      "gain": -343.47075631819996,
+      "gain_pct": -75.87998391264344
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.68,
+      "value": 28.727430732,
+      "cost": 69.8849997615,
+      "gain": -41.157569029499996,
+      "gain_pct": -58.89328063241106
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 821.721966605,
+      "cost": 1394.05501357648,
+      "gain": -572.3330469714799,
+      "gain_pct": -41.05526979908392
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 601.440698373,
+      "current_pct": 73.2,
+      "target_pct": 20,
+      "diff": 53.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 220.281268232,
+      "current_pct": 26.8,
+      "target_pct": 50,
+      "diff": -23.2,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 821.721966605
+  },
+  "news": "[BBC Business]\nหัวข้อ: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents\nเนื้อหา: From keeping labels intact to avoiding online scammers, experts share their tips.\n\n[BBC Business]\nหัวข้อ: 'Dunesday' helps smash US box office record with $465m weekend\nเนื้อหา: Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.\n\n[BBC Business]\nหัวข้อ: I asked an AI bot to make my phone calls. Here's what happened\nเนื้อหา: AI bots are making phone calls on behalf of humans in their millions - but there's a warning.\n\n[BBC Business]\nหัวข้อ: Iran bans sale of GTA 6 over violence and nudity\nเนื้อหา: The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.\n\n[BBC Business]\nหัวข้อ: Cartel of building firms overcharged for schools and hospitals, regulator says\nเนื้อหา: An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\n\n[CNBC]\nหัวข้อ: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding\nเนื้อหา: OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.\n\n[CNBC]\nหัวข้อ: War, upsets and upheaval: Defining geopolitical moments of 2026\nเนื้อหา: From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.\n\n[CNBC]\nหัวข้อ: Investors are betting on a bond bounce in 2027. Here's why\nเนื้อหา: Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.\n\n[CNBC]\nหัวข้อ: Treasury yields hold steady as holiday-shortened week begins\nเนื้อหา: U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.\n\n[CNBC]\nหัวข้อ: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue\nเนื้อหา: Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch]\nหัวข้อ: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\nเนื้อหา: “My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”\n\n[MarketWatch]\nหัวข้อ: OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?\nเนื้อหา: OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.\n\n[MarketWatch]\nหัวข้อ: How Micron morphed into one of America’s biggest moneymakers — in three charts\nเนื้อหา: Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.\n\n[MarketWatch]\nหัวข้อ: Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?\nเนื้อหา: All investors want for Christmas is to break even in December.\n\n[Investing.com Gold]\nหัวข้อ: BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar steadies as traders prepare to stand down for holidays\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: Nvidia aims for sleeper hit of the holidays\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Another record wave of borrowing could shake global markets in 2027\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Shares climb in Asia, traders wary on Nvidia, inflation\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}

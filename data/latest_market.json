@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-18T23-46-24Z",
+  "ts": "2026-12-21T08-10-27Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3675.1,
-      "change": -1.59,
-      "high": 3731.8,
-      "low": 3644.3
+      "price": 3667.8,
+      "change": 0.0,
+      "high": 3707.4,
+      "low": 3661.6
     },
     "sp500": {
       "price": 7301.33,
@@ -15,56 +15,56 @@
       "low": 7181.06
     },
     "dxy": {
-      "price": 106.44,
-      "change": 0.37,
-      "high": 106.47,
-      "low": 105.81
+      "price": 106.39,
+      "change": 0.0,
+      "high": 106.42,
+      "low": 106.23
     },
     "vix": {
       "price": 17.39,
-      "change": -14.67,
+      "change": 0.0,
       "high": 21.19,
       "low": 17.15
     },
     "btc": {
-      "price": 45766.1,
-      "change": 2.22,
-      "high": 46057.03,
-      "low": 43881.87
+      "price": 45857.36,
+      "change": -1.18,
+      "high": 46405.54,
+      "low": 45454.92
     },
     "eth": {
-      "price": 1516.36,
-      "change": 5.65,
-      "high": 1527.72,
-      "low": 1415.64
+      "price": 1518.4,
+      "change": -1.41,
+      "high": 1540.7,
+      "low": 1497.24
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
         "price": 337.76,
         "change": 2.75,
-        "high": 338.6,
+        "high": 338.8,
         "low": 326.33
       },
       "MSFT": {
         "name": "Microsoft",
         "price": 452.15,
         "change": 2.95,
-        "high": 453.75,
+        "high": 453.76,
         "low": 441.78
       },
       "NVDA": {
         "name": "Nvidia",
         "price": 141.22,
         "change": 2.5,
-        "high": 141.71,
+        "high": 141.72,
         "low": 134.57
       },
       "AMZN": {
         "name": "Amazon",
         "price": 264.38,
         "change": 1.91,
-        "high": 266.7,
+        "high": 266.71,
         "low": 258.89
       },
       "META": {
@@ -95,7 +95,7 @@
         "price": 28.12,
         "change": 8.32,
         "high": 28.14,
-        "low": 25.21
+        "low": 25.2
       },
       "UNH": {
         "name": "UnitedHealth",
@@ -140,7 +140,24 @@
   },
   "calendar": {
     "today": [],
-    "upcoming": []
+    "upcoming": [
+      {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      }
+    ]
   },
   "pnl": {
     "MSFT": {
@@ -238,7 +255,7 @@
     },
     "__total__": 821.721966605
   },
-  "news": "[BBC Business]\nหัวข้อ: Cartel of building firms overcharged for schools and hospitals, regulator says\nเนื้อหา: An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\n\n[BBC Business]\nหัวข้อ: Huge demand for Grand Theft Auto VI drives up shop sales\nเนื้อหา: Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.\n\n[BBC Business]\nหัวข้อ: Why some cyclists run red lights - and what could stop them\nเนื้อหา: What the evidence tell us about how best to tackle it - including a potential role for behavioural science.\n\n[BBC Business]\nหัวข้อ: We have never seen this many cyber-attacks. This is why they're happening\nเนื้อหา: There has been an explosion in hacking in the last two months, hitting services and big brands alike.\n\n[BBC Business]\nหัวข้อ: Japan lifts interest rate again, ending the year with most hikes since 1989\nเนื้อหา: The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.\n\n[CNBC]\nหัวข้อ: Anthropic soars 12% to close above $2 trillion market cap for the first time\nเนื้อหา: Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.\n\n[CNBC]\nหัวข้อ: An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry\nเนื้อหา: \n\n[CNBC]\nหัวข้อ: U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid\nเนื้อหา: Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.\n\n[CNBC]\nหัวข้อ: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing\nเนื้อหา: Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.\n\n[CNBC]\nหัวข้อ: Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing\nเนื้อหา: The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: “I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”\n\n[MarketWatch]\nหัวข้อ: Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion\nเนื้อหา: Just seven other U.S. companies have ever cleared that market-cap threshold.\n\n[MarketWatch]\nหัวข้อ: Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA\nเนื้อหา: “Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.\n\n[MarketWatch]\nหัวข้อ: How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards\nเนื้อหา: Nvidia’s stock performance ranks second-to-last in a major chip index for the year.\n\n[MarketWatch]\nหัวข้อ: Marijuana stocks slide after judge recommends against rescheduling for recreational weed\nเนื้อหา: One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.\n\n[Investing.com Gold]\nหัวข้อ: Inflation data headlines holiday-shortened week as investors hope for Santa rally\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump says he wants Fed’s Cook out, as Hassett prepares report\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US Justice Department watchdog to probe whether it can police its lawyers\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks jump more than 1%; yen briefly strengthens after BOJ hike\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bolivia passes investment law aimed at attracting private capital\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents\nเนื้อหา: From keeping labels intact to avoiding online scammers, experts share their tips.\n\n[BBC Business]\nหัวข้อ: 'Dunesday' helps smash US box office record with $465m weekend\nเนื้อหา: Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.\n\n[BBC Business]\nหัวข้อ: I asked an AI bot to make my phone calls. Here's what happened\nเนื้อหา: AI bots are making phone calls on behalf of humans in their millions - but there's a warning.\n\n[BBC Business]\nหัวข้อ: Iran bans sale of GTA 6 over violence and nudity\nเนื้อหา: The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.\n\n[BBC Business]\nหัวข้อ: Cartel of building firms overcharged for schools and hospitals, regulator says\nเนื้อหา: An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\n\n[CNBC]\nหัวข้อ: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding\nเนื้อหา: OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.\n\n[CNBC]\nหัวข้อ: War, upsets and upheaval: Defining geopolitical moments of 2026\nเนื้อหา: From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.\n\n[CNBC]\nหัวข้อ: Investors are betting on a bond bounce in 2027. Here's why\nเนื้อหา: Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.\n\n[CNBC]\nหัวข้อ: Treasury yields hold steady as holiday-shortened week begins\nเนื้อหา: U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.\n\n[CNBC]\nหัวข้อ: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue\nเนื้อหา: Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch]\nหัวข้อ: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\nเนื้อหา: “My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”\n\n[MarketWatch]\nหัวข้อ: OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?\nเนื้อหา: OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.\n\n[MarketWatch]\nหัวข้อ: How Micron morphed into one of America’s biggest moneymakers — in three charts\nเนื้อหา: Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.\n\n[MarketWatch]\nหัวข้อ: Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?\nเนื้อหา: All investors want for Christmas is to break even in December.\n\n[Investing.com Gold]\nหัวข้อ: BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar steadies as traders prepare to stand down for holidays\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: Nvidia aims for sleeper hit of the holidays\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Another record wave of borrowing could shake global markets in 2027\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Shares climb in Asia, traders wary on Nvidia, inflation\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
