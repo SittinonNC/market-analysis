@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-18T17-57-35Z",
+  "ts": "2026-12-21T21-24-31Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 448.16,
-      "value": 471.88715896,
+      "current_price": 458.76,
+      "value": 483.04836006,
       "cost": 495.50994638250006,
-      "gain": -23.62278742250004,
-      "gain_pct": -4.767368969071077,
-      "today_change": 2.04
+      "gain": -12.461586322500068,
+      "gain_pct": -2.5149013482931317,
+      "today_change": 1.46
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 138.82,
-      "value": 123.221962688,
+      "current_price": 141.44,
+      "value": 125.547575296,
       "cost": 161.5399809584,
-      "gain": -38.3180182704,
-      "gain_pct": -23.720454863906237,
-      "today_change": 0.76
+      "gain": -35.9924056624,
+      "gain_pct": -22.280803457361316,
+      "today_change": 0.16
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 26.33,
-      "value": 77.130965084,
+      "current_price": 32.83,
+      "value": 96.17203128399998,
       "cost": 214.47007443188,
-      "gain": -137.33910934788,
-      "gain_pct": -64.0364907373134,
-      "today_change": 1.43
+      "gain": -118.29804314788001,
+      "gain_pct": -55.15829817341432,
+      "today_change": 16.75
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 21.38,
-      "value": 106.635563608,
+      "current_price": 21.88,
+      "value": 109.129379408,
       "cost": 452.6500120422,
-      "gain": -346.0144484342,
-      "gain_pct": -76.44193951815062,
-      "today_change": 5.74
+      "gain": -343.52063263419996,
+      "gain_pct": -75.89100265000633,
+      "today_change": -0.05
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.51,
-      "value": 27.683912949,
+      "current_price": 5.15,
+      "value": 31.612450485000004,
       "cost": 69.8849997615,
-      "gain": -42.201086812499994,
-      "gain_pct": -60.38647342995168,
-      "today_change": 6.87
+      "gain": -38.272549276499994,
+      "gain_pct": -54.765041721563456,
+      "today_change": 10.04
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 19.14,
-      "value": 79.870465884,
+      "current_price": 20.44,
+      "value": 85.295314664,
       "cost": 61.19646719899999,
-      "gain": 18.673998685000008,
-      "gain_pct": 30.514831230821706,
-      "today_change": 13.46
+      "gain": 24.098847465000013,
+      "gain_pct": 39.379474940334156,
+      "today_change": -3.49
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 11.6,
-      "value": 125.44462024,
+      "current_price": 11.45,
+      "value": 123.82249153,
       "cost": 61.09909999086,
-      "gain": 64.34552024914001,
-      "gain_pct": 105.3133683782014,
-      "today_change": -1.36
+      "gain": 62.723391539139996,
+      "gain_pct": 102.65845413193153,
+      "today_change": -2.14
     },
     "__total__": {
-      "value": 1011.874649413,
+      "value": 1054.627602727,
       "cost": 1516.3505807663398,
-      "gain": -504.4759313533398,
-      "gain_pct": -33.26908287253635
+      "gain": -461.72297803933975,
+      "gain_pct": -30.4496192302701
     }
   },
   "allocation": {
     "mag7": {
-      "value": 595.109121648,
-      "current_pct": 58.8,
+      "value": 608.595935356,
+      "current_pct": 57.7,
       "target_pct": 20,
-      "diff": 38.8,
+      "diff": 37.7,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 211.450441641,
-      "current_pct": 20.9,
+      "value": 236.913861177,
+      "current_pct": 22.5,
       "target_pct": 50,
-      "diff": -29.1,
+      "diff": -27.5,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1011.874649413
+    "__total__": 1054.627602727
   },
-  "news": "[BBC Business] Cartel of building firms overcharged for schools and hospitals, regulator says\nAn illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\n\n[BBC Business] Huge demand for Grand Theft Auto VI drives up shop sales\nBlack Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.\n\n[BBC Business] Why some cyclists run red lights - and what could stop them\nWhat the evidence tell us about how best to tackle it - including a potential role for behavioural science.\n\n[BBC Business] We have never seen this many cyber-attacks. This is why they're happening\nThere has been an explosion in hacking in the last two months, hitting services and big brands alike.\n\n[CNBC] Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing\n\n\n[CNBC] An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry\n\n\n[CNBC] The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?\nThe central bank's famous \"dot plot\" faces an uncertain future.\n\n[CNBC] Micron offers year-end reassurance on AI buildout. But skepticism remains\nMicron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.\n\n[MarketWatch] Why the classic 60/40 portfolio is still doing its job, even when the market gets messy\nBonds have shined since the stock market has tumbled from its early October high\n\n[MarketWatch] Here’s the setup for tech stocks to rally through the end of the year\nAlso in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.\n\n[MarketWatch] ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\n“He’s promised to pay me back in full by the end of March.”\n\n[MarketWatch] ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\n“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+  "news": "[BBC Business] China vows measures against US laws to restrict AI chip exports\nIt comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.\n\n[BBC Business] Microsoft boss calls out 'ever-increasing tax' created by new AI models\nSatya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.\n\n[BBC Business] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents\nFrom keeping labels intact to avoiding online scammers, experts share their tips.\n\n[BBC Business] OpenAI shuts down AI model after it created virtual world for 'wedding'\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n[CNBC] Anthropic and OpenAI announce new models as safety debate intensifies\nThe new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.\n\n[CNBC] AI chip export control bills up for House vote in Nvidia scandal's wake\nAmid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.\n\n[CNBC] Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees\nJensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.\n\n[CNBC] SpaceX shares hit Trump Accounts on Monday, earlier than expected\nTrump Account holders have started to receive the first widespread distribution of SpaceX shares.\n\n[MarketWatch] I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?\n“If they can afford a $1,000 dog, they don’t need my help.”\n\n[MarketWatch] I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?\n“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”\n\n[MarketWatch] ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nThe National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch] My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\n“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
