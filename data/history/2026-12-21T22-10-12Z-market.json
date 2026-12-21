@@ -1,0 +1,262 @@
+{
+  "ts": "2026-12-21T22-10-12Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3634.6,
+      "change": 0.0,
+      "high": 3708.0,
+      "low": 3628.8
+    },
+    "sp500": {
+      "price": 7349.16,
+      "change": 0.66,
+      "high": 7366.67,
+      "low": 7316.62
+    },
+    "dxy": {
+      "price": 106.17,
+      "change": 0.0,
+      "high": 106.43,
+      "low": 106.05
+    },
+    "vix": {
+      "price": 17.0,
+      "change": -2.24,
+      "high": 17.94,
+      "low": 16.85
+    },
+    "btc": {
+      "price": 44978.42,
+      "change": -3.08,
+      "high": 46405.54,
+      "low": 44560.49
+    },
+    "eth": {
+      "price": 1478.91,
+      "change": -3.98,
+      "high": 1540.7,
+      "low": 1463.02
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 342.01,
+        "change": 1.26,
+        "high": 342.59,
+        "low": 336.11
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 458.76,
+        "change": 1.46,
+        "high": 465.74,
+        "low": 458.32
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.44,
+        "change": 0.16,
+        "high": 145.93,
+        "low": 140.19
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 269.62,
+        "change": 1.98,
+        "high": 270.2,
+        "low": 267.03
+      },
+      "META": {
+        "name": "Meta",
+        "price": 722.49,
+        "change": 1.41,
+        "high": 735.88,
+        "low": 721.45
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 290.16,
+        "change": 2.72,
+        "high": 296.69,
+        "low": 288.5
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 391.54,
+        "change": -0.46,
+        "high": 406.2,
+        "low": 391.31
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 32.83,
+        "change": 16.75,
+        "high": 35.46,
+        "low": 31.78
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 348.73,
+        "change": 0.42,
+        "high": 348.81,
+        "low": 341.15
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.39,
+        "change": -6.08,
+        "high": 1.6,
+        "low": 1.38
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 61.12,
+        "change": 1.99,
+        "high": 65.17,
+        "low": 60.47
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 21.88,
+        "change": -0.05,
+        "high": 24.3,
+        "low": 21.61
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 5.15,
+        "change": 10.04,
+        "high": 5.4,
+        "low": 5.05
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 458.76,
+      "value": 483.04836006,
+      "cost": 495.50994638250006,
+      "gain": -12.461586322500068,
+      "gain_pct": -2.5149013482931317
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.44,
+      "value": 125.547575296,
+      "cost": 161.5399809584,
+      "gain": -35.9924056624,
+      "gain_pct": -22.280803457361316
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 32.83,
+      "value": 96.17203128399998,
+      "cost": 214.47007443188,
+      "gain": -118.29804314788001,
+      "gain_pct": -55.15829817341432
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.88,
+      "value": 109.129379408,
+      "cost": 452.6500120422,
+      "gain": -343.52063263419996,
+      "gain_pct": -75.89100265000633
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 5.15,
+      "value": 31.612450485000004,
+      "cost": 69.8849997615,
+      "gain": -38.272549276499994,
+      "gain_pct": -54.765041721563456
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 845.509796533,
+      "cost": 1394.05501357648,
+      "gain": -548.54521704348,
+      "gain_pct": -39.348893099718836
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 608.595935356,
+      "current_pct": 72.0,
+      "target_pct": 20,
+      "diff": 52.0,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 236.913861177,
+      "current_pct": 28.0,
+      "target_pct": 50,
+      "diff": -22.0,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 845.509796533
+  },
+  "news": "[BBC Business]\nหัวข้อ: US Congress passes AI chip export restrictions in wake of Nvidia scandal\nเนื้อหา: Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.\n\n[BBC Business]\nหัวข้อ: Microsoft boss calls out 'ever-increasing tax' created by new AI models\nเนื้อหา: Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.\n\n[BBC Business]\nหัวข้อ: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents\nเนื้อหา: From keeping labels intact to avoiding online scammers, experts share their tips.\n\n[BBC Business]\nหัวข้อ: OpenAI shuts down AI model after it created virtual world for 'wedding'\nเนื้อหา: The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n[BBC Business]\nหัวข้อ: 'Dunesday' helps smash US box office record with $465m weekend\nเนื้อหา: Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.\n\n[CNBC]\nหัวข้อ: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout\nเนื้อหา: Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.\n\n[CNBC]\nหัวข้อ: SpaceX shares hit Trump Accounts on Monday, earlier than expected\nเนื้อหา: Trump Account holders have started to receive the first widespread distribution of SpaceX shares.\n\n[CNBC]\nหัวข้อ: Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails\nเนื้อหา: Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.\n\n[CNBC]\nหัวข้อ: Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations\nเนื้อหา: The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.\n\n[CNBC]\nหัวข้อ: Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees\nเนื้อหา: Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.\n\n[MarketWatch]\nหัวข้อ: Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.\nเนื้อหา: The House approved an export-controls package after the Senate gave its OK over the weekend.\n\n[MarketWatch]\nหัวข้อ: Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone\nเนื้อหา: Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.\n\n[MarketWatch]\nหัวข้อ: AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers\nเนื้อหา: A joint venture between AT&amp;T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.\n\n[MarketWatch]\nหัวข้อ: Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches\nเนื้อหา: The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.\n\n[MarketWatch]\nหัวข้อ: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?\nเนื้อหา: “If they can afford a $1,000 dog, they don’t need my help.”\n\n[Investing.com Gold]\nหัวข้อ: Exclusive-An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House’s help sparked a fight\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street and oil gain as investors eye AI, inflation risks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Fate of Fed’s rate-projection chart uncertain as Warsh retools public communications\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar dips as improving risk appetite lifts stocks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Democrats prepare early push to restore Obamacare subsidies, WSJ reports\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
