@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-22T19-46-31Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 457.41,
+      "value": 481.62688633500005,
+      "cost": 495.50994638250006,
+      "gain": -13.88306004750001,
+      "gain_pct": -2.801772224524274,
+      "today_change": -0.29
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 135.32,
+      "value": 120.115228288,
+      "cost": 161.5399809584,
+      "gain": -41.42475267040001,
+      "gain_pct": -25.64365330776396,
+      "today_change": -4.33
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 30.44,
+      "value": 89.170777712,
+      "cost": 214.47007443188,
+      "gain": -125.29929671987999,
+      "gain_pct": -58.42274128537106,
+      "today_change": -7.28
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.44,
+      "value": 101.94718990400001,
+      "cost": 452.6500120422,
+      "gain": -350.70282213819996,
+      "gain_pct": -77.47770083026185,
+      "today_change": -6.58
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.81,
+      "value": 29.525414919,
+      "cost": 69.8849997615,
+      "gain": -40.3595848425,
+      "gain_pct": -57.75142731664471,
+      "today_change": -6.6
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 19.51,
+      "value": 81.414461306,
+      "cost": 61.19646719899999,
+      "gain": 20.217994107000017,
+      "gain_pct": 33.037845209682956,
+      "today_change": -4.55
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 11.24,
+      "value": 121.551511336,
+      "cost": 61.09909999086,
+      "gain": 60.45241134514001,
+      "gain_pct": 98.94157418715378,
+      "today_change": -1.83
+    },
+    "__total__": {
+      "value": 1025.3514698000001,
+      "cost": 1516.3505807663398,
+      "gain": -490.9991109663397,
+      "gain_pct": -32.38031608219495
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 601.742114623,
+      "current_pct": 58.7,
+      "target_pct": 20,
+      "diff": 38.7,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 220.643382535,
+      "current_pct": 21.5,
+      "target_pct": 50,
+      "diff": -28.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1025.3514698000001
+  },
+  "news": "[BBC Business] Festive 1p supermarket veg sale causes farmer fury\nFarmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\n\n[BBC Business] China and EU criticise US move to restrict AI chip exports\nBeijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\n\n[BBC Business] UK government borrows less than expected in November\nOfficial data show the government borrowed £8.7bn last month, while economic growth has been revised down.\n\n[BBC Business] Roblox sued for 'empty promises' over child safety\nThe US federal agency is accusing the gaming platform of prioritising revenue over child safety.\n\n[CNBC] Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight\nNvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.\n\n[CNBC] What 20 years of CNBC polling reveal about how Americans see the economy and themselves\nTwo decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.\n\n[CNBC] Senate Democrat calls Hegseth to testify before Congress on Iran war\nSen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.\n\n[CNBC] Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract\nNike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.\n\n[MarketWatch] ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement\nOur home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.\n\n[MarketWatch] Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.\nBenefits would be cut by 25%, or more than $500 a month, new forecast shows\n\n[MarketWatch] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors\nThomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.\n\n[MarketWatch] Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.\nChina may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
