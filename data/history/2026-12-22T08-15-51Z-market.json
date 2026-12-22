@@ -1,0 +1,262 @@
+{
+  "ts": "2026-12-22T08-15-51Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3608.3,
+      "change": -0.76,
+      "high": 3646.4,
+      "low": 3605.1
+    },
+    "sp500": {
+      "price": 7349.16,
+      "change": 0.66,
+      "high": 7366.67,
+      "low": 7316.62
+    },
+    "dxy": {
+      "price": 106.19,
+      "change": 0.03,
+      "high": 106.35,
+      "low": 106.14
+    },
+    "vix": {
+      "price": 17.0,
+      "change": 0.0,
+      "high": 17.94,
+      "low": 16.85
+    },
+    "btc": {
+      "price": 44906.61,
+      "change": -0.17,
+      "high": 45836.38,
+      "low": 44684.35
+    },
+    "eth": {
+      "price": 1449.54,
+      "change": -2.43,
+      "high": 1510.57,
+      "low": 1447.74
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 342.01,
+        "change": 1.26,
+        "high": 342.59,
+        "low": 336.0
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 458.76,
+        "change": 1.46,
+        "high": 465.74,
+        "low": 458.32
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.44,
+        "change": 0.16,
+        "high": 145.93,
+        "low": 140.19
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 269.62,
+        "change": 1.98,
+        "high": 270.2,
+        "low": 267.03
+      },
+      "META": {
+        "name": "Meta",
+        "price": 722.49,
+        "change": 1.41,
+        "high": 735.88,
+        "low": 721.45
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 290.16,
+        "change": 2.72,
+        "high": 296.69,
+        "low": 288.48
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 391.54,
+        "change": -0.46,
+        "high": 406.2,
+        "low": 391.31
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 32.83,
+        "change": 16.75,
+        "high": 35.46,
+        "low": 31.78
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 348.73,
+        "change": 0.42,
+        "high": 348.81,
+        "low": 341.02
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.39,
+        "change": -6.08,
+        "high": 1.6,
+        "low": 1.38
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 61.12,
+        "change": 1.99,
+        "high": 65.17,
+        "low": 60.47
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 21.88,
+        "change": -0.05,
+        "high": 24.3,
+        "low": 21.61
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 5.15,
+        "change": 10.04,
+        "high": 5.4,
+        "low": 5.05
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 458.76,
+      "value": 483.04836006,
+      "cost": 495.50994638250006,
+      "gain": -12.461586322500068,
+      "gain_pct": -2.5149013482931317
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.44,
+      "value": 125.547575296,
+      "cost": 161.5399809584,
+      "gain": -35.9924056624,
+      "gain_pct": -22.280803457361316
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 32.83,
+      "value": 96.17203128399998,
+      "cost": 214.47007443188,
+      "gain": -118.29804314788001,
+      "gain_pct": -55.15829817341432
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 21.88,
+      "value": 109.129379408,
+      "cost": 452.6500120422,
+      "gain": -343.52063263419996,
+      "gain_pct": -75.89100265000633
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 5.15,
+      "value": 31.612450485000004,
+      "cost": 69.8849997615,
+      "gain": -38.272549276499994,
+      "gain_pct": -54.765041721563456
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 845.509796533,
+      "cost": 1394.05501357648,
+      "gain": -548.54521704348,
+      "gain_pct": -39.348893099718836
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 608.595935356,
+      "current_pct": 72.0,
+      "target_pct": 20,
+      "diff": 52.0,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 236.913861177,
+      "current_pct": 28.0,
+      "target_pct": 50,
+      "diff": -22.0,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 845.509796533
+  },
+  "news": "[BBC Business]\nหัวข้อ: Government borrows less than expected in November\nเนื้อหา: Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.\n\n[BBC Business]\nหัวข้อ: US Congress passes AI chip export restrictions in wake of Nvidia scandal\nเนื้อหา: China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.\n\n[BBC Business]\nหัวข้อ: US passes bill to ban prediction market bets on death and war\nเนื้อหา: Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.\n\n[BBC Business]\nหัวข้อ: 'They could end up being your boss': The risks and rewards of workplace romances\nเนื้อหา: Many relationships start at work, despite there being a host of emotional and professional risks.\n\n[BBC Business]\nหัวข้อ: 'I even got into his van': How I spotted the signs of a scam before handing over any cash\nเนื้อหา: BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.\n\n[CNBC]\nหัวข้อ: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout\nเนื้อหา: Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.\n\n[CNBC]\nหัวข้อ: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote\nเนื้อหา: The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.\n\n[CNBC]\nหัวข้อ: ASML shares fall around 3% after House passes bill tightening AI export controls\nเนื้อหา: ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.\n\n[CNBC]\nหัวข้อ: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion\nเนื้อหา: After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.\n\n[CNBC]\nหัวข้อ: Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal\nเนื้อหา: Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.\n\n[MarketWatch]\nหัวข้อ: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\nเนื้อหา: “My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”\n\n[MarketWatch]\nหัวข้อ: Is it fair to ask a family member for a loan right before Christmas?\nเนื้อหา: “I participate in a 12-step program and enabling is something we don’t do.”\n\n[MarketWatch]\nหัวข้อ: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?\nเนื้อหา: “If they can afford a $1,000 dog, they don’t need my help.”\n\n[MarketWatch]\nหัวข้อ: SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.\nเนื้อหา: More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed\n\n[MarketWatch]\nหัวข้อ: Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.\nเนื้อหา: Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers\n\n[Investing.com Gold]\nหัวข้อ: Inflation, AI and debt will test central bankers’ mettle in 2027\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK economic growth revised down in Q3 as slowdown signs mount\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK GDP Q3 grows slower than expected as living standards stall\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: EU and UK suspend EV tariffs for two years to aid carmakers\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Asian shares weaken as US chip curb sours AI mood\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
