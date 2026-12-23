@@ -1,136 +1,136 @@
 {
-  "ts": "2026-12-23T08-05-53Z",
+  "ts": "2026-12-23T20-02-59Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3623.3,
-      "change": 0.44,
-      "high": 3626.8,
-      "low": 3596.5
+      "price": 3626.0,
+      "change": 0.52,
+      "high": 3628.6,
+      "low": 3581.8
     },
     "sp500": {
-      "price": NaN,
-      "change": NaN,
-      "high": NaN,
-      "low": NaN
+      "price": 7360.46,
+      "change": 0.0,
+      "high": 7362.87,
+      "low": 7301.82
     },
     "dxy": {
-      "price": 106.27,
+      "price": 106.37,
       "change": 0.0,
-      "high": 106.35,
-      "low": 106.1
+      "high": 106.47,
+      "low": 105.97
     },
     "vix": {
-      "price": 17.35,
+      "price": 15.87,
       "change": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "high": 17.5,
+      "low": 15.78
     },
     "btc": {
-      "price": 47345.06,
-      "change": -1.33,
+      "price": 47107.3,
+      "change": -1.83,
       "high": 47973.51,
-      "low": 46731.74
+      "low": 46163.81
     },
     "eth": {
-      "price": 1525.22,
-      "change": -1.28,
+      "price": 1515.45,
+      "change": -1.91,
       "high": 1544.79,
-      "low": 1506.08
+      "low": 1485.09
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 342.33,
+        "change": 0.0,
+        "high": 343.11,
+        "low": 340.38
       },
       "MSFT": {
         "name": "Microsoft",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 459.03,
+        "change": 0.0,
+        "high": 460.32,
+        "low": 454.6
       },
       "NVDA": {
         "name": "Nvidia",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 139.76,
+        "change": 0.0,
+        "high": 139.87,
+        "low": 133.61
       },
       "AMZN": {
         "name": "Amazon",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 272.52,
+        "change": 0.0,
+        "high": 273.2,
+        "low": 270.01
       },
       "META": {
         "name": "Meta",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 730.59,
+        "change": 0.0,
+        "high": 736.98,
+        "low": 722.78
       },
       "GOOGL": {
         "name": "Alphabet",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 289.21,
+        "change": 0.0,
+        "high": 290.25,
+        "low": 286.89
       },
       "TSLA": {
         "name": "Tesla",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 393.67,
+        "change": 0.0,
+        "high": 394.9,
+        "low": 385.18
       }
     },
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 28.66,
+        "change": 0.0,
+        "high": 31.13,
+        "low": 28.41
       },
       "UNH": {
         "name": "UnitedHealth",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 346.12,
+        "change": 0.0,
+        "high": 349.11,
+        "low": 343.52
       },
       "EOSE": {
         "name": "Eos Energy",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 1.48,
+        "change": 0.0,
+        "high": 1.52,
+        "low": 1.3
       },
       "RKLB": {
         "name": "Rocket Lab",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 56.94,
+        "change": 0.0,
+        "high": 58.46,
+        "low": 55.77
       },
       "OKLO": {
         "name": "Oklo",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 20.4,
+        "change": 0.0,
+        "high": 21.06,
+        "low": 19.92
       },
       "ONDS": {
         "name": "Ondas Holdings",
-        "price": NaN,
-        "change": NaN,
-        "high": NaN,
-        "low": NaN
+        "price": 4.7,
+        "change": 0.0,
+        "high": 4.94,
+        "low": 4.66
       }
     }
   },
@@ -139,87 +139,54 @@
     "rating": "N/A"
   },
   "calendar": {
-    "today": [
-      {
-        "title": "GDP m/m",
-        "country": "CAD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "-0.3%"
-      },
-      {
-        "title": "Core PCE Price Index m/m",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Final GDP q/q",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "4.3%",
-        "previous": "4.3%"
-      },
-      {
-        "title": "BOJ Gov Ueda Speaks",
-        "country": "JPY",
-        "date": "2026-12-23T20:05:00-05:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      }
-    ],
+    "today": [],
     "upcoming": []
   },
   "pnl": {
     "MSFT": {
       "shares": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": NaN,
-      "value": NaN,
+      "current_price": 459.03,
+      "value": 483.332654805,
       "cost": 495.50994638250006,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -12.177291577500057,
+      "gain_pct": -2.457527173046899
     },
     "NVDA": {
       "shares": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": NaN,
-      "value": NaN,
+      "current_price": 139.76,
+      "value": 124.056342784,
       "cost": 161.5399809584,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -37.483638174400014,
+      "gain_pct": -23.203938710413027
     },
     "ASTS": {
       "shares": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": NaN,
-      "value": NaN,
+      "current_price": 28.66,
+      "value": 83.956454968,
       "cost": 214.47007443188,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -130.51361946388,
+      "gain_pct": -60.85400017210034
     },
     "OKLO": {
       "shares": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": NaN,
-      "value": NaN,
+      "current_price": 20.4,
+      "value": 101.74768464,
       "cost": 452.6500120422,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -350.9023274022,
+      "gain_pct": -77.52177577971341
     },
     "ONDS": {
       "shares": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": NaN,
-      "value": NaN,
+      "current_price": 4.7,
+      "value": 28.850197530000003,
       "cost": 69.8849997615,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -41.034802231499995,
+      "gain_pct": -58.71761089152393
     },
     "ARQQ": {
       "value": "N/A",
@@ -234,44 +201,44 @@
       "gain_pct": "N/A"
     },
     "__total__": {
-      "value": NaN,
+      "value": 821.9433347270001,
       "cost": 1394.05501357648,
-      "gain": NaN,
-      "gain_pct": NaN
+      "gain": -572.1116788494799,
+      "gain_pct": -41.03939035961818
     }
   },
   "allocation": {
     "mag7": {
-      "value": NaN,
-      "current_pct": NaN,
+      "value": 607.388997589,
+      "current_pct": 73.9,
       "target_pct": 20,
-      "diff": NaN,
-      "status": "On Target"
+      "diff": 53.9,
+      "status": "Overweight"
     },
     "watchlist": {
-      "value": NaN,
-      "current_pct": NaN,
+      "value": 214.554337138,
+      "current_pct": 26.1,
       "target_pct": 50,
-      "diff": NaN,
-      "status": "On Target"
+      "diff": -23.9,
+      "status": "Underweight"
     },
     "crypto": {
       "value": 0.0,
-      "current_pct": NaN,
+      "current_pct": 0.0,
       "target_pct": 15,
-      "diff": NaN,
-      "status": "On Target"
+      "diff": -15.0,
+      "status": "Underweight"
     },
     "gold": {
       "value": 0.0,
-      "current_pct": NaN,
+      "current_pct": 0.0,
       "target_pct": 15,
-      "diff": NaN,
-      "status": "On Target"
+      "diff": -15.0,
+      "status": "Underweight"
     },
-    "__total__": NaN
+    "__total__": 821.9433347270001
   },
-  "news": "[BBC Business]\nหัวข้อ: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic\nเนื้อหา: The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\n\n[BBC Business]\nหัวข้อ: Festive 1p supermarket veg sale causes farmer fury\nเนื้อหา: Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\n\n[BBC Business]\nหัวข้อ: China and EU criticise US move to restrict AI chip exports\nเนื้อหา: Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\n\n[BBC Business]\nหัวข้อ: UK government borrows less than expected in November\nเนื้อหา: Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.\n\n[BBC Business]\nหัวข้อ: Roblox sued for 'empty promises' over child safety\nเนื้อหา: The US federal agency is accusing the gaming platform of prioritising revenue over child safety.\n\n[CNBC]\nหัวข้อ: Trump says 'no immediate plan' for new military action against Iran\nเนื้อหา: Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.\n\n[CNBC]\nหัวข้อ: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker\nเนื้อหา: The chip giant has been given the nickname the \"central bank of AI.\"\n\n[CNBC]\nหัวข้อ: America's relationships and global order will be tested in 2027's electoral supercycle\nเนื้อหา: From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.\n\n[CNBC]\nหัวข้อ: Why wealthy Asian buyers are spending millions on homes in the Swiss Alps\nเนื้อหา: Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.\n\n[CNBC]\nหัวข้อ: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nเนื้อหา: Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.\n\n[MarketWatch]\nหัวข้อ: Is it fair to ask a family member for a loan right before Christmas?\nเนื้อหา: “I participate in a 12-step program and enabling is something we don’t do.”\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?\nเนื้อหา: “We’re both married, and over the decades we’ve raised children.”\n\n[MarketWatch]\nหัวข้อ: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?\nเนื้อหา: “If they can afford a $1,000 dog, they don’t need my help.”\n\n[MarketWatch]\nหัวข้อ: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?\nเนื้อหา: “Her employer does not offer any retirement plan.”\n\n[Investing.com Gold]\nหัวข้อ: Japan eyes record $938 billion budget, limits borrowing on strong tax revenue\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Dollar may wrong-foot bears again in 2027, investors say\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks stumble as sweeping US chip curbs revive AI doubts\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan raises FY2027 growth outlook, banking on food tax cut, investment push\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: The good, the bad and the AI\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: Pet owners given more information on vet costs as reforms kick in\nเนื้อหา: Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\n\n[BBC Business]\nหัวข้อ: Why new US chip controls will be all but impossible to enforce\nเนื้อหา: Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\n\n[BBC Business]\nหัวข้อ: Anthropic's internal AI agents could cheat safety controls, report says\nเนื้อหา: Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\n\n[BBC Business]\nหัวข้อ: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic\nเนื้อหา: The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\n\n[BBC Business]\nหัวข้อ: Festive 1p supermarket veg sale causes farmer fury\nเนื้อหา: Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\n\n[CNBC]\nหัวข้อ: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand\nเนื้อหา: Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.\n\n[CNBC]\nหัวข้อ: Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’\nเนื้อหา: After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.\n\n[CNBC]\nหัวข้อ: Stake in Golden State Warriors parent company being sold for about $11 billion valuation\nเนื้อหา: A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.\n\n[CNBC]\nหัวข้อ: Republicans are losing faith in the economy under Trump, surveys show\nเนื้อหา: The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.\n\n[CNBC]\nหัวข้อ: Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts\nเนื้อหา: Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.\n\n[MarketWatch]\nหัวข้อ: Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks\nเนื้อหา: Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.\n\n[MarketWatch]\nหัวข้อ: My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\nเนื้อหา: “My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”\n\n[MarketWatch]\nหัวข้อ: My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?\nเนื้อหา: “We’re both married, and over the decades we’ve raised children.”\n\n[MarketWatch]\nหัวข้อ: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?\nเนื้อหา: “Her employer does not offer any retirement plan.”\n\n[MarketWatch]\nหัวข้อ: Scams are still big business: How to prevent fraud and put a wall around your assets\nเนื้อหา: Protect yourself — and your family members — and limit any damage.\n\n[Investing.com Gold]\nหัวข้อ: Wall St rises with Nvidia but trade choppy as inflation data spurs caution\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Canada’s economy rebounds in October as oil and manufacturing offset trade lull\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US durable goods manufacturing grew in 49 states in past year\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Gasoline tempers monthly US PCE inflation, but price pressures remain elevated\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
