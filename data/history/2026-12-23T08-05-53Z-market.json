@@ -1,0 +1,278 @@
+{
+  "ts": "2026-12-23T08-05-53Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3623.3,
+      "change": 0.44,
+      "high": 3626.8,
+      "low": 3596.5
+    },
+    "sp500": {
+      "price": NaN,
+      "change": NaN,
+      "high": NaN,
+      "low": NaN
+    },
+    "dxy": {
+      "price": 106.27,
+      "change": 0.0,
+      "high": 106.35,
+      "low": 106.1
+    },
+    "vix": {
+      "price": 17.35,
+      "change": 0.0,
+      "high": 0.0,
+      "low": 0.0
+    },
+    "btc": {
+      "price": 47345.06,
+      "change": -1.33,
+      "high": 47973.51,
+      "low": 46731.74
+    },
+    "eth": {
+      "price": 1525.22,
+      "change": -1.28,
+      "high": 1544.79,
+      "low": 1506.08
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "META": {
+        "name": "Meta",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": NaN,
+        "change": NaN,
+        "high": NaN,
+        "low": NaN
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "GDP m/m",
+        "country": "CAD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "-0.3%"
+      },
+      {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      },
+      {
+        "title": "BOJ Gov Ueda Speaks",
+        "country": "JPY",
+        "date": "2026-12-23T20:05:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 495.50994638250006,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 161.5399809584,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 214.47007443188,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 452.6500120422,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": NaN,
+      "value": NaN,
+      "cost": 69.8849997615,
+      "gain": NaN,
+      "gain_pct": NaN
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": NaN,
+      "cost": 1394.05501357648,
+      "gain": NaN,
+      "gain_pct": NaN
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": NaN,
+      "current_pct": NaN,
+      "target_pct": 20,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "watchlist": {
+      "value": NaN,
+      "current_pct": NaN,
+      "target_pct": 50,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": NaN,
+      "target_pct": 15,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": NaN,
+      "target_pct": 15,
+      "diff": NaN,
+      "status": "On Target"
+    },
+    "__total__": NaN
+  },
+  "news": "[BBC Business]\nหัวข้อ: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic\nเนื้อหา: The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\n\n[BBC Business]\nหัวข้อ: Festive 1p supermarket veg sale causes farmer fury\nเนื้อหา: Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\n\n[BBC Business]\nหัวข้อ: China and EU criticise US move to restrict AI chip exports\nเนื้อหา: Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\n\n[BBC Business]\nหัวข้อ: UK government borrows less than expected in November\nเนื้อหา: Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.\n\n[BBC Business]\nหัวข้อ: Roblox sued for 'empty promises' over child safety\nเนื้อหา: The US federal agency is accusing the gaming platform of prioritising revenue over child safety.\n\n[CNBC]\nหัวข้อ: Trump says 'no immediate plan' for new military action against Iran\nเนื้อหา: Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.\n\n[CNBC]\nหัวข้อ: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker\nเนื้อหา: The chip giant has been given the nickname the \"central bank of AI.\"\n\n[CNBC]\nหัวข้อ: America's relationships and global order will be tested in 2027's electoral supercycle\nเนื้อหา: From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.\n\n[CNBC]\nหัวข้อ: Why wealthy Asian buyers are spending millions on homes in the Swiss Alps\nเนื้อหา: Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.\n\n[CNBC]\nหัวข้อ: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say\nเนื้อหา: Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.\n\n[MarketWatch]\nหัวข้อ: Is it fair to ask a family member for a loan right before Christmas?\nเนื้อหา: “I participate in a 12-step program and enabling is something we don’t do.”\n\n[MarketWatch]\nหัวข้อ: I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?\nเนื้อหา: “I cannot get my head around spending.”\n\n[MarketWatch]\nหัวข้อ: My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?\nเนื้อหา: “We’re both married, and over the decades we’ve raised children.”\n\n[MarketWatch]\nหัวข้อ: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?\nเนื้อหา: “If they can afford a $1,000 dog, they don’t need my help.”\n\n[MarketWatch]\nหัวข้อ: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?\nเนื้อหา: “Her employer does not offer any retirement plan.”\n\n[Investing.com Gold]\nหัวข้อ: Japan eyes record $938 billion budget, limits borrowing on strong tax revenue\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Analysis-Dollar may wrong-foot bears again in 2027, investors say\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks stumble as sweeping US chip curbs revive AI doubts\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan raises FY2027 growth outlook, banking on food tax cut, investment push\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Morning Bid: The good, the bad and the AI\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
