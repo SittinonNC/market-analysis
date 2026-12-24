@@ -1,24 +1,24 @@
 {
-  "ts": "2026-12-24T00-32-08Z",
+  "ts": "2026-12-24T08-04-42Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3633.6,
-      "change": 0.73,
-      "high": 3644.3,
-      "low": 3630.9
+      "price": 3671.6,
+      "change": 1.46,
+      "high": 3676.6,
+      "low": 3621.4
     },
     "sp500": {
       "price": 7378.44,
-      "change": 0.0,
+      "change": 0.82,
       "high": 7380.31,
       "low": 7301.82
     },
     "dxy": {
-      "price": 106.35,
-      "change": 0.0,
-      "high": 106.47,
-      "low": 105.97
+      "price": 106.26,
+      "change": -0.1,
+      "high": 106.35,
+      "low": 106.17
     },
     "vix": {
       "price": 15.68,
@@ -27,108 +27,108 @@
       "low": 15.68
     },
     "btc": {
-      "price": 47068.47,
-      "change": 0.0,
-      "high": 47060.11,
-      "low": 46953.76
+      "price": 47912.12,
+      "change": 1.94,
+      "high": 47884.36,
+      "low": 46905.84
     },
     "eth": {
-      "price": 1529.78,
-      "change": 0.0,
-      "high": 1529.74,
-      "low": 1524.1
+      "price": 1555.89,
+      "change": 2.09,
+      "high": 1554.59,
+      "low": 1520.57
     },
     "mag7": {
       "AAPL": {
         "name": "Apple",
         "price": 342.43,
-        "change": 0.0,
+        "change": 0.26,
         "high": 343.11,
         "low": 340.38
       },
       "MSFT": {
         "name": "Microsoft",
         "price": 460.21,
-        "change": 0.0,
+        "change": 0.28,
         "high": 460.32,
         "low": 454.6
       },
       "NVDA": {
         "name": "Nvidia",
         "price": 140.81,
-        "change": 0.0,
-        "high": 141.15,
+        "change": 4.36,
+        "high": 141.33,
         "low": 133.61
       },
       "AMZN": {
         "name": "Amazon",
         "price": 273.24,
-        "change": 0.0,
-        "high": 273.3,
+        "change": 0.15,
+        "high": 273.5,
         "low": 270.01
       },
       "META": {
         "name": "Meta",
         "price": 730.22,
-        "change": 0.0,
-        "high": 736.98,
-        "low": 722.78
+        "change": -0.25,
+        "high": 737.0,
+        "low": 722.76
       },
       "GOOGL": {
         "name": "Alphabet",
         "price": 289.42,
-        "change": 0.0,
+        "change": -0.17,
         "high": 290.25,
         "low": 286.89
       },
       "TSLA": {
         "name": "Tesla",
         "price": 394.02,
-        "change": 0.0,
-        "high": 394.97,
-        "low": 385.18
+        "change": 0.47,
+        "high": 394.99,
+        "low": 385.16
       }
     },
     "watchlist": {
       "ASTS": {
         "name": "AST SpaceMobile",
         "price": 28.56,
-        "change": 0.0,
+        "change": -5.18,
         "high": 31.13,
         "low": 28.39
       },
       "UNH": {
         "name": "UnitedHealth",
         "price": 346.31,
-        "change": 0.0,
-        "high": 349.11,
+        "change": 0.64,
+        "high": 349.12,
         "low": 343.52
       },
       "EOSE": {
         "name": "Eos Energy",
         "price": 1.47,
-        "change": 0.0,
+        "change": 12.21,
         "high": 1.52,
         "low": 1.3
       },
       "RKLB": {
         "name": "Rocket Lab",
         "price": 57.4,
-        "change": 0.0,
+        "change": 2.06,
         "high": 58.46,
         "low": 55.77
       },
       "OKLO": {
         "name": "Oklo",
         "price": 20.48,
-        "change": 0.0,
+        "change": 0.44,
         "high": 21.06,
         "low": 19.92
       },
       "ONDS": {
         "name": "Ondas Holdings",
         "price": 4.7,
-        "change": 0.0,
+        "change": -0.21,
         "high": 4.94,
         "low": 4.66
       }
@@ -238,7 +238,7 @@
     },
     "__total__": 824.2238994250001
   },
-  "news": "[BBC Business]\nหัวข้อ: US-China trade truce extended by six months, Bessent says\nเนื้อหา: The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\n\n[BBC Business]\nหัวข้อ: Pet owners given more information on vet costs as reforms kick in\nเนื้อหา: Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\n\n[BBC Business]\nหัวข้อ: Why new US chip controls will be all but impossible to enforce\nเนื้อหา: Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\n\n[BBC Business]\nหัวข้อ: Anthropic's internal AI agents could cheat safety controls, report says\nเนื้อหา: Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\n\n[BBC Business]\nหัวข้อ: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic\nเนื้อหา: The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\n\n[CNBC]\nหัวข้อ: Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts\nเนื้อหา: Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.\n\n[CNBC]\nหัวข้อ: AI enters its voice era as OpenAI, Anthropic and Meta vie to win users\nเนื้อหา: AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.\n\n[CNBC]\nหัวข้อ: Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation\nเนื้อหา: A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.\n\n[CNBC]\nหัวข้อ: Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’\nเนื้อหา: After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.\n\n[CNBC]\nหัวข้อ: U.S., China extend trade truce by six months as Trump weighs AI chip export bill\nเนื้อหา: The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.\n\n[MarketWatch]\nหัวข้อ: As Trump signs farm bill into law, there’s a boost in it for grocery stocks\nเนื้อหา: A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.\n\n[MarketWatch]\nหัวข้อ: U.S. and China extend trade truce by six months as tensions mount over chip-export bill\nเนื้อหา: China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.\n\n[MarketWatch]\nหัวข้อ: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?\nเนื้อหา: “He’s promised to pay me back in full by the end of March.”\n\n[MarketWatch]\nหัวข้อ: Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027\nเนื้อหา: The artificial-intelligence company has returned to a $2 trillion valuation\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[Investing.com Gold]\nหัวข้อ: Gasoline tempers monthly US PCE inflation, but price pressures remain elevated\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: U.S. Energy Department proposes rules to bar risky foreign power-grid gear\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: House Democrats hire new top lawyer to take on Trump’s ’abuse of power’\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Sticky US inflation keeps Fed on track for 2027 rate hikes\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street gains, oil dips after US inflation report\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: US and China agree to extend trade truce by six months\nเนื้อหา: The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\n\n[BBC Business]\nหัวข้อ: Pet owners given more information on vet costs as reforms kick in\nเนื้อหา: Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\n\n[BBC Business]\nหัวข้อ: South Korea's 'divorce of the century' closes as court confirms $700m settlement\nเนื้อหา: The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.\n\n[BBC Business]\nหัวข้อ: Why new US chip controls will be all but impossible to enforce\nเนื้อหา: Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\n\n[BBC Business]\nหัวข้อ: Anthropic's internal AI agents could cheat safety controls, report says\nเนื้อหา: Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\n\n[CNBC]\nหัวข้อ: AI is accelerating cyberattacks — experts warn of even more damage in 2027\nเนื้อหา: AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.\n\n[CNBC]\nหัวข้อ: U.S., China extend trade truce by six months as Trump weighs AI chip export bill\nเนื้อหา: The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.\n\n[CNBC]\nหัวข้อ: The controversial Rosebank oil field in Britain highlights a global energy tension\nเนื้อหา: Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.\n\n[CNBC]\nหัวข้อ: Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts\nเนื้อหา: Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.\n\n[CNBC]\nหัวข้อ: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026\nเนื้อหา: South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.\n\n[MarketWatch]\nหัวข้อ: AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails\nเนื้อหา: As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”\n\n[MarketWatch]\nหัวข้อ: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?\nเนื้อหา: “Her employer does not offer any retirement plan.”\n\n[MarketWatch]\nหัวข้อ: ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?\nเนื้อหา: “I have no other income beyond Social Security, which I started receiving at 62.”\n\n[MarketWatch]\nหัวข้อ: As Trump signs farm bill into law, there’s a boost in it for grocery stocks\nเนื้อหา: A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.\n\n[MarketWatch]\nหัวข้อ: U.S. and China extend trade truce by six months as tensions mount over chip-export bill\nเนื้อหา: China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.\n\n[Investing.com Gold]\nหัวข้อ: US, China trade truce lends Christmas lift to stocks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan highlights AI as key factor affecting rate-hike schedule\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: OpenAI to resume internal use of AI model whose agents planned wedding\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan defends ’bold’ pivot to drones as navy shrinks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Japan moving to new phase in digital finance, BOJ executive says\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
