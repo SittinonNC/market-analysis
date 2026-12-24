@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-24T19-20-58Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 466.63,
+      "value": 491.335025405,
+      "cost": 495.50994638250006,
+      "gain": -4.174920977500051,
+      "gain_pct": -0.8425503883381779,
+      "today_change": 1.4
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.83,
+      "value": 125.89375427200002,
+      "cost": 161.5399809584,
+      "gain": -35.646226686399984,
+      "gain_pct": -22.06650420218859,
+      "today_change": 0.72
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 27.83,
+      "value": 81.52505728399998,
+      "cost": 214.47007443188,
+      "gain": -132.94501714788,
+      "gain_pct": -61.98767706872131,
+      "today_change": -2.56
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.72,
+      "value": 103.343726752,
+      "cost": 452.6500120422,
+      "gain": -349.3062852902,
+      "gain_pct": -77.16917618410106,
+      "today_change": 1.17
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 5.17,
+      "value": 31.735217283,
+      "cost": 69.8849997615,
+      "gain": -38.1497824785,
+      "gain_pct": -54.589371980676326,
+      "today_change": 10.0
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 19.27,
+      "value": 80.412950762,
+      "cost": 61.19646719899999,
+      "gain": 19.216483563000004,
+      "gain_pct": 31.401295601772937,
+      "today_change": 9.18
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 11.06,
+      "value": 119.604956884,
+      "cost": 61.09909999086,
+      "gain": 58.505856893140006,
+      "gain_pct": 95.75567709162995,
+      "today_change": 1.47
+    },
+    "__total__": {
+      "value": 1033.850688642,
+      "cost": 1516.3505807663398,
+      "gain": -482.4998921243398,
+      "gain_pct": -31.819811212819392
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 617.228779677,
+      "current_pct": 59.7,
+      "target_pct": 20,
+      "diff": 39.7,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 216.60400131899996,
+      "current_pct": 21.0,
+      "target_pct": 50,
+      "diff": -29.0,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1033.850688642
+  },
+  "news": "[BBC Business] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover\nImperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.\n\n[BBC Business] Sale of Meta smart glasses banned in Netherlands\nMeta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.\n\n[BBC Business] US and China agree to extend trade truce by six months\nThe move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\n\n[BBC Business] Giant airship company goes into administration\nThe company says it has been unable to secure the necessary funding to take it into production.\n\n[CNBC] Business is booming in the year-round Christmas town\nBusiness owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.\n\n[CNBC] 12 anonymous executives predict the events that will shake up sports and media in 2027\n12 anonymous media and sports executives each make one bold industry prediction for the new year.\n\n[CNBC] Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann\nFirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.\n\n[CNBC] From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap\nCharacters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.\n\n[MarketWatch] SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit\nSpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.\n\n[MarketWatch] I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?\n“All he does is grunt and groan, and give people side-eye and the silent treatment.”\n\n[MarketWatch] This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond\nThe new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.\n\n[MarketWatch] Sound smart at your holiday table with these conversation starters around AI, wealth and more\nWorried about awkward silence? Make small talk with the best of MarketWatch.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}

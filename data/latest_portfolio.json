@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-23T19-25-46Z",
+  "ts": "2026-12-24T19-20-58Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 458.57,
-      "value": 482.848300795,
+      "current_price": 466.63,
+      "value": 491.335025405,
       "cost": 495.50994638250006,
-      "gain": -12.661645587500061,
-      "gain_pct": -2.555275767910848,
-      "today_change": -0.04
+      "gain": -4.174920977500051,
+      "gain_pct": -0.8425503883381779,
+      "today_change": 1.4
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 138.7,
-      "value": 123.11544608,
+      "current_price": 141.83,
+      "value": 125.89375427200002,
       "cost": 161.5399809584,
-      "gain": -38.42453487840001,
-      "gain_pct": -23.786393096267076,
-      "today_change": -1.94
+      "gain": -35.646226686399984,
+      "gain_pct": -22.06650420218859,
+      "today_change": 0.72
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 28.52,
-      "value": 83.54633969599999,
+      "current_price": 27.83,
+      "value": 81.52505728399998,
       "cost": 214.47007443188,
-      "gain": -130.92373473588,
-      "gain_pct": -61.04522278116895,
-      "today_change": -13.13
+      "gain": -132.94501714788,
+      "gain_pct": -61.98767706872131,
+      "today_change": -2.56
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 20.36,
-      "value": 101.54817937600001,
+      "current_price": 20.72,
+      "value": 103.343726752,
       "cost": 452.6500120422,
-      "gain": -351.1018326662,
-      "gain_pct": -77.56585072916494,
-      "today_change": -6.95
+      "gain": -349.3062852902,
+      "gain_pct": -77.16917618410106,
+      "today_change": 1.17
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.7,
-      "value": 28.850197530000003,
+      "current_price": 5.17,
+      "value": 31.735217283,
       "cost": 69.8849997615,
-      "gain": -41.034802231499995,
-      "gain_pct": -58.71761089152393,
-      "today_change": -8.74
+      "gain": -38.1497824785,
+      "gain_pct": -54.589371980676326,
+      "today_change": 10.0
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 17.8,
-      "value": 74.27869867999999,
+      "current_price": 19.27,
+      "value": 80.412950762,
       "cost": 61.19646719899999,
-      "gain": 13.082231481,
-      "gain_pct": 21.377429253324244,
-      "today_change": -12.92
+      "gain": 19.216483563000004,
+      "gain_pct": 31.401295601772937,
+      "today_change": 9.18
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 11.1,
-      "value": 120.03752454,
+      "current_price": 11.06,
+      "value": 119.604956884,
       "cost": 61.09909999086,
-      "gain": 58.93842454914001,
-      "gain_pct": 96.46365422396859,
-      "today_change": -3.06
+      "gain": 58.505856893140006,
+      "gain_pct": 95.75567709162995,
+      "today_change": 1.47
     },
     "__total__": {
-      "value": 1014.2246866969999,
+      "value": 1033.850688642,
       "cost": 1516.3505807663398,
-      "gain": -502.1258940693399,
-      "gain_pct": -33.11410306022855
+      "gain": -482.4998921243398,
+      "gain_pct": -31.819811212819392
     }
   },
   "allocation": {
     "mag7": {
-      "value": 605.963746875,
+      "value": 617.228779677,
       "current_pct": 59.7,
       "target_pct": 20,
       "diff": 39.7,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 213.944716602,
-      "current_pct": 21.1,
+      "value": 216.60400131899996,
+      "current_pct": 21.0,
       "target_pct": 50,
-      "diff": -28.9,
+      "diff": -29.0,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1014.2246866969999
+    "__total__": 1033.850688642
   },
-  "news": "[BBC Business] Pet owners given more information on vet costs as reforms kick in\nLarge UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\n\n[BBC Business] Why new US chip controls will be all but impossible to enforce\nExperts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\n\n[BBC Business] Anthropic's internal AI agents could cheat safety controls, report says\nIndependent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\n\n[BBC Business] 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic\nThe milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\n\n[CNBC] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand\nBitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.\n\n[CNBC] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’\nAfter pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.\n\n[CNBC] Republicans are losing faith in the economy under Trump, surveys show\nThe Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.\n\n[CNBC] Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts\nWinners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.\n\n[MarketWatch] My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?\n“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”\n\n[MarketWatch] My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?\n“We’re both married, and over the decades we’ve raised children.”\n\n[MarketWatch] My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?\n“Her employer does not offer any retirement plan.”\n\n[MarketWatch] Scams are still big business: How to prevent fraud and put a wall around your assets\nProtect yourself — and your family members — and limit any damage.",
+  "news": "[BBC Business] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover\nImperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.\n\n[BBC Business] Sale of Meta smart glasses banned in Netherlands\nMeta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.\n\n[BBC Business] US and China agree to extend trade truce by six months\nThe move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\n\n[BBC Business] Giant airship company goes into administration\nThe company says it has been unable to secure the necessary funding to take it into production.\n\n[CNBC] Business is booming in the year-round Christmas town\nBusiness owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.\n\n[CNBC] 12 anonymous executives predict the events that will shake up sports and media in 2027\n12 anonymous media and sports executives each make one bold industry prediction for the new year.\n\n[CNBC] Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann\nFirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.\n\n[CNBC] From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap\nCharacters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.\n\n[MarketWatch] SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit\nSpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.\n\n[MarketWatch] I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?\n“All he does is grunt and groan, and give people side-eye and the silent treatment.”\n\n[MarketWatch] This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond\nThe new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.\n\n[MarketWatch] Sound smart at your holiday table with these conversation starters around AI, wealth and more\nWorried about awkward silence? Make small talk with the best of MarketWatch.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
