@@ -1,0 +1,254 @@
+{
+  "ts": "2026-12-28T09-05-16Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3617.5,
+      "change": 0.0,
+      "high": 3659.9,
+      "low": 3597.6
+    },
+    "sp500": {
+      "price": 7430.93,
+      "change": 0.71,
+      "high": 7436.59,
+      "low": 7393.87
+    },
+    "dxy": {
+      "price": 106.43,
+      "change": 0.0,
+      "high": 106.46,
+      "low": 106.06
+    },
+    "vix": {
+      "price": 17.03,
+      "change": 0.0,
+      "high": 17.17,
+      "low": 16.97
+    },
+    "btc": {
+      "price": 48149.05,
+      "change": -2.21,
+      "high": 49326.07,
+      "low": 47721.89
+    },
+    "eth": {
+      "price": 1531.52,
+      "change": -2.92,
+      "high": 1579.78,
+      "low": 1522.32
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 345.67,
+        "change": 0.95,
+        "high": 345.83,
+        "low": 342.6
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 466.63,
+        "change": 1.4,
+        "high": 466.88,
+        "low": 462.58
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.83,
+        "change": 0.72,
+        "high": 143.57,
+        "low": 139.88
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 274.21,
+        "change": 0.35,
+        "high": 275.6,
+        "low": 273.15
+      },
+      "META": {
+        "name": "Meta",
+        "price": 736.89,
+        "change": 0.91,
+        "high": 744.64,
+        "low": 729.51
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 292.91,
+        "change": 1.21,
+        "high": 293.52,
+        "low": 290.9
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 393.52,
+        "change": -0.13,
+        "high": 399.5,
+        "low": 393.0
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 27.83,
+        "change": -2.56,
+        "high": 29.12,
+        "low": 27.75
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 350.35,
+        "change": 1.17,
+        "high": 353.64,
+        "low": 346.0
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.72,
+        "change": 17.01,
+        "high": 1.76,
+        "low": 1.44
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 56.44,
+        "change": -1.67,
+        "high": 57.47,
+        "low": 56.09
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 20.72,
+        "change": 1.17,
+        "high": 21.2,
+        "low": 20.09
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 5.17,
+        "change": 10.0,
+        "high": 5.28,
+        "low": 4.62
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "FOMC Meeting Minutes",
+        "country": "USD",
+        "date": "2026-12-30T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 466.63,
+      "value": 491.335025405,
+      "cost": 495.50994638250006,
+      "gain": -4.174920977500051,
+      "gain_pct": -0.8425503883381779
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.83,
+      "value": 125.89375427200002,
+      "cost": 161.5399809584,
+      "gain": -35.646226686399984,
+      "gain_pct": -22.06650420218859
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 27.83,
+      "value": 81.52505728399998,
+      "cost": 214.47007443188,
+      "gain": -132.94501714788,
+      "gain_pct": -61.98767706872131
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.72,
+      "value": 103.343726752,
+      "cost": 452.6500120422,
+      "gain": -349.3062852902,
+      "gain_pct": -77.16917618410106
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 5.17,
+      "value": 31.735217283,
+      "cost": 69.8849997615,
+      "gain": -38.1497824785,
+      "gain_pct": -54.589371980676326
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 833.832780996,
+      "cost": 1394.05501357648,
+      "gain": -560.22223258048,
+      "gain_pct": -40.18652256364095
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 617.228779677,
+      "current_pct": 74.0,
+      "target_pct": 20,
+      "diff": 54.0,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 216.60400131899996,
+      "current_pct": 26.0,
+      "target_pct": 50,
+      "diff": -24.0,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 833.832780996
+  },
+  "news": "[BBC Business]\nหัวข้อ: You don't need a receipt - your rights to return Christmas presents\nเนื้อหา: Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[BBC Business]\nหัวข้อ: Trump says he will not sign bill that puts tight limits on AI chip exports\nเนื้อหา: Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\n[BBC Business]\nหัวข้อ: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\nเนื้อหา: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\n[BBC Business]\nหัวข้อ: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services\nเนื้อหา: Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\n\n[BBC Business]\nหัวข้อ: Boxing Day sales footfall down 11% year on year\nเนื้อหา: Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.\n\n[CNBC]\nหัวข้อ: Trump says U.S. launched a ‘precision strike’ against Cuba\nเนื้อหา: Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.\n\n[CNBC]\nหัวข้อ: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates\nเนื้อหา: \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump\n\n[CNBC]\nหัวข้อ: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds\nเนื้อหา: Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.\n\n[CNBC]\nหัวข้อ: How the world’s super rich are investing in 2027 — and what they’re avoiding\nเนื้อหา: The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.\n\n[CNBC]\nหัวข้อ: Trump says he will let export-control bill become law without his signature\nเนื้อหา: If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.\n\n[MarketWatch]\nหัวข้อ: ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?\nเนื้อหา: “I have no other income beyond Social Security, which I started receiving at 62.”\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch]\nหัวข้อ: ‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?\nเนื้อหา: “We have been under a rate lock with a major car-insurance company for a couple of years.”\n\n[MarketWatch]\nหัวข้อ: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.\nเนื้อหา: For decades, the paycheck got you out of bed. Now, you need a new reason.\n\n[MarketWatch]\nหัวข้อ: ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement\nเนื้อหา: Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.\n\n[Investing.com Gold]\nหัวข้อ: Global equity funds draw largest weekly inflow in five weeks\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump says U.S. launches ‘precision strike’ against Cuba\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Risk-sensitive currencies slide on chip worries; yen on intervention watch\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Stocks falter on chip worries; yen hits five-month low\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Bank of Japan debated inflationary impact of weak yen, December summary shows\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
