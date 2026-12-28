@@ -1,0 +1,254 @@
+{
+  "ts": "2026-12-28T23-54-02Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3620.1,
+      "change": 0.0,
+      "high": 3622.1,
+      "low": 3605.5
+    },
+    "sp500": {
+      "price": 7418.97,
+      "change": -0.16,
+      "high": 7422.55,
+      "low": 7379.1
+    },
+    "dxy": {
+      "price": 106.42,
+      "change": 0.0,
+      "high": 106.47,
+      "low": 106.06
+    },
+    "vix": {
+      "price": 15.43,
+      "change": 0.0,
+      "high": 17.29,
+      "low": 15.42
+    },
+    "btc": {
+      "price": 49019.34,
+      "change": -0.44,
+      "high": 49326.07,
+      "low": 47721.89
+    },
+    "eth": {
+      "price": 1573.99,
+      "change": -0.23,
+      "high": 1579.78,
+      "low": 1522.32
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 343.76,
+        "change": -0.55,
+        "high": 347.99,
+        "low": 342.71
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 463.73,
+        "change": -0.62,
+        "high": 467.08,
+        "low": 461.62
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 141.85,
+        "change": 0.01,
+        "high": 142.29,
+        "low": 137.71
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 274.04,
+        "change": -0.06,
+        "high": 274.95,
+        "low": 271.91
+      },
+      "META": {
+        "name": "Meta",
+        "price": 729.11,
+        "change": -1.06,
+        "high": 733.0,
+        "low": 722.0
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 290.16,
+        "change": -0.94,
+        "high": 291.13,
+        "low": 287.11
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 385.83,
+        "change": -1.95,
+        "high": 391.25,
+        "low": 379.78
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 26.5,
+        "change": -4.78,
+        "high": 27.45,
+        "low": 25.86
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 355.21,
+        "change": 1.39,
+        "high": 355.39,
+        "low": 349.76
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.81,
+        "change": 5.23,
+        "high": 1.87,
+        "low": 1.65
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 54.21,
+        "change": -3.95,
+        "high": 55.6,
+        "low": 53.62
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 20.44,
+        "change": -1.35,
+        "high": 20.44,
+        "low": 19.56
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.94,
+        "change": -4.45,
+        "high": 5.31,
+        "low": 4.87
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [],
+    "upcoming": [
+      {
+        "title": "FOMC Meeting Minutes",
+        "country": "USD",
+        "date": "2026-12-30T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ]
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 463.73,
+      "value": 488.28148925500005,
+      "cost": 495.50994638250006,
+      "gain": -7.228457127500008,
+      "gain_pct": -1.4587915298717593
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.85,
+      "value": 125.91150704,
+      "cost": 161.5399809584,
+      "gain": -35.628473918400005,
+      "gain_pct": -22.05551449679513
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.5,
+      "value": 77.62896219999999,
+      "cost": 214.47007443188,
+      "gain": -136.84111223188,
+      "gain_pct": -63.80429185487297
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.44,
+      "value": 101.94718990400001,
+      "cost": 452.6500120422,
+      "gain": -350.70282213819996,
+      "gain_pct": -77.47770083026185
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.94,
+      "value": 30.323399106000004,
+      "cost": 69.8849997615,
+      "gain": -39.561600655499994,
+      "gain_pct": -56.60957400087834
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 824.092547505,
+      "cost": 1394.05501357648,
+      "gain": -569.96246607148,
+      "gain_pct": -40.88522049135121
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 614.1929962950001,
+      "current_pct": 74.5,
+      "target_pct": 20,
+      "diff": 54.5,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 209.89955121000003,
+      "current_pct": 25.5,
+      "target_pct": 50,
+      "diff": -24.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 824.092547505
+  },
+  "news": "[BBC Business]\nหัวข้อ: 'I'm not a size 10!' - Your rights to return Christmas presents\nเนื้อหา: Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[BBC Business]\nหัวข้อ: Trump says he will not sign bill that puts tight limits on AI chip exports\nเนื้อหา: Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\n[BBC Business]\nหัวข้อ: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\nเนื้อหา: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\n[BBC Business]\nหัวข้อ: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services\nเนื้อหา: Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\n\n[BBC Business]\nหัวข้อ: Boxing Day sales footfall down 11% year on year\nเนื้อหา: Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.\n\n[CNBC]\nหัวข้อ: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island\nเนื้อหา: Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.\n\n[CNBC]\nหัวข้อ: The housing market is still struggling, but prices keep rising. Here's why\nเนื้อหา: Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.\n\n[CNBC]\nหัวข้อ: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates\nเนื้อหา: \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump\n\n[CNBC]\nหัวข้อ: U.S. investors double down on domestic prediction markets after regulatory losses in India\nเนื้อหา: U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.\n\n[CNBC]\nหัวข้อ: U.S. strikes on Cuba disrupted flights. What travel insurance may cover\nเนื้อหา: U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.\n\n[MarketWatch]\nหัวข้อ: Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.\nเนื้อหา: President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.\n\n[MarketWatch]\nหัวข้อ: Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears\nเนื้อหา: Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut\n\n[MarketWatch]\nหัวข้อ: The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.\nเนื้อหา: When picking dividend stocks, look beyond simply the yield\n\n[MarketWatch]\nหัวข้อ: Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?\nเนื้อหา: Coverage for first aid and safety supplies dropped the most, followed by eyewear\n\n[MarketWatch]\nหัวข้อ: My brother took in our father — now he’s evicting my sisters from our family home. What can I do?\nเนื้อหา: “He has given them until March 2027 to move out.”\n\n[Investing.com Gold]\nหัวข้อ: US stock bull market under pressure as 2027 kicks off\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: World stocks under pressure, dollar gains after US strike on Cuba\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Wall Street ends lower as Cuba attack dampens risk appetite\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar climbs on chip curbs, Cuba strikes\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Polymarket bets placed before US strikes on Cuba, report says\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
