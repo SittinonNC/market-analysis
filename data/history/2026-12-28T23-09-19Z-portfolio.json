@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-28T23-09-19Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 463.73,
+      "value": 488.28148925500005,
+      "cost": 495.50994638250006,
+      "gain": -7.228457127500008,
+      "gain_pct": -1.4587915298717593,
+      "today_change": -0.62
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 141.85,
+      "value": 125.91150704,
+      "cost": 161.5399809584,
+      "gain": -35.628473918400005,
+      "gain_pct": -22.05551449679513,
+      "today_change": 0.01
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.5,
+      "value": 77.62896219999999,
+      "cost": 214.47007443188,
+      "gain": -136.84111223188,
+      "gain_pct": -63.80429185487297,
+      "today_change": -4.78
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.44,
+      "value": 101.94718990400001,
+      "cost": 452.6500120422,
+      "gain": -350.70282213819996,
+      "gain_pct": -77.47770083026185,
+      "today_change": -1.35
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.94,
+      "value": 30.323399106000004,
+      "cost": 69.8849997615,
+      "gain": -39.561600655499994,
+      "gain_pct": -56.60957400087834,
+      "today_change": -4.45
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 18.17,
+      "value": 75.822694102,
+      "cost": 61.19646719899999,
+      "gain": 14.62622690300001,
+      "gain_pct": 23.900443232185495,
+      "today_change": -5.71
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 11.14,
+      "value": 120.47009219600001,
+      "cost": 61.09909999086,
+      "gain": 59.37099220514001,
+      "gain_pct": 97.17163135630722,
+      "today_change": 0.72
+    },
+    "__total__": {
+      "value": 1020.385333803,
+      "cost": 1516.3505807663398,
+      "gain": -495.96524696333984,
+      "gain_pct": -32.707821875379686
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 614.1929962950001,
+      "current_pct": 60.2,
+      "target_pct": 20,
+      "diff": 40.2,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 209.89955121000003,
+      "current_pct": 20.6,
+      "target_pct": 50,
+      "diff": -29.4,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1020.385333803
+  },
+  "news": "[BBC Business] 'I'm not a size 10!' - Your rights to return Christmas presents\nConsumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[BBC Business] Trump says he will not sign bill that puts tight limits on AI chip exports\nDonald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\n[BBC Business] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\nThe firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\n[BBC Business] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services\nRail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\n\n[CNBC] Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island\nTrump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.\n\n[CNBC] The housing market is still struggling, but prices keep rising. Here's why\nHome sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.\n\n[CNBC] FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted\nAmerican Airlines operates more flights between the U.S. and Cuba than any U.S. airline.\n\n[CNBC] The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates\n\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump\n\n[MarketWatch] Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.\nPresident Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.\n\n[MarketWatch] Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears\nNearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut\n\n[MarketWatch] The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.\nWhen picking dividend stocks, look beyond simply the yield\n\n[MarketWatch] Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?\nCoverage for first aid and safety supplies dropped the most, followed by eyewear",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
