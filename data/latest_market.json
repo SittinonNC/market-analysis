@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-29T03-04-46Z",
+  "ts": "2026-12-29T08-58-18Z",
   "kind": "market",
   "prices": {
     "gold": {
-      "price": 3621.8,
-      "change": 0.0,
-      "high": 3628.0,
+      "price": 3634.2,
+      "change": 0.86,
+      "high": 3637.7,
       "low": 3605.5
     },
     "sp500": {
@@ -15,28 +15,28 @@
       "low": 7379.1
     },
     "dxy": {
-      "price": 106.41,
-      "change": 0.0,
-      "high": 106.41,
+      "price": 106.35,
+      "change": -0.05,
+      "high": 106.5,
       "low": 106.34
     },
     "vix": {
-      "price": 15.43,
-      "change": 0.0,
-      "high": 17.29,
-      "low": 15.42
+      "price": 15.52,
+      "change": 0.58,
+      "high": 15.57,
+      "low": 15.5
     },
     "btc": {
-      "price": 48863.63,
-      "change": 0.0,
-      "high": 49062.47,
-      "low": 48678.3
+      "price": 48621.0,
+      "change": -0.7,
+      "high": 49195.64,
+      "low": 48277.86
     },
     "eth": {
-      "price": 1573.76,
-      "change": 0.0,
-      "high": 1576.88,
-      "low": 1564.82
+      "price": 1558.38,
+      "change": -0.92,
+      "high": 1583.81,
+      "low": 1545.8
     },
     "mag7": {
       "AAPL": {
@@ -247,7 +247,7 @@
     },
     "__total__": 824.092547505
   },
-  "news": "[BBC Business]\nหัวข้อ: 'I'm not a size 10!' - Your rights to return Christmas presents\nเนื้อหา: Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[BBC Business]\nหัวข้อ: Trump says he will not sign bill that puts tight limits on AI chip exports\nเนื้อหา: Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\n[BBC Business]\nหัวข้อ: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\nเนื้อหา: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\n[BBC Business]\nหัวข้อ: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services\nเนื้อหา: Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\n\n[BBC Business]\nหัวข้อ: Boxing Day sales footfall down 11% year on year\nเนื้อหา: Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.\n\n[CNBC]\nหัวข้อ: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island\nเนื้อหา: Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.\n\n[CNBC]\nหัวข้อ: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA\nเนื้อหา: American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.\n\n[CNBC]\nหัวข้อ: The Iran war tested crypto. Here's how Dubai and bitcoin fared\nเนื้อหา: The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.\n\n[CNBC]\nหัวข้อ: The housing market is still struggling, but prices keep rising. Here's why\nเนื้อหา: Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.\n\n[CNBC]\nหัวข้อ: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates\nเนื้อหา: \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump\n\n[MarketWatch]\nหัวข้อ: We fear our 401(k) will run out — so why do we treat our paychecks as infinite?\nเนื้อหา: “It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”\n\n[MarketWatch]\nหัวข้อ: The year’s most popular Moneyist letter came from a Walmart worker in his 70s\nเนื้อหา: Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.\n\n[MarketWatch]\nหัวข้อ: My brother took in our father — now he’s evicting my sisters from our family home. What can I do?\nเนื้อหา: “He has given them until March 2027 to move out.”\n\n[MarketWatch]\nหัวข้อ: Sound smart this holiday season with these conversation starters around AI, wealth and more\nเนื้อหา: Worried about awkward silence? Make small talk with the best of MarketWatch.\n\n[MarketWatch]\nหัวข้อ: Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.\nเนื้อหา: President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.\n\n[Investing.com Gold]\nหัวข้อ: Wall Street ends lower as Cuba attack dampens risk appetite\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: US stock bull market under pressure as 2027 kicks off\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: World stocks under pressure, dollar gains after US strike on Cuba\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar climbs on chip curbs, Cuba strikes\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Polymarket bets placed before US strikes on Cuba, report says\nเนื้อหา: ",
+  "news": "[BBC Business]\nหัวข้อ: 'I'm not a size 10!' - Your rights to return Christmas presents\nเนื้อหา: Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[BBC Business]\nหัวข้อ: Trump says he will not sign bill that puts tight limits on AI chip exports\nเนื้อหา: Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\n[BBC Business]\nหัวข้อ: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal\nเนื้อหา: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\n[BBC Business]\nหัวข้อ: Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services\nเนื้อหา: Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\n\n[BBC Business]\nหัวข้อ: Boxing Day sales footfall down 11% year on year\nเนื้อหา: Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.\n\n[CNBC]\nหัวข้อ: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island\nเนื้อหา: Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.\n\n[CNBC]\nหัวข้อ: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks\nเนื้อหา: Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.\n\n[CNBC]\nหัวข้อ: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets\nเนื้อหา: From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.\n\n[CNBC]\nหัวข้อ: Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test\nเนื้อหา: The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.\n\n[CNBC]\nหัวข้อ: The Iran war tested crypto. Here's how Dubai and bitcoin fared\nเนื้อหา: The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.\n\n[MarketWatch]\nหัวข้อ: We fear our 401(k) will run out — so why do we treat our paychecks as infinite?\nเนื้อหา: “It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”\n\n[MarketWatch]\nหัวข้อ: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nเนื้อหา: The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch]\nหัวข้อ: The year’s most popular Moneyist letter came from a Walmart worker in his 70s\nเนื้อหา: Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.\n\n[MarketWatch]\nหัวข้อ: My brother took in our father — now he’s evicting my sisters from our family home. What can I do?\nเนื้อหา: “He has given them until March 2027 to move out.”\n\n[MarketWatch]\nหัวข้อ: Sound smart this holiday season with these conversation starters around AI, wealth and more\nเนื้อหา: Worried about awkward silence? Make small talk with the best of MarketWatch.\n\n[Investing.com Gold]\nหัวข้อ: U.S. keeps further strikes on table as Cuba cuts ties with Washington\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: South Korea seeks quick U.S. nuclear submarine fuel deal - report\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Finland to buy anti-drone radar system for €80 million\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Raul Castro tells family to kill him rather than be captured by U.S. - report\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: UK grid delays slow electric bus and truck switch - report\nเนื้อหา: ",
   "truth_posts": "",
   "ff_news": "",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
