@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-30T01-24-56Z",
+    "kind": "market",
+    "file": "history/2026-12-30T01-24-56Z-market.json"
+  },
+  {
     "ts": "2026-12-29T21-25-35Z",
     "kind": "market",
     "file": "history/2026-12-29T21-25-35Z-market.json"
@@ -293,10 +298,5 @@
     "ts": "2026-12-09T04-54-40Z",
     "kind": "market",
     "file": "history/2026-12-09T04-54-40Z-market.json"
-  },
-  {
-    "ts": "2026-12-09T00-53-04Z",
-    "kind": "market",
-    "file": "history/2026-12-09T00-53-04Z-market.json"
   }
 ]
