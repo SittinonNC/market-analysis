@@ -1,0 +1,254 @@
+{
+  "ts": "2026-12-30T08-51-21Z",
+  "kind": "market",
+  "prices": {
+    "gold": {
+      "price": 3566.4,
+      "change": 0.06,
+      "high": 3582.9,
+      "low": 3541.3
+    },
+    "sp500": {
+      "price": 7393.4,
+      "change": -0.34,
+      "high": 7418.03,
+      "low": 7376.74
+    },
+    "dxy": {
+      "price": 106.87,
+      "change": 0.06,
+      "high": 106.93,
+      "low": 106.7
+    },
+    "vix": {
+      "price": 15.81,
+      "change": 1.67,
+      "high": 15.85,
+      "low": 15.78
+    },
+    "btc": {
+      "price": 48731.88,
+      "change": 1.45,
+      "high": 48785.54,
+      "low": 47681.39
+    },
+    "eth": {
+      "price": 1575.84,
+      "change": 2.58,
+      "high": 1577.97,
+      "low": 1532.77
+    },
+    "mag7": {
+      "AAPL": {
+        "name": "Apple",
+        "price": 343.4,
+        "change": -0.1,
+        "high": 345.18,
+        "low": 341.63
+      },
+      "MSFT": {
+        "name": "Microsoft",
+        "price": 461.84,
+        "change": -0.41,
+        "high": 465.3,
+        "low": 459.31
+      },
+      "NVDA": {
+        "name": "Nvidia",
+        "price": 140.11,
+        "change": -1.23,
+        "high": 143.15,
+        "low": 139.33
+      },
+      "AMZN": {
+        "name": "Amazon",
+        "price": 273.99,
+        "change": -0.02,
+        "high": 274.63,
+        "low": 272.37
+      },
+      "META": {
+        "name": "Meta",
+        "price": 722.07,
+        "change": -0.97,
+        "high": 728.45,
+        "low": 719.61
+      },
+      "GOOGL": {
+        "name": "Alphabet",
+        "price": 285.55,
+        "change": -1.59,
+        "high": 290.4,
+        "low": 284.55
+      },
+      "TSLA": {
+        "name": "Tesla",
+        "price": 384.24,
+        "change": -0.41,
+        "high": 389.6,
+        "low": 382.97
+      }
+    },
+    "watchlist": {
+      "ASTS": {
+        "name": "AST SpaceMobile",
+        "price": 26.47,
+        "change": -0.11,
+        "high": 28.36,
+        "low": 26.14
+      },
+      "UNH": {
+        "name": "UnitedHealth",
+        "price": 353.85,
+        "change": -0.38,
+        "high": 356.08,
+        "low": 353.01
+      },
+      "EOSE": {
+        "name": "Eos Energy",
+        "price": 1.78,
+        "change": -1.66,
+        "high": 2.03,
+        "low": 1.73
+      },
+      "RKLB": {
+        "name": "Rocket Lab",
+        "price": 53.67,
+        "change": -1.0,
+        "high": 56.9,
+        "low": 53.4
+      },
+      "OKLO": {
+        "name": "Oklo",
+        "price": 20.23,
+        "change": -1.03,
+        "high": 21.65,
+        "low": 20.07
+      },
+      "ONDS": {
+        "name": "Ondas Holdings",
+        "price": 4.98,
+        "change": 0.81,
+        "high": 5.33,
+        "low": 4.91
+      }
+    }
+  },
+  "fear_greed": {
+    "score": "N/A",
+    "rating": "N/A"
+  },
+  "calendar": {
+    "today": [
+      {
+        "title": "FOMC Meeting Minutes",
+        "country": "USD",
+        "date": "2026-12-30T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "upcoming": []
+  },
+  "pnl": {
+    "MSFT": {
+      "shares": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 461.84,
+      "value": 486.29142604,
+      "cost": 495.50994638250006,
+      "gain": -9.218520342500085,
+      "gain_pct": -1.8604107565953907
+    },
+    "NVDA": {
+      "shares": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 140.11,
+      "value": 124.36701622400003,
+      "cost": 161.5399809584,
+      "gain": -37.17296473439998,
+      "gain_pct": -23.011618866027238
+    },
+    "ASTS": {
+      "shares": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 26.47,
+      "value": 77.541080356,
+      "cost": 214.47007443188,
+      "gain": -136.92899407587998,
+      "gain_pct": -63.845268128244804
+    },
+    "OKLO": {
+      "shares": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 20.23,
+      "value": 100.89978726800001,
+      "cost": 452.6500120422,
+      "gain": -351.7502247742,
+      "gain_pct": -77.70909431488245
+    },
+    "ONDS": {
+      "shares": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.98,
+      "value": 30.568932702,
+      "cost": 69.8849997615,
+      "gain": -39.3160670595,
+      "gain_pct": -56.258234519104086
+    },
+    "ARQQ": {
+      "value": "N/A",
+      "cost": 61.19646719899999,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "ABCL": {
+      "value": "N/A",
+      "cost": 61.09909999086,
+      "gain": "N/A",
+      "gain_pct": "N/A"
+    },
+    "__total__": {
+      "value": 819.6682425899999,
+      "cost": 1394.05501357648,
+      "gain": -574.3867709864801,
+      "gain_pct": -41.202589954673144
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 610.658442264,
+      "current_pct": 74.5,
+      "target_pct": 20,
+      "diff": 54.5,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 209.00980032600003,
+      "current_pct": 25.5,
+      "target_pct": 50,
+      "diff": -24.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 819.6682425899999
+  },
+  "news": "[BBC Business]\nหัวข้อ: Google says cutting-edge AI code stolen in Christmas hack\nเนื้อหา: The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\n\n[BBC Business]\nหัวข้อ: The end of the world? Why some experts are worried - and others aren't\nเนื้อหา: 2026 saw apocalyptic predictions about the end of the world. What are the real threats?\n\n[BBC Business]\nหัวข้อ: Discount retailer Poundstretcher on brink of administration\nเนื้อหา: The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.\n\n[BBC Business]\nหัวข้อ: India's biggest corporate feuds that went public in 2026\nเนื้อหา: Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.\n\n[BBC Business]\nหัวข้อ: 'I'm not a size 10!' - Your rights to return Christmas presents\nเนื้อหา: Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\n\n[CNBC]\nหัวข้อ: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes\nเนื้อหา: \"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.\n\n[CNBC]\nหัวข้อ: Claude Desktop privacy backlash tests Anthropic’s safety pitch\nเนื้อหา: Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.\n\n[CNBC]\nหัวข้อ: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000\nเนื้อหา: Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.\n\n[CNBC]\nหัวข้อ: Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike\nเนื้อหา: Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.\n\n[CNBC]\nหัวข้อ: Google says attacker stole code of Gemini AI models in cyber breach\nเนื้อหา: Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.\n\n[MarketWatch]\nหัวข้อ: My late brother left 70% of his estate to his favorite charities. How can I undo this?\nเนื้อหา: “Both of my brothers have struggled with mental illness throughout their lives.”\n\n[MarketWatch]\nหัวข้อ: Dow and S&P 500 see their first ‘death crosses’ since April 2025\nเนื้อหา: The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.\n\n[MarketWatch]\nหัวข้อ: My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?\nเนื้อหา: “He has given them until March 2027 to move out.”\n\n[MarketWatch]\nหัวข้อ: Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?\nเนื้อหา: “It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”\n\n[MarketWatch]\nหัวข้อ: AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.\nเนื้อหา: Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.\n\n[Investing.com Gold]\nหัวข้อ: Hungary’s government, central bank to set euro timetable in 2027, finance minister says\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: European shares set for best month since April; Fed minutes eyed\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Trump defends Cuba strikes as diplomatic efforts with Havana continue\nเนื้อหา: \n\n[Investing.com Gold]\nหัวข้อ: Dollar near 22-month high before Fed minutes; yen firms in thin trade\nเนื้อหา: ",
+  "truth_posts": "",
+  "ff_news": "",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}\n\nกรุณาดูข้อมูลราคาด้านบนและวิเคราะห์เองครับ"
+}
