@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-30T20-00-05Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 459.6,
+      "value": 483.93283260000004,
+      "cost": 495.50994638250006,
+      "gain": -11.577113782500021,
+      "gain_pct": -2.3364039141937374,
+      "today_change": -0.49
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 136.05,
+      "value": 120.76320432000001,
+      "cost": 161.5399809584,
+      "gain": -40.776776638399994,
+      "gain_pct": -25.242529060902196,
+      "today_change": -2.9
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 24.47,
+      "value": 71.68229075599999,
+      "cost": 214.47007443188,
+      "gain": -142.78778367588,
+      "gain_pct": -66.5770196863676,
+      "today_change": -7.56
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.08,
+      "value": 95.164010928,
+      "cost": 452.6500120422,
+      "gain": -357.4860011142,
+      "gain_pct": -78.97624911161431,
+      "today_change": -5.68
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.84,
+      "value": 29.709565116,
+      "cost": 69.8849997615,
+      "gain": -40.1754346455,
+      "gain_pct": -57.48792270531401,
+      "today_change": -2.81
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 22.03,
+      "value": 91.930322018,
+      "cost": 61.19646719899999,
+      "gain": 30.73385481900001,
+      "gain_pct": 50.22161609273783,
+      "today_change": 14.26
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 10.82,
+      "value": 117.00955094800001,
+      "cost": 61.09909999086,
+      "gain": 55.910450957140014,
+      "gain_pct": 91.50781429759822,
+      "today_change": -1.37
+    },
+    "__total__": {
+      "value": 1010.191776686,
+      "cost": 1516.3505807663398,
+      "gain": -506.1588040803398,
+      "gain_pct": -33.38006464339764
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 604.6960369200001,
+      "current_pct": 59.9,
+      "target_pct": 20,
+      "diff": 39.9,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 196.55586679999996,
+      "current_pct": 19.5,
+      "target_pct": 50,
+      "diff": -30.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1010.191776686
+  },
+  "news": "[BBC Business] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows\nKering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".\n\n[BBC Business] Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio\nAlexandr Wang apologised for his language and said his comments had been taken \"out of context\".\n\n[BBC Business] Google says cutting-edge AI code stolen in Christmas hack\nThe breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\n\n[BBC Business] The end of the world? Why some experts are worried - and others aren't\n2026 saw apocalyptic predictions about the end of the world. What are the real threats?\n\n[CNBC] Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show\nThe Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.\n\n[CNBC] Restaurant bankruptcies hit record high in 2026\nRestaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.\n\n[CNBC] Google says the Gemini hack was material. It hasn’t said why\nIn disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.\n\n[CNBC] Prediction market traders are split on rate outlook for 2027\nTraders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.\n\n[MarketWatch] Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show\nThe Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.\n\n[MarketWatch] The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.\n10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.\n\n[MarketWatch] ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nThe National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\n\n[MarketWatch] Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.\nHandling high housing costs and annoying co-workers were prominent themes in this year’s questions",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
