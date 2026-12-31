@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-31T20-21-38Z",
+  "kind": "portfolio",
+  "pnl": {
+    "MSFT": {
+      "qty": 1.0529435,
+      "avg_cost": 470.595,
+      "current_price": 456.73,
+      "value": 480.91088475500004,
+      "cost": 495.50994638250006,
+      "gain": -14.59906162750002,
+      "gain_pct": -2.9462701473666355,
+      "today_change": -1.18
+    },
+    "NVDA": {
+      "qty": 0.8876384,
+      "avg_cost": 181.9885,
+      "current_price": 135.04,
+      "value": 119.866689536,
+      "cost": 161.5399809584,
+      "gain": -41.67329142240001,
+      "gain_pct": -25.797509183272577,
+      "today_change": -1.19
+    },
+    "ASTS": {
+      "qty": 2.9293948,
+      "avg_cost": 73.2131,
+      "current_price": 24.76,
+      "value": 72.531815248,
+      "cost": 214.47007443188,
+      "gain": -141.93825918388,
+      "gain_pct": -66.1809157104398,
+      "today_change": -1.71
+    },
+    "OKLO": {
+      "qty": 4.9876316,
+      "avg_cost": 90.7545,
+      "current_price": 19.18,
+      "value": 95.662774088,
+      "cost": 452.6500120422,
+      "gain": -356.9872379542,
+      "gain_pct": -78.86606173798545,
+      "today_change": -1.39
+    },
+    "ONDS": {
+      "qty": 6.1383399,
+      "avg_cost": 11.385,
+      "current_price": 4.74,
+      "value": 29.095731126,
+      "cost": 69.8849997615,
+      "gain": -40.789268635499994,
+      "gain_pct": -58.36627140974966,
+      "today_change": -3.07
+    },
+    "ARQQ": {
+      "qty": 4.1729606,
+      "avg_cost": 14.665,
+      "current_price": 23.36,
+      "value": 97.48035961599999,
+      "cost": 61.19646719899999,
+      "gain": 36.283892417,
+      "gain_pct": 59.29082850323901,
+      "today_change": 2.77
+    },
+    "ABCL": {
+      "qty": 10.8141914,
+      "avg_cost": 5.6499,
+      "current_price": 10.77,
+      "value": 116.468841378,
+      "cost": 61.09909999086,
+      "gain": 55.369741387139996,
+      "gain_pct": 90.62284288217491,
+      "today_change": -1.37
+    },
+    "__total__": {
+      "value": 1012.0170957470001,
+      "cost": 1516.3505807663398,
+      "gain": -504.3334850193397,
+      "gain_pct": -33.259688848765926
+    }
+  },
+  "allocation": {
+    "mag7": {
+      "value": 600.7775742910001,
+      "current_pct": 59.4,
+      "target_pct": 20,
+      "diff": 39.4,
+      "status": "Overweight"
+    },
+    "watchlist": {
+      "value": 197.290320462,
+      "current_pct": 19.5,
+      "target_pct": 50,
+      "diff": -30.5,
+      "status": "Underweight"
+    },
+    "crypto": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "gold": {
+      "value": 0.0,
+      "current_pct": 0.0,
+      "target_pct": 15,
+      "diff": -15.0,
+      "status": "Underweight"
+    },
+    "__total__": 1012.0170957470001
+  },
+  "news": "[BBC Business] Why has the US banned Chinese cars?\nAre Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\n\n[BBC Business] From Gucci to Lululemon: How a boss's blunder can hurt a business\nCompany leaders' ill-judged remarks can provoke a backlash which takes time to undo.\n\n[BBC Business] Household energy bills forecast to fall in spring - but by just 1%\nCosts will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\n\n[BBC Business] Trump signs legislation to ban Chinese cars from US market\nThe measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\n\n[CNBC] China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says\nChina rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.\n\n[CNBC] Copper prices jump the most since July 2025 after Trump’s 15% tariff\nCopper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.\n\n[CNBC] Energy investing outlook for 2027: Four themes to watch\nCan solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.\n\n[CNBC] New Medicaid work requirements are about to go into effect. Many states are not ready\nNew Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.\n\n[MarketWatch] My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?\n“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”\n\n[MarketWatch] Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.\n2026 was supposed to be a reset for the housing market. It wasn’t.\n\n[MarketWatch] The bond market is flashing a 5% warning for stocks and the economy ahead of 2027\n“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.\n\n[MarketWatch] How the stock market has been transformed heading into 2027\nAlso in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+  "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+}
