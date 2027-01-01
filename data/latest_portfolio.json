@@ -1,97 +1,97 @@
 {
-  "ts": "2026-12-31T20-21-38Z",
+  "ts": "2027-01-01T20-38-29Z",
   "kind": "portfolio",
   "pnl": {
     "MSFT": {
       "qty": 1.0529435,
       "avg_cost": 470.595,
-      "current_price": 456.73,
-      "value": 480.91088475500004,
+      "current_price": 457.31,
+      "value": 481.52159198500004,
       "cost": 495.50994638250006,
-      "gain": -14.59906162750002,
-      "gain_pct": -2.9462701473666355,
-      "today_change": -1.18
+      "gain": -13.988354397500018,
+      "gain_pct": -2.823021919059917,
+      "today_change": -1.05
     },
     "NVDA": {
       "qty": 0.8876384,
       "avg_cost": 181.9885,
-      "current_price": 135.04,
-      "value": 119.866689536,
+      "current_price": 134.85,
+      "value": 119.69803824,
       "cost": 161.5399809584,
-      "gain": -41.67329142240001,
-      "gain_pct": -25.797509183272577,
-      "today_change": -1.19
+      "gain": -41.841942718400006,
+      "gain_pct": -25.901911384510562,
+      "today_change": -1.33
     },
     "ASTS": {
       "qty": 2.9293948,
       "avg_cost": 73.2131,
-      "current_price": 24.76,
-      "value": 72.531815248,
+      "current_price": 24.83,
+      "value": 72.736872884,
       "cost": 214.47007443188,
-      "gain": -141.93825918388,
-      "gain_pct": -66.1809157104398,
-      "today_change": -1.71
+      "gain": -141.73320154788001,
+      "gain_pct": -66.0853044059055,
+      "today_change": -1.43
     },
     "OKLO": {
       "qty": 4.9876316,
       "avg_cost": 90.7545,
-      "current_price": 19.18,
-      "value": 95.662774088,
+      "current_price": 19.24,
+      "value": 95.96203198399999,
       "cost": 452.6500120422,
-      "gain": -356.9872379542,
-      "gain_pct": -78.86606173798545,
-      "today_change": -1.39
+      "gain": -356.68798005819997,
+      "gain_pct": -78.79994931380813,
+      "today_change": -1.08
     },
     "ONDS": {
       "qty": 6.1383399,
       "avg_cost": 11.385,
-      "current_price": 4.74,
-      "value": 29.095731126,
+      "current_price": 4.83,
+      "value": 29.648181717,
       "cost": 69.8849997615,
-      "gain": -40.789268635499994,
-      "gain_pct": -58.36627140974966,
-      "today_change": -3.07
+      "gain": -40.2368180445,
+      "gain_pct": -57.57575757575757,
+      "today_change": -1.23
     },
     "ARQQ": {
       "qty": 4.1729606,
       "avg_cost": 14.665,
-      "current_price": 23.36,
-      "value": 97.48035961599999,
+      "current_price": 23.39,
+      "value": 97.605548434,
       "cost": 61.19646719899999,
-      "gain": 36.283892417,
-      "gain_pct": 59.29082850323901,
-      "today_change": 2.77
+      "gain": 36.40908123500001,
+      "gain_pct": 59.49539720422777,
+      "today_change": 2.9
     },
     "ABCL": {
       "qty": 10.8141914,
       "avg_cost": 5.6499,
-      "current_price": 10.77,
-      "value": 116.468841378,
+      "current_price": 10.82,
+      "value": 117.00955094800001,
       "cost": 61.09909999086,
-      "gain": 55.369741387139996,
-      "gain_pct": 90.62284288217491,
-      "today_change": -1.37
+      "gain": 55.910450957140014,
+      "gain_pct": 91.50781429759822,
+      "today_change": -0.92
     },
     "__total__": {
-      "value": 1012.0170957470001,
+      "value": 1014.181816192,
       "cost": 1516.3505807663398,
-      "gain": -504.3334850193397,
-      "gain_pct": -33.259688848765926
+      "gain": -502.1687645743398,
+      "gain_pct": -33.11693027614706
     }
   },
   "allocation": {
     "mag7": {
-      "value": 600.7775742910001,
-      "current_pct": 59.4,
+      "value": 601.2196302250001,
+      "current_pct": 59.3,
       "target_pct": 20,
-      "diff": 39.4,
+      "diff": 39.3,
       "status": "Overweight"
     },
     "watchlist": {
-      "value": 197.290320462,
-      "current_pct": 19.5,
+      "value": 198.347086585,
+      "current_pct": 19.6,
       "target_pct": 50,
-      "diff": -30.5,
+      "diff": -30.4,
       "status": "Underweight"
     },
     "crypto": {
@@ -108,8 +108,8 @@
       "diff": -15.0,
       "status": "Underweight"
     },
-    "__total__": 1012.0170957470001
+    "__total__": 1014.181816192
   },
-  "news": "[BBC Business] Why has the US banned Chinese cars?\nAre Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\n\n[BBC Business] From Gucci to Lululemon: How a boss's blunder can hurt a business\nCompany leaders' ill-judged remarks can provoke a backlash which takes time to undo.\n\n[BBC Business] Household energy bills forecast to fall in spring - but by just 1%\nCosts will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\n\n[BBC Business] Trump signs legislation to ban Chinese cars from US market\nThe measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\n\n[CNBC] China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says\nChina rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.\n\n[CNBC] Copper prices jump the most since July 2025 after Trump’s 15% tariff\nCopper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.\n\n[CNBC] Energy investing outlook for 2027: Four themes to watch\nCan solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.\n\n[CNBC] New Medicaid work requirements are about to go into effect. Many states are not ready\nNew Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.\n\n[MarketWatch] My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?\n“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”\n\n[MarketWatch] Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.\n2026 was supposed to be a reset for the housing market. It wasn’t.\n\n[MarketWatch] The bond market is flashing a 5% warning for stocks and the economy ahead of 2027\n“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.\n\n[MarketWatch] How the stock market has been transformed heading into 2027\nAlso in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+  "news": "[BBC Business] Energy bills rise for millions as price cap jumps by 26%\nGas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.\n\n[BBC Business] Trump raises US auto tariffs on Canada in trade war escalation\nExperts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.\n\n[BBC Business] Why has the US banned Chinese cars?\nAre Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\n\n[BBC Business] From Gucci to Lululemon: How a boss's blunder can hurt a business\nCompany leaders' ill-judged remarks can provoke a backlash which takes time to undo.\n\n[CNBC] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1\nThe RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.\n\n[CNBC] Trump hikes Canada auto tariffs to 35%\nThe White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.\n\n[CNBC] The strongest El Niño in decades is set to push up shipping and food prices in 2027\nThe strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.\n\n[CNBC] Will the Iran war end in 2027? Why experts see a prolonged standoff\nA June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027\n\n[MarketWatch] My husband has two kids. Should they get a share of his $650,000 401(k)?\n“After we married, we both started saving for retirement.”\n\n[MarketWatch] 6 stocks that look attractive because they are beaten down by tax-loss selling\nJanuary can be a good time for investors to get healthy discounts on quality stocks\n\n[MarketWatch] ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.\n“She had unmonitored access to their entire estate but denied taking anything.”\n\n[MarketWatch] ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?\nThe National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
   "analysis": "⚠️ การวิเคราะห์ AI ไม่สำเร็จ: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
 }
